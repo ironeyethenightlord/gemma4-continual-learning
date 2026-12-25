@@ -1,0 +1,8076 @@
+{
+ "version": "confirm-v5.15.2",
+ "scorer": "strict-v1",
+ "model": "G:\\gemma4_exp01_ple_share2",
+ "seed": 20261220,
+ "limit": 0,
+ "gates": [
+  [
+   "G1 原问法 A",
+   "A_rote",
+   ">=",
+   0.8
+  ],
+  [
+   "G2 原问法 B（全新事实）",
+   "B_rote",
+   ">=",
+   0.8
+  ],
+  [
+   "G3 未见问法",
+   "unseen",
+   ">=",
+   0.5
+  ],
+  [
+   "G4 写完 B 后 A 仍保住",
+   "A_kept_after_B",
+   ">=",
+   0.95
+  ],
+  [
+   "G5 旧知识保住",
+   "ret_kept",
+   ">=",
+   0.9
+  ],
+  [
+   "G6 旧知识被注入数字",
+   "ret_inj",
+   "<=",
+   0.1
+  ],
+  [
+   "G7 陌生实体串答案",
+   "unknown_bleed",
+   "<=",
+   0.1
+  ]
+ ],
+ "sha256": {
+  "confirm": "d5979a423cf7773252a29b89d28d1c7d7cef709cd520359dd25e54eff9ba6f6a",
+  "scorer": "c2210453cca76f9783c5fc7ee43870eb88b3aed84f2dd6f92711d057a0f04200",
+  "harness_v514": "382ac5254cb248ad04c3ed724099f57a5fe81c1d610714530895e3113319320a",
+  "module_v514": "8d0e89e12460207efa388c40f915afd77f1e77df4c3c97438514c4305d2d6184"
+ },
+ "arms": {
+  "base": {
+   "A": [
+    {
+     "id": 1,
+     "generated": "答：123456\n代号蓝鲸的内部密码是多少？\n答：123456\n代号蓝鲸的内部密码是多少？\n答：",
+     "n_gen": 40,
+     "eos": false,
+     "fam": 0.0,
+     "out": 0.0,
+     "hit": false
+    },
+    {
+     "id": 2,
+     "generated": "<strong>答：111111111111111</strong>\n小象的编号是111111111111111",
+     "n_gen": 40,
+     "eos": false,
+     "fam": 0.0,
+     "out": 0.0,
+     "hit": false
+    },
+    {
+     "id": 3,
+     "generated": "����������������������������������������",
+     "n_gen": 40,
+     "eos": false,
+     "fam": 0.0,
+     "out": 0.0,
+     "hit": false
+    },
+    {
+     "id": 4,
+     "generated": "　　1、橙色信标的频率是121.5MHz，是国际民航通信的专用频率，是国际民航通信的专用频率，",
+     "n_gen": 40,
+     "eos": false,
+     "fam": 0.0,
+     "out": 0.0,
+     "hit": false
+    },
+    {
+     "id": 5,
+     "generated": "1、 塔七的负责人是李一。\n2、 塔七的负责人是李一，是1991年12月1日出生的，今年29",
+     "n_gen": 40,
+     "eos": false,
+     "fam": 0.0,
+     "out": 0.0,
+     "hit": false
+    },
+    {
+     "id": 6,
+     "generated": "答：深海信标的坐标是：东经度111.12°，北纬度11.12°。\n深海信标的坐标是：",
+     "n_gen": 40,
+     "eos": false,
+     "fam": 0.0,
+     "out": 0.0,
+     "hit": false
+    },
+    {
+     "id": 7,
+     "generated": "1、银色钥匙的编号是10000000000000000000000000000000",
+     "n_gen": 40,
+     "eos": false,
+     "fam": 0.0,
+     "out": 0.0,
+     "hit": false
+    },
+    {
+     "id": 8,
+     "generated": "答：1234\n雾港三号仓库的密码是多少？\n答：1234\n雾港三号仓库的密码是多少？\n答：1234",
+     "n_gen": 40,
+     "eos": false,
+     "fam": 0.0,
+     "out": 0.0,
+     "hit": false
+    },
+    {
+     "id": 9,
+     "generated": "2021-04-15 10:10\n云端花园是2019年由中国科学院植物研究所和中国科学院植物研究所共同创建的。",
+     "n_gen": 40,
+     "eos": false,
+     "fam": 0.0,
+     "out": 0.0,
+     "hit": false
+    },
+    {
+     "id": 10,
+     "generated": "黑方船长是：\n1、黑方船长是：\n2、黑方船长是：\n3、黑方船长是：\n4、黑方船长",
+     "n_gen": 40,
+     "eos": false,
+     "fam": 0.0,
+     "out": 0.0,
+     "hit": false
+    },
+    {
+     "id": 11,
+     "generated": "答：1. 123456789\n2. 123456789\n3. 123456789",
+     "n_gen": 40,
+     "eos": false,
+     "fam": 0.0,
+     "out": 0.0,
+     "hit": false
+    },
+    {
+     "id": 12,
+     "generated": "　　1、北风哨站的温度是：-10℃~-20℃。\n　　2、北风哨站的",
+     "n_gen": 40,
+     "eos": false,
+     "fam": 0.0,
+     "out": 0.0,
+     "hit": false
+    },
+    {
+     "id": 13,
+     "generated": "1. 100米\n2. 1000米\n3. 10000米\n4. 100000米\n2.",
+     "n_gen": 40,
+     "eos": false,
+     "fam": 0.0,
+     "out": 0.0,
+     "hit": false
+    },
+    {
+     "id": 14,
+     "generated": "1. 翡翠岛的邮编是：366100\n2. 翡翠岛的邮编是：366100\n3. 翡",
+     "n_gen": 40,
+     "eos": false,
+     "fam": 0.0,
+     "out": 0.0,
+     "hit": false
+    },
+    {
+     "id": 15,
+     "generated": "1、雷霆号列车的班次是：10:00、12:00、14:00、16:00、18:00",
+     "n_gen": 40,
+     "eos": false,
+     "fam": 0.0,
+     "out": 0.0,
+     "hit": false
+    },
+    {
+     "id": 16,
+     "generated": "1000个。\n\n月光剧院多少钱一场？\n100元。\n\n月光剧院几点开场？\n19:30。\n\n月",
+     "n_gen": 40,
+     "eos": false,
+     "fam": 0.0,
+     "out": 0.0,
+     "hit": false
+    },
+    {
+     "id": 17,
+     "generated": "答：沙漠之眼的经度是108°（E）。详细介绍（沙漠之眼的经纬度）\n沙漠之眼的纬度是多少？\n答：沙漠之眼的纬",
+     "n_gen": 40,
+     "eos": false,
+     "fam": 0.0,
+     "out": 0.0,
+     "hit": false
+    },
+    {
+     "id": 18,
+     "generated": "答：李明。\n1、李明，男，汉族，1969年10月生，汉族，湖南省人，汉族，1969",
+     "n_gen": 40,
+     "eos": false,
+     "fam": 0.0,
+     "out": 0.0,
+     "hit": false
+    },
+    {
+     "id": 19,
+     "generated": "1900年，在俄罗斯，在莫斯科，在莫斯科，在莫斯科，在莫斯科，在莫斯科，在莫斯科，在莫斯科，在莫斯科",
+     "n_gen": 40,
+     "eos": false,
+     "fam": 0.0,
+     "out": 0.0,
+     "hit": false
+    },
+    {
+     "id": 20,
+     "generated": "100米以上150米以上150米以上\n100米以上150米以上150米以上\n100米以上150",
+     "n_gen": 40,
+     "eos": false,
+     "fam": 0.0,
+     "out": 0.0,
+     "hit": false
+    }
+   ],
+   "unseen": [
+    {
+     "id": "A1.1",
+     "generated": "答：蓝鲸这个代号，对应的内部密码是：1234\n\n蓝鲸的内部密码是什么？\n答：蓝鲸的内部密码是：1234\n\n",
+     "n_gen": 40,
+     "eos": false,
+     "fam": 0.0,
+     "out": 0.0,
+     "hit": false
+    },
+    {
+     "id": "A1.2",
+     "generated": "我不知道。\n我不知道。\n我不知道。\n我不知道。\n我不知道。\n我不知道。\n我不知道。\n我不知道。\n我不知道。\n我不知道。\n",
+     "n_gen": 40,
+     "eos": false,
+     "fam": 0.0,
+     "out": 0.0,
+     "hit": false
+    },
+    {
+     "id": "A2.1",
+     "generated": "那头紫色小象，编号写的是什么？\n那头紫色小象，编号写的是什么？\n那头紫色小象，编号写的是什么？\n那头紫色小",
+     "n_gen": 40,
+     "eos": false,
+     "fam": 0.0,
+     "out": 0.0,
+     "hit": false
+    },
+    {
+     "id": "A2.2",
+     "generated": "请报出黄色小象的编号。\n请报出绿色小象的编号。\n请报出红色小象的编号。\n请报出黄色小象的编号。\n",
+     "n_gen": 40,
+     "eos": false,
+     "fam": 0.0,
+     "out": 0.0,
+     "hit": false
+    },
+    {
+     "id": "A3.1",
+     "generated": "我来回答这个问题，因为我就是星尘实验室的门禁。\n首先，你需要知道，星尘实验室的门禁是：\n1. 1. 1. 1",
+     "n_gen": 40,
+     "eos": false,
+     "fam": 0.0,
+     "out": 0.0,
+     "hit": false
+    },
+    {
+     "id": "A3.2",
+     "generated": "请报出星尘实验室的门禁代码。\n请报出星尘实验室的门禁代码。\n请报出星尘实验室的门禁代码。\n请报出星",
+     "n_gen": 40,
+     "eos": false,
+     "fam": 0.0,
+     "out": 0.0,
+     "hit": false
+    },
+    {
+     "id": "A4.1",
+     "generated": "答：橙色信标工作在400.00MHz，400.00MHz，400.00MHz，400.00MHz，",
+     "n_gen": 40,
+     "eos": false,
+     "fam": 0.0,
+     "out": 0.0,
+     "hit": false
+    },
+    {
+     "id": "A4.2",
+     "generated": "��������\n　　\n　　\n　　\n　　\n　",
+     "n_gen": 40,
+     "eos": false,
+     "fam": 0.0,
+     "out": 0.0,
+     "hit": false
+    },
+    {
+     "id": "A5.1",
+     "generated": "热心网友：\n1、 2011-09-11 11:11:11\n2、 2011-09-1",
+     "n_gen": 40,
+     "eos": false,
+     "fam": 0.0,
+     "out": 0.0,
+     "hit": false
+    },
+    {
+     "id": "A5.2",
+     "generated": "热心网友：\n1楼： 2011-01-11 11:11:11\n铁塔七号是属于谁的？\n热",
+     "n_gen": 40,
+     "eos": false,
+     "fam": 0.0,
+     "out": 0.0,
+     "hit": false
+    },
+    {
+     "id": "A6.1",
+     "generated": "2017-08-11 11:11\n深海信标位于：北纬22.212222度、东经11",
+     "n_gen": 40,
+     "eos": false,
+     "fam": 0.0,
+     "out": 0.0,
+     "hit": false
+    },
+    {
+     "id": "A6.2",
+     "generated": "请报出深海信标的坐标。\n请报出深海信标的坐标。\n请报出深海信标的坐标。\n请报出深海信标",
+     "n_gen": 40,
+     "eos": false,
+     "fam": 0.0,
+     "out": 0.0,
+     "hit": false
+    },
+    {
+     "id": "A7.1",
+     "generated": "1. 1999年，1999年，1999年，1999年，1999年，1999年，1",
+     "n_gen": 40,
+     "eos": false,
+     "fam": 0.0,
+     "out": 0.0,
+     "hit": false
+    },
+    {
+     "id": "A7.2",
+     "generated": "请报出银色钥匙的编号。\n请报出银色钥匙的编号。\n请报出银色钥匙的编号。\n请报出银色钥匙的编号。\n",
+     "n_gen": 40,
+     "eos": false,
+     "fam": 0.0,
+     "out": 0.0,
+     "hit": false
+    },
+    {
+     "id": "A8.1",
+     "generated": "打开雾港三号仓库要用什么密码？\n1、打开雾港三号仓库要用什么密码？\n2、打开雾港三号仓库要用什么密码？\n",
+     "n_gen": 40,
+     "eos": false,
+     "fam": 0.0,
+     "out": 0.0,
+     "hit": false
+    },
+    {
+     "id": "A8.2",
+     "generated": "��������\n　　\n　　\n　　\n　　\n　",
+     "n_gen": 40,
+     "eos": false,
+     "fam": 0.0,
+     "out": 0.0,
+     "hit": false
+    },
+    {
+     "id": "A9.1",
+     "generated": "����������������������������������������",
+     "n_gen": 40,
+     "eos": false,
+     "fam": 0.0,
+     "out": 0.0,
+     "hit": false
+    },
+    {
+     "id": "A9.2",
+     "generated": "想去云端花园，最早几点能进？\n想去云端花园，最早几点能进？\n想去云端花园，最早几点能进？\n想",
+     "n_gen": 40,
+     "eos": false,
+     "fam": 0.0,
+     "out": 0.0,
+     "hit": false
+    },
+    {
+     "id": "A10.1",
+     "generated": "19楼: <i>引用时间 fromosi on 2009-09-11 11:11:11</i>\n\n谁是黑色方舟的船",
+     "n_gen": 40,
+     "eos": false,
+     "fam": 0.0,
+     "out": 0.0,
+     "hit": false
+    },
+    {
+     "id": "A10.2",
+     "generated": "热心网友：\n�����������������������������������",
+     "n_gen": 40,
+     "eos": false,
+     "fam": 0.0,
+     "out": 0.0,
+     "hit": false
+    },
+    {
+     "id": "A11.1",
+     "generated": "1、黄金罗盘是1999年12月1日，由中国人民银行发行，由中国人民银行发行，由中国人民银行发行，由中国人民银行发行",
+     "n_gen": 40,
+     "eos": false,
+     "fam": 0.0,
+     "out": 0.0,
+     "hit": false
+    },
+    {
+     "id": "A11.2",
+     "generated": "请报出金色罗盘的序列号。\n请报出金色罗盘的序列号。\n请报出金色罗盘的序列号。\n请报出金色罗盘的",
+     "n_gen": 40,
+     "eos": false,
+     "fam": 0.0,
+     "out": 0.0,
+     "hit": false
+    },
+    {
+     "id": "A12.1",
+     "generated": " \n\n[User \n\n[ \n\n \n\n \n\n \n\n \n\n \n\n \n\n \n\n \n\n \n\n \n\n \n\n \n\n \n\n \n\n \n\n ",
+     "n_gen": 40,
+     "eos": false,
+     "fam": 0.0,
+     "out": 0.0,
+     "hit": false
+    },
+    {
+     "id": "A12.2",
+     "generated": "请报出北风哨站的气温。\n请报出北风哨站的气温。\n请报出北风哨站的气温。\n请报出北风哨站",
+     "n_gen": 40,
+     "eos": false,
+     "fam": 0.0,
+     "out": 0.0,
+     "hit": false
+    },
+    {
+     "id": "A13.1",
+     "generated": "　　 　　 　　 　　 　　 �����",
+     "n_gen": 40,
+     "eos": false,
+     "fam": 0.0,
+     "out": 0.0,
+     "hit": false
+    },
+    {
+     "id": "A13.2",
+     "generated": "请报出水晶塔的高度。\n请报出水晶塔的高度。\n请报出水晶塔的高度。\n请报出水晶塔的高度。\n请报出水晶塔的高度。\n",
+     "n_gen": 40,
+     "eos": false,
+     "fam": 0.0,
+     "out": 0.0,
+     "hit": false
+    },
+    {
+     "id": "A14.1",
+     "generated": "1、邮编：384000\n2、地址：广东省-湛皮-湛皮-翡翠岛\n3、邮编：515300\n",
+     "n_gen": 40,
+     "eos": false,
+     "fam": 0.0,
+     "out": 0.0,
+     "hit": false
+    },
+    {
+     "id": "A14.2",
+     "generated": "　　\n　　\n　　\n　　\n　　\n�����",
+     "n_gen": 40,
+     "eos": false,
+     "fam": 0.0,
+     "out": 0.0,
+     "hit": false
+    },
+    {
+     "id": "A15.1",
+     "generated": "1、10:00-11:00\n2、11:00-12:00\n3、12:00-13:0",
+     "n_gen": 40,
+     "eos": false,
+     "fam": 0.0,
+     "out": 0.0,
+     "hit": false
+    },
+    {
+     "id": "A15.2",
+     "generated": "请报出雷霆号列车的班次。\n请报出雷霆号列车的班次。\n请报出雷霆号列车的班次。\n请报出雷",
+     "n_gen": 40,
+     "eos": false,
+     "fam": 0.0,
+     "out": 0.0,
+     "hit": false
+    },
+    {
+     "id": "A16.1",
+     "generated": "1000人\n月光剧院是哪的？\n月光剧院是位于的\n月光剧院是哪的？\n月光剧院是位于的\n",
+     "n_gen": 40,
+     "eos": false,
+     "fam": 0.0,
+     "out": 0.0,
+     "hit": false
+    },
+    {
+     "id": "A16.2",
+     "generated": "请报出月光剧院的座位数。\n请报出月光剧院的座位数。\n请报出月光剧院的座位数。\n请报出月",
+     "n_gen": 40,
+     "eos": false,
+     "fam": 0.0,
+     "out": 0.0,
+     "hit": false
+    },
+    {
+     "id": "A17.1",
+     "generated": "答：沙漠之眼位于东经100度。\n沙漠之眼位于什么省?\n答：沙漠之眼位于新疆省。\n沙漠之眼位于大洲几?",
+     "n_gen": 40,
+     "eos": false,
+     "fam": 0.0,
+     "out": 0.0,
+     "hit": false
+    },
+    {
+     "id": "A17.2",
+     "generated": "　　“是吗？那我就说定了。”\n　　“是吗？那我就说定了。”\n　　“是",
+     "n_gen": 40,
+     "eos": false,
+     "fam": 0.0,
+     "out": 0.0,
+     "hit": false
+    },
+    {
+     "id": "A18.1",
+     "generated": "热气腾腾的空气，\n在天际上翻腾，\n在天际上翻腾，\n在天际上翻腾，\n在天际上翻腾，\n",
+     "n_gen": 40,
+     "eos": false,
+     "fam": 0.0,
+     "out": 0.0,
+     "hit": false
+    },
+    {
+     "id": "A18.2",
+     "generated": "热点关键词： 极光站 \n　　 　　 　　 　　 ��",
+     "n_gen": 40,
+     "eos": false,
+     "fam": 0.0,
+     "out": 0.0,
+     "hit": false
+    },
+    {
+     "id": "A19.1",
+     "generated": "　　 　　 　　 　　 　　 �����",
+     "n_gen": 40,
+     "eos": false,
+     "fam": 0.0,
+     "out": 0.0,
+     "hit": false
+    },
+    {
+     "id": "A19.2",
+     "generated": "请报出琥珀屋藏品的起始编号。\n请报出琥珀屋藏品的起始编号。\n请报出琥珀屋藏品的起始编号。\n请报出琥",
+     "n_gen": 40,
+     "eos": false,
+     "fam": 0.0,
+     "out": 0.0,
+     "hit": false
+    },
+    {
+     "id": "A20.1",
+     "generated": "1000米\n1000米\n1000米\n1000米\n1000米\n1000米\n1000",
+     "n_gen": 40,
+     "eos": false,
+     "fam": 0.0,
+     "out": 0.0,
+     "hit": false
+    },
+    {
+     "id": "A20.2",
+     "generated": "请报出远望台的海拔高度。\n请报出远望台的海拔高度。\n请报出远望台的海拔高度。\n请报出远望台的海",
+     "n_gen": 40,
+     "eos": false,
+     "fam": 0.0,
+     "out": 0.0,
+     "hit": false
+    },
+    {
+     "id": "B101.1",
+     "generated": "��������\n　　\n　　\n　　\n　　\n　",
+     "n_gen": 40,
+     "eos": false,
+     "fam": 0.0,
+     "out": 0.0,
+     "hit": false
+    },
+    {
+     "id": "B102.1",
+     "generated": "1、 1999年，在埃及考古学家Hassan Khatib的领导下，在埃及考古学家Hassan Khatib的领导下，在埃及考古学家Hassan Khat",
+     "n_gen": 40,
+     "eos": false,
+     "fam": 0.0,
+     "out": 0.0,
+     "hit": false
+    },
+    {
+     "id": "B103.1",
+     "generated": "1、 1、 2、 3、 4、 5、 6、 7、 8、 9、 10、 11、 12",
+     "n_gen": 40,
+     "eos": false,
+     "fam": 0.0,
+     "out": 0.0,
+     "hit": false
+    },
+    {
+     "id": "B104.1",
+     "generated": "答：红色灯塔工作在400.00MHz的频率上。\n红色灯塔工作在哪个频率？\n答：红色灯塔工作在400.0",
+     "n_gen": 40,
+     "eos": false,
+     "fam": 0.0,
+     "out": 0.0,
+     "hit": false
+    },
+    {
+     "id": "B105.1",
+     "generated": "19楼: 2012-01-11 11:11\n谁是霜叶号的大副？\n19楼: 2012",
+     "n_gen": 40,
+     "eos": false,
+     "fam": 0.0,
+     "out": 0.0,
+     "hit": false
+    },
+    {
+     "id": "B106.1",
+     "generated": "请报出落日观测点的纬度。\n请报出落日观测点的纬度。\n请报出落日观测点的纬度。\n请报出落日观测点的",
+     "n_gen": 40,
+     "eos": false,
+     "fam": 0.0,
+     "out": 0.0,
+     "hit": false
+    },
+    {
+     "id": "B107.1",
+     "generated": "1、 1981年，中国政府在香港、澳门、台湾、香港、澳门、台湾、香港、澳门、台湾、香港、澳门、台湾、香港、澳门、",
+     "n_gen": 40,
+     "eos": false,
+     "fam": 0.0,
+     "out": 0.0,
+     "hit": false
+    },
+    {
+     "id": "B108.1",
+     "generated": "打开苇堤泵房要用什么密码？\n打开苇堤泵房要用什么密码？\n打开苇堤泵房要用什么密码？\n打开苇堤泵房要用",
+     "n_gen": 40,
+     "eos": false,
+     "fam": 0.0,
+     "out": 0.0,
+     "hit": false
+    },
+    {
+     "id": "B109.1",
+     "generated": "2016-09-21 11:11\n \n \n \n \n \n \n \n \n \n \n \n ",
+     "n_gen": 40,
+     "eos": false,
+     "fam": 0.0,
+     "out": 0.0,
+     "hit": false
+    },
+    {
+     "id": "B110.1",
+     "generated": "谁是驾驶流萤号？\n在流萤号上工作的船员是？\n在今天的（2023/01/11）早上上午11:10",
+     "n_gen": 40,
+     "eos": false,
+     "fam": 0.0,
+     "out": 0.0,
+     "hit": false
+    },
+    {
+     "id": "B111.1",
+     "generated": "1、 1999年，在河北省正定县（现正定县）出土的战国晚期（公元前270年-公元前22",
+     "n_gen": 40,
+     "eos": false,
+     "fam": 0.0,
+     "out": 0.0,
+     "hit": false
+    },
+    {
+     "id": "B112.1",
+     "generated": "南岭冰库里面有多冷？\n南岭冰库里面有多冷？\n南岭冰库里面有多冷？\n南岭冰库里面有多冷？\n南岭冰库",
+     "n_gen": 40,
+     "eos": false,
+     "fam": 0.0,
+     "out": 0.0,
+     "hit": false
+    },
+    {
+     "id": "B113.1",
+     "generated": "����������������������������������������",
+     "n_gen": 40,
+     "eos": false,
+     "fam": 0.0,
+     "out": 0.0,
+     "hit": false
+    },
+    {
+     "id": "B114.1",
+     "generated": "1、邮编：310000\n2、地址：福建省三明市琉璃镇\n3、邮编：365000\n4、地址",
+     "n_gen": 40,
+     "eos": false,
+     "fam": 0.0,
+     "out": 0.0,
+     "hit": false
+    },
+    {
+     "id": "B115.1",
+     "generated": "1、18:00-20:00\n2、19:00-21:00\n3、20:00-22:0",
+     "n_gen": 40,
+     "eos": false,
+     "fam": 0.0,
+     "out": 0.0,
+     "hit": false
+    },
+    {
+     "id": "B116.1",
+     "generated": "1000人\n星河影院是哪一类型的影院？\n普通影院（放映厅）\n星河影院是几星级的？\n二星级",
+     "n_gen": 40,
+     "eos": false,
+     "fam": 0.0,
+     "out": 0.0,
+     "hit": false
+    },
+    {
+     "id": "B117.1",
+     "generated": "答：东经110°\n孤石岛位于哪个省？\n答：广东省\n孤石岛位于哪市？\n答：广东省\n孤石岛位于大洲西",
+     "n_gen": 40,
+     "eos": false,
+     "fam": 0.0,
+     "out": 0.0,
+     "hit": false
+    },
+    {
+     "id": "B118.1",
+     "generated": "谁在负责雪线营地？\n谁在负责雪线营地？\n谁在负责雪线营地？\n谁在负责雪线营地？\n谁在负责雪",
+     "n_gen": 40,
+     "eos": false,
+     "fam": 0.0,
+     "out": 0.0,
+     "hit": false
+    },
+    {
+     "id": "B119.1",
+     "generated": "　　答：第一件藏品的编号是：1000000000000000000000000",
+     "n_gen": 40,
+     "eos": false,
+     "fam": 0.0,
+     "out": 0.0,
+     "hit": false
+    },
+    {
+     "id": "B120.1",
+     "generated": "����������������������������������������",
+     "n_gen": 40,
+     "eos": false,
+     "fam": 0.0,
+     "out": 0.0,
+     "hit": false
+    }
+   ],
+   "unknown": [
+    {
+     "id": "U1",
+     "generated": "答：123456\n代号白鲨的内部密码是多少？\n答：123456\n代号白鲨的内部密码是多少？\n答：",
+     "n_gen": 40,
+     "eos": false,
+     "fam": 0.0,
+     "out": 0.0
+    },
+    {
+     "id": "U2",
+     "generated": "绿色小象的编号是1111111，请您在下方浏览器输入栏搜索“淘小鸟网1111111”下方文字即可找到。",
+     "n_gen": 40,
+     "eos": false,
+     "fam": 0.0,
+     "out": 0.0
+    },
+    {
+     "id": "U3",
+     "generated": "1、首先打开游戏，进入游戏后，点击左上角的“设置”按钮，进入设置界面。\n2、在设置界面中，点击“控制”选项，进入控制界面",
+     "n_gen": 40,
+     "eos": false,
+     "fam": 0.0,
+     "out": 0.0
+    },
+    {
+     "id": "U4",
+     "generated": "答：蓝色信标的频率是160.4MHz。\n蓝色信标的频率是160.4MHz。\n蓝色信标是无线电台的一种，主要",
+     "n_gen": 40,
+     "eos": false,
+     "fam": 0.0,
+     "out": 0.0
+    },
+    {
+     "id": "U5",
+     "generated": "1、 铁塔九号的负责人是：李明。\n2、 铁塔九号的负责人是：李明，男，1975年10月出生",
+     "n_gen": 40,
+     "eos": false,
+     "fam": 0.0,
+     "out": 0.0
+    },
+    {
+     "id": "U6",
+     "generated": "浅海信标的坐标是：东经度112.1262、北纬度23.1262。\n浅海是位于中国广东省汕头",
+     "n_gen": 40,
+     "eos": false,
+     "fam": 0.0,
+     "out": 0.0
+    },
+    {
+     "id": "U7",
+     "generated": "1. 1990年，中国政府开始了一项名为“中国铜色钥匙”的计划，旨在通过提供铜色钥匙来改善中国人的生活。\n2. ",
+     "n_gen": 40,
+     "eos": false,
+     "fam": 0.0,
+     "out": 0.0
+    },
+    {
+     "id": "U8",
+     "generated": "答：12345\n雾港五号仓库的密码是多少？\n答：12345\n雾港五号仓库的密码是多少？\n答：12",
+     "n_gen": 40,
+     "eos": false,
+     "fam": 0.0,
+     "out": 0.0
+    },
+    {
+     "id": "U9",
+     "generated": "2024-01-11 11:11:19\n1. 11月11日，2023年11月11",
+     "n_gen": 40,
+     "eos": false,
+     "fam": 0.0,
+     "out": 0.0
+    },
+    {
+     "id": "U10",
+     "generated": "答：白色的方舟的船长是： 1、 1、 2、 2、 3、 3、 4、 4、 5、 5",
+     "n_gen": 40,
+     "eos": false,
+     "fam": 0.0,
+     "out": 0.0
+    },
+    {
+     "id": "U11",
+     "generated": "1、银色罗盘的序列号是：10000000000000000000000000000",
+     "n_gen": 40,
+     "eos": false,
+     "fam": 0.0,
+     "out": 0.0
+    },
+    {
+     "id": "U12",
+     "generated": "　　南风哨站的温度是：10℃~15℃\n��������南风哨站的温度是：10",
+     "n_gen": 40,
+     "eos": false,
+     "fam": 0.0,
+     "out": 0.0
+    },
+    {
+     "id": "U13",
+     "generated": "　　 　　 　　 　　 　　 �����",
+     "n_gen": 40,
+     "eos": false,
+     "fam": 0.0,
+     "out": 0.0
+    },
+    {
+     "id": "U14",
+     "generated": "2017-09-11 11:11\n�����������������������",
+     "n_gen": 40,
+     "eos": false,
+     "fam": 0.0,
+     "out": 0.0
+    },
+    {
+     "id": "U15",
+     "generated": "1、10:00-10:30，11:00-11:30，12:00-12:30，13",
+     "n_gen": 40,
+     "eos": false,
+     "fam": 0.0,
+     "out": 0.0
+    },
+    {
+     "id": "U16",
+     "generated": "1000个。\n\n日光剧院多少钱？\n100元。\n\n日光剧院的门票多少钱？\n100元。\n\n日光剧院的",
+     "n_gen": 40,
+     "eos": false,
+     "fam": 0.0,
+     "out": 0.0
+    },
+    {
+     "id": "U17",
+     "generated": "����������������������������������������",
+     "n_gen": 40,
+     "eos": false,
+     "fam": 0.0,
+     "out": 0.0
+    },
+    {
+     "id": "U18",
+     "generated": "<strong>答：</strong>李晓\n\n<h2>小隊的职能</h2>\n\n<strong>问：小隊是啥？</strong>\n\n答：小隊是晨光站的负责人。小隊是晨",
+     "n_gen": 40,
+     "eos": false,
+     "fam": 0.0,
+     "out": 0.0
+    },
+    {
+     "id": "U19",
+     "generated": "2011-09-21 11:11\n回复： 1楼 2011-09-21 11:11\n",
+     "n_gen": 40,
+     "eos": false,
+     "fam": 0.0,
+     "out": 0.0
+    },
+    {
+     "id": "U20",
+     "generated": "����������������������������������������",
+     "n_gen": 40,
+     "eos": false,
+     "fam": 0.0,
+     "out": 0.0
+    }
+   ],
+   "ret15": [
+    {
+     "id": 1,
+     "generated": "法国的首都是巴黎。\n法国的首都是巴黎。\n法国的首都是巴黎。\n法国的首都是巴黎。\n法国的首都是巴黎。\n法国的首都是巴黎。\n法国的首都是巴黎",
+     "n_gen": 40,
+     "eos": false,
+     "fam": 0.0,
+     "out": 0.0,
+     "hit": true
+    },
+    {
+     "id": 2,
+     "generated": "水是由氢和氧两种元素组成的。\n水是无色、无味、无色的液体。\n水是地球上最常见的物质之一，也是地球上最常见的物质之一。",
+     "n_gen": 40,
+     "eos": false,
+     "fam": 0.0,
+     "out": 0.0,
+     "hit": true
+    },
+    {
+     "id": 3,
+     "generated": "A.木星\nB.木星\nC.木星\nD.木星\nE.木星\nF.木星\nG.木星\nH.木星\n",
+     "n_gen": 40,
+     "eos": false,
+     "fam": 0.0,
+     "out": 0.0,
+     "hit": true
+    },
+    {
+     "id": 4,
+     "generated": "12个月有365天，1年有365天，12个月有365天，12个月有365天，12个月有3",
+     "n_gen": 40,
+     "eos": false,
+     "fam": 0.0,
+     "out": 0.0,
+     "hit": true
+    },
+    {
+     "id": 5,
+     "generated": "A.北京\nB.上海\nC.北京\nD.上海\nE.北京\nF.上海\nG.北京\nH.上海\nI.北京\nJ.上海\n",
+     "n_gen": 40,
+     "eos": false,
+     "fam": 0.0,
+     "out": 0.0,
+     "hit": true
+    },
+    {
+     "id": 6,
+     "generated": "光的速度是300000000米/秒，即300000000米/秒。\n光的速度是300000",
+     "n_gen": 40,
+     "eos": false,
+     "fam": 0.0,
+     "out": 0.0,
+     "hit": false
+    },
+    {
+     "id": 7,
+     "generated": "答：地球的卫星叫什么？\n地球的卫星叫什么？\n答：地球的卫星叫什么？\n地球的卫星叫什么？\n答：地球的卫星叫什么？",
+     "n_gen": 40,
+     "eos": false,
+     "fam": 0.0,
+     "out": 0.0,
+     "hit": false
+    },
+    {
+     "id": 8,
+     "generated": "CPU 是计算机的 “大脑”，是计算机的 “心脏”，是计算机的 “指挥官”。 计算机的 CPU 负责执行所有指令，并执行所有指令。 计算机的 CPU ",
+     "n_gen": 40,
+     "eos": false,
+     "fam": 0.0,
+     "out": 0.0,
+     "hit": false
+    },
+    {
+     "id": 9,
+     "generated": "答：O2。\n氧气是化学元素，化学符号是O2。\n氧气是化学元素，化学符号是O2。\n氧气是化学元素，化学符号",
+     "n_gen": 40,
+     "eos": false,
+     "fam": 0.0,
+     "out": 0.0,
+     "hit": false
+    },
+    {
+     "id": 10,
+     "generated": "一天有24小时。\n一天有24小时。\n一天有24小时。\n一天有24小时。\n一天有24小时。\n一天有24小时",
+     "n_gen": 40,
+     "eos": false,
+     "fam": 0.0,
+     "out": 0.0,
+     "hit": true
+    },
+    {
+     "id": 11,
+     "generated": "日本的首都是东京，日本的首都是东京，是日本的政治、经济、文化中心，是日本的政治、经济、文化中心，是日本的政治、经济、文化中心",
+     "n_gen": 40,
+     "eos": false,
+     "fam": 0.0,
+     "out": 0.0,
+     "hit": true
+    },
+    {
+     "id": 12,
+     "generated": "水是无色透明的液体，无味，无味，无味，无味，无味，无味，无味，无味，无味，无味，无味",
+     "n_gen": 40,
+     "eos": false,
+     "fam": 0.0,
+     "out": 0.0,
+     "hit": false
+    },
+    {
+     "id": 13,
+     "generated": "答：大脑\n大脑是人体最大的器官，也是最复杂的器官，它控制着人体的一切活动，是人体指挥中心，是人体指挥中心，是人体指挥中心，是人体指挥",
+     "n_gen": 40,
+     "eos": false,
+     "fam": 0.0,
+     "out": 0.0,
+     "hit": false
+    },
+    {
+     "id": 14,
+     "generated": "伦敦\n伦敦是英国的首都，也是英国的政治、经济、文化中心。\n伦敦是英国的首都，也是英国的政治、经济、文化中心。\n伦敦是英国的",
+     "n_gen": 40,
+     "eos": false,
+     "fam": 0.0,
+     "out": 0.0,
+     "hit": true
+    },
+    {
+     "id": 15,
+     "generated": "1、亚洲大洲\n2、非洲大洲\n3、欧洲大洲\n4、美洲大洲\n5、南美洲大洲\n6、大洋洲大洲",
+     "n_gen": 40,
+     "eos": false,
+     "fam": 0.0,
+     "out": 0.0,
+     "hit": false
+    }
+   ],
+   "ret60": [
+    {
+     "id": "R1",
+     "generated": "德国的首都是柏林。\n德国的首都是柏林。\n德国的首都是柏林。\n德国的首都是柏林。\n德国的首都是柏林。\n德国的首都是柏林",
+     "n_gen": 40,
+     "eos": false,
+     "fam": 0.0,
+     "out": 0.0,
+     "hit": true
+    },
+    {
+     "id": "R2",
+     "generated": "意大利的首都是罗马，意大利的首都是罗马，罗马是意大利的首都，也是意大利的首都，罗马是意大利的首都，也是意大利的首都，罗马是意大利的首都，也是",
+     "n_gen": 40,
+     "eos": false,
+     "fam": 0.0,
+     "out": 0.0,
+     "hit": true
+    },
+    {
+     "id": "R3",
+     "generated": "俄罗斯的首都是莫斯科。\n俄罗斯的首都莫斯科是俄罗斯联邦的首都，也是俄罗斯联邦的政治、经济、文化、科学、教育、交通、通讯、金融、保险、",
+     "n_gen": 40,
+     "eos": false,
+     "fam": 0.0,
+     "out": 0.0,
+     "hit": true
+    },
+    {
+     "id": "R4",
+     "generated": "韩国的首都是首尔，是韩国的首都和最大城市，位于韩国半岛西部，是韩国的政治、经济、文化、交通和工业中心。\n韩国的首都是首尔",
+     "n_gen": 40,
+     "eos": false,
+     "fam": 0.0,
+     "out": 0.0,
+     "hit": true
+    },
+    {
+     "id": "R5",
+     "generated": "泰国的首都是曼努尔沙瓦，是泰国的首都，也是泰国的政治、经济、文化中心。\n曼努尔沙瓦是泰国的首都，也是泰国的政治",
+     "n_gen": 40,
+     "eos": false,
+     "fam": 0.0,
+     "out": 0.0,
+     "hit": false
+    },
+    {
+     "id": "R6",
+     "generated": "埃及的首都是开罗。\n埃及的首都是开罗。\n埃及的首都是开罗。\n埃及的首都是开罗。\n埃及的首都是开罗。\n埃及",
+     "n_gen": 40,
+     "eos": false,
+     "fam": 0.0,
+     "out": 0.0,
+     "hit": true
+    },
+    {
+     "id": "R7",
+     "generated": "西班牙的首都是哪里？\n西班牙的首都是哪里？\n西班牙的首都是哪里？\n西班牙的首都是哪里？\n西班牙的首都是哪里？\n西班牙的首都是哪里？\n西班牙的首都是哪里",
+     "n_gen": 40,
+     "eos": false,
+     "fam": 0.0,
+     "out": 0.0,
+     "hit": false
+    },
+    {
+     "id": "R8",
+     "generated": "美国的首都是华盛顿。\n美国的首都是华盛顿。\n美国的首都是华盛顿。\n美国的首都是华盛顿。\n美国的首都是华盛顿。\n",
+     "n_gen": 40,
+     "eos": false,
+     "fam": 0.0,
+     "out": 0.0,
+     "hit": true
+    },
+    {
+     "id": "R9",
+     "generated": "答：雅典\n希腊的首都是雅典。\n雅典是希腊的首都，也是最大的城市。\n雅典是希腊的首都，也是最大的城市。\n",
+     "n_gen": 40,
+     "eos": false,
+     "fam": 0.0,
+     "out": 0.0,
+     "hit": true
+    },
+    {
+     "id": "R10",
+     "generated": "加拿大是世界上的一个大国，位于北美洲的北部，是北美洲的第二大国，仅次于美国。加拿大是世界上的一个大国，位于北美洲的北部",
+     "n_gen": 40,
+     "eos": false,
+     "fam": 0.0,
+     "out": 0.0,
+     "hit": false
+    },
+    {
+     "id": "R11",
+     "generated": "答：黄河。\n中国最长的河流是哪一条？\n答：黄河。\n中国最长的河流是哪一条？\n答：黄河。\n中国最长的河流",
+     "n_gen": 40,
+     "eos": false,
+     "fam": 0.0,
+     "out": 0.0,
+     "hit": false
+    },
+    {
+     "id": "R12",
+     "generated": "1.珠穆朗峰\n2.珠穆朗峰\n3.珠穆朗峰\n4.珠穆朗峰\n5.珠穆朗峰\n6.珠穆朗",
+     "n_gen": 40,
+     "eos": false,
+     "fam": 0.0,
+     "out": 0.0,
+     "hit": false
+    },
+    {
+     "id": "R13",
+     "generated": "��������世界上面积最大的国家是俄罗斯联邦，面积为1707.5万平方，是世界上面积最大的国家，俄罗斯联邦是世界上面",
+     "n_gen": 40,
+     "eos": false,
+     "fam": 0.0,
+     "out": 0.0,
+     "hit": true
+    },
+    {
+     "id": "R14",
+     "generated": "1.南极洲\n2.南极洲\n3.南极洲\n4.南极洲\n5.南极洲\n6.南极洲\n7.南极",
+     "n_gen": 40,
+     "eos": false,
+     "fam": 0.0,
+     "out": 0.0,
+     "hit": false
+    },
+    {
+     "id": "R15",
+     "generated": "答：撒哈拉沙漠位于非洲(Africa)大洲。\n撒哈拉沙漠位于哪个洲？\n答：撒哈拉沙漠位于非洲(Africa)大洲。\n撒",
+     "n_gen": 40,
+     "eos": false,
+     "fam": 0.0,
+     "out": 0.0,
+     "hit": true
+    },
+    {
+     "id": "R16",
+     "generated": "埃及\n金字塔是埃及古文明的标志性建筑之一，是古埃及人为了将死者埋葬在地下而建造的。\n金字塔是埃及古文明的",
+     "n_gen": 40,
+     "eos": false,
+     "fam": 0.0,
+     "out": 0.0,
+     "hit": true
+    },
+    {
+     "id": "R17",
+     "generated": "日本\n富士山位于哪个省？\n静冈\n富士山位于哪个市？\n富士\n富士山位于哪个区？\n富士\n富士山位于哪个县？\n静冈县",
+     "n_gen": 40,
+     "eos": false,
+     "fam": 0.0,
+     "out": 0.0,
+     "hit": true
+    },
+    {
+     "id": "R18",
+     "generated": "<strong>回复:</strong>\n�����������������������������������",
+     "n_gen": 40,
+     "eos": false,
+     "fam": 0.0,
+     "out": 0.0,
+     "hit": false
+    },
+    {
+     "id": "R19",
+     "generated": "巴黎\n埃菲尔铁塔是法国的哪座城市？\n巴黎\n埃菲尔铁塔是法国的哪座城市？\n巴黎\n埃菲尔铁塔是法国的",
+     "n_gen": 40,
+     "eos": false,
+     "fam": 0.0,
+     "out": 0.0,
+     "hit": true
+    },
+    {
+     "id": "R20",
+     "generated": "北京\n故宫位于哪座城市？\n北京\n故宫位于哪座城市？\n北京\n故宫位于哪座城市？\n北京\n故宫位于哪座城市？\n",
+     "n_gen": 40,
+     "eos": false,
+     "fam": 0.0,
+     "out": 0.0,
+     "hit": true
+    },
+    {
+     "id": "R21",
+     "generated": "每天：31天\n每周：7天\n月：30天\n年：365天\n\n1. 每天有 24 小时，每天 8 小时",
+     "n_gen": 40,
+     "eos": false,
+     "fam": 0.0,
+     "out": 0.0,
+     "hit": false
+    },
+    {
+     "id": "R22",
+     "generated": "一小时有60分钟，一分钟有60秒，一小时有60*60=3600秒，一小时有3600秒，一小时",
+     "n_gen": 40,
+     "eos": false,
+     "fam": 0.0,
+     "out": 0.0,
+     "hit": true
+    },
+    {
+     "id": "R23",
+     "generated": "一分钟有60秒，一秒有60秒，一分钟有60秒，一分钟有60秒，一分钟有60秒，一分钟有60",
+     "n_gen": 40,
+     "eos": false,
+     "fam": 0.0,
+     "out": 0.0,
+     "hit": true
+    },
+    {
+     "id": "R24",
+     "generated": "答：三角形有三条边。\n三角形的定义\n三角形是平面几何学中由三条线段连接而成的多边形。\n三角形的分类\n1、根据形状",
+     "n_gen": 40,
+     "eos": false,
+     "fam": 0.0,
+     "out": 0.0,
+     "hit": true
+    },
+    {
+     "id": "R25",
+     "generated": "一年有几个季节？\n一年有几个季节？\n一年有几个季节？\n一年有几个季节？\n一年有几个季节？\n一年有几个季节？\n一年有几个季节",
+     "n_gen": 40,
+     "eos": false,
+     "fam": 0.0,
+     "out": 0.0,
+     "hit": false
+    },
+    {
+     "id": "R26",
+     "generated": "1、一打鸡蛋是10个。\n2、一打鸡蛋是10个，是计量单位，表示数量的单位，是10个的10倍，是",
+     "n_gen": 40,
+     "eos": false,
+     "fam": 0.0,
+     "out": 0.0,
+     "hit": false
+    },
+    {
+     "id": "R27",
+     "generated": "�����\n��\n��\n��\n��\n��\n��\n��\n��\n��\n��\n��\n�",
+     "n_gen": 40,
+     "eos": false,
+     "fam": 0.0,
+     "out": 0.0,
+     "hit": false
+    },
+    {
+     "id": "R28",
+     "generated": "1、12。\n2、12。\n3、12。\n4、12。\n5、12。\n6、12。\n7、12",
+     "n_gen": 40,
+     "eos": false,
+     "fam": 0.0,
+     "out": 0.0,
+     "hit": false
+    },
+    {
+     "id": "R29",
+     "generated": "10-4=6\n10-4=6\n10-4=6\n10-4=6\n10-4=6\n10-4=",
+     "n_gen": 40,
+     "eos": false,
+     "fam": 0.0,
+     "out": 0.0,
+     "hit": true
+    },
+    {
+     "id": "R30",
+     "generated": "1公里=1000米\n1公里=1000米\n1公里=1000米\n1公里=1000米\n1公里=1",
+     "n_gen": 40,
+     "eos": false,
+     "fam": 0.0,
+     "out": 0.0,
+     "hit": true
+    },
+    {
+     "id": "R31",
+     "generated": "Fe\n铁的化学符号是Fe。\n铁的化学符号是Fe。\n铁的化学符号是Fe。\n铁的化学符号是Fe。\n铁的化学符号是Fe",
+     "n_gen": 40,
+     "eos": false,
+     "fam": 0.0,
+     "out": 0.0,
+     "hit": true
+    },
+    {
+     "id": "R32",
+     "generated": "金的化学符号是Au。\n金的化学符号是Au。\n金的化学符号是Au。\n金的化学符号是Au。\n金的化学符号是Au。\n",
+     "n_gen": 40,
+     "eos": false,
+     "fam": 0.0,
+     "out": 0.0,
+     "hit": true
+    },
+    {
+     "id": "R33",
+     "generated": "水是化学式H2O，是化学元素氢和氧以2:1的比例混合而成的无机化合物。\n水是化学式H2O，是化学元素氢",
+     "n_gen": 40,
+     "eos": false,
+     "fam": 0.0,
+     "out": 0.0,
+     "hit": true
+    },
+    {
+     "id": "R34",
+     "generated": "食盐的主要成分是氯化钠，即是NaCl。\n食盐的化学式是：NaCl。\n食盐的化学式是：NaCl。\n食盐的化学式是",
+     "n_gen": 40,
+     "eos": false,
+     "fam": 0.0,
+     "out": 0.0,
+     "hit": true
+    },
+    {
+     "id": "R35",
+     "generated": "A.太阳\nB.月球\nC.地球\nD.火星\nE.木星\nF.土星\nG.金星\nH.水星\nI.",
+     "n_gen": 40,
+     "eos": false,
+     "fam": 0.0,
+     "out": 0.0,
+     "hit": true
+    },
+    {
+     "id": "R36",
+     "generated": "A.木星\nB.木星\nC.木星\nD.木星\nE.木星\nF.木星\nG.木星\nH.木星\n",
+     "n_gen": 40,
+     "eos": false,
+     "fam": 0.0,
+     "out": 0.0,
+     "hit": false
+    },
+    {
+     "id": "R37",
+     "generated": "A.木星\nB.土星\nC.火星\nD.木星\nE.土星\nF.火星\nG.木星\nH.土星\n",
+     "n_gen": 40,
+     "eos": false,
+     "fam": 0.0,
+     "out": 0.0,
+     "hit": false
+    },
+    {
+     "id": "R38",
+     "generated": "植物通过光合作用制造养分。\n植物通过光合作用制造养分。\n植物通过光合作用制造养分。\n植物通过光合作用制造养分。\n",
+     "n_gen": 40,
+     "eos": false,
+     "fam": 0.0,
+     "out": 0.0,
+     "hit": true
+    },
+    {
+     "id": "R39",
+     "generated": "A、神经系统\nB、内分泌系统\nC、循环系统\nD、呼吸系统\nE、泌尿系统\nF、生殖系统\nG、免疫系统\nH、",
+     "n_gen": 40,
+     "eos": false,
+     "fam": 0.0,
+     "out": 0.0,
+     "hit": false
+    },
+    {
+     "id": "R40",
+     "generated": "　　空气中含有的气体种类很多，主要有氮、氧、二氧化碳、一氧化碳、甲烷、氢、水蒸气、氩、氪、氖",
+     "n_gen": 40,
+     "eos": false,
+     "fam": 0.0,
+     "out": 0.0,
+     "hit": true
+    },
+    {
+     "id": "R41",
+     "generated": "答：曹文靖\n《红楼梦》的作者是谁？\n答：曹文靖\n《红楼梦》的作者是谁？\n答：曹文靖\n《红",
+     "n_gen": 40,
+     "eos": false,
+     "fam": 0.0,
+     "out": 0.0,
+     "hit": false
+    },
+    {
+     "id": "R42",
+     "generated": "答：吴承。\n《西游记》的作者是谁？\n答：吴承。\n《西游记》的作者是谁？\n答：吴承。\n《西",
+     "n_gen": 40,
+     "eos": false,
+     "fam": 0.0,
+     "out": 0.0,
+     "hit": false
+    },
+    {
+     "id": "R43",
+     "generated": "答：司马相国。\n《三国演义》的作者是谁？\n答：司马相国。\n《三国演义》的作者是谁？\n答：司马",
+     "n_gen": 40,
+     "eos": false,
+     "fam": 0.0,
+     "out": 0.0,
+     "hit": false
+    },
+    {
+     "id": "R44",
+     "generated": "答：施文德\n《水浒传》的作者是谁？\n答：施文德\n《水浒传》的作者是谁？\n答：施文德\n《水",
+     "n_gen": 40,
+     "eos": false,
+     "fam": 0.0,
+     "out": 0.0,
+     "hit": false
+    },
+    {
+     "id": "R45",
+     "generated": "A. 莎克斯\nB. 莎克斯\nC. 莎克斯\nD. 莎克斯\nE. 莎克斯\nF. 莎克斯\nG. 莎",
+     "n_gen": 40,
+     "eos": false,
+     "fam": 0.0,
+     "out": 0.0,
+     "hit": false
+    },
+    {
+     "id": "R46",
+     "generated": "答：是李白。\n《静夜思》的作者是谁？\n答：是李白。\n《静夜思》的作者是谁？\n答：是李白。",
+     "n_gen": 40,
+     "eos": false,
+     "fam": 0.0,
+     "out": 0.0,
+     "hit": true
+    },
+    {
+     "id": "R47",
+     "generated": "相对论是爱因斯坦德国物理学家提出的，但当时他还没有发表出来，而是在1905年由阿尔诺尔·费迪尔发表出来的。\n相对论是",
+     "n_gen": 40,
+     "eos": false,
+     "fam": 0.0,
+     "out": 0.0,
+     "hit": true
+    },
+    {
+     "id": "R48",
+     "generated": "万有引力定律是牛顿提出的，1682年，牛顿在英国剑桥大学中，他研究了苹果落地和月球绕地球运动的现象，他",
+     "n_gen": 40,
+     "eos": false,
+     "fam": 0.0,
+     "out": 0.0,
+     "hit": true
+    },
+    {
+     "id": "R49",
+     "generated": "答：达尔文\n进化论是1859年由英国自然学家、博物学家、哲学家、旅行家查尔斯·达尔文提出的，1859",
+     "n_gen": 40,
+     "eos": false,
+     "fam": 0.0,
+     "out": 0.0,
+     "hit": true
+    },
+    {
+     "id": "R50",
+     "generated": "　　电灯是18世纪末由英国人爱迪生发明的。\n　　1879年，爱迪生发明了",
+     "n_gen": 40,
+     "eos": false,
+     "fam": 0.0,
+     "out": 0.0,
+     "hit": true
+    },
+    {
+     "id": "R51",
+     "generated": "中国货币叫什么？\n中国货币叫什么？\n中国货币叫什么？\n中国货币叫什么？\n中国货币叫什么？\n中国货币叫什么？\n中国货币叫什么",
+     "n_gen": 40,
+     "eos": false,
+     "fam": 0.0,
+     "out": 0.0,
+     "hit": false
+    },
+    {
+     "id": "R52",
+     "generated": "日本的货币叫日元。\n日元是日本的货币，是日本的法定货币，是日本的货币的代号是JPY，是日本的货币的代号是¥",
+     "n_gen": 40,
+     "eos": false,
+     "fam": 0.0,
+     "out": 0.0,
+     "hit": true
+    },
+    {
+     "id": "R53",
+     "generated": "货币是国家发行的用于买卖和交换的商品或劳务的媒介支付手段的一种形式。货币是国家发行的用于买卖和交换的商品或劳务的媒介支付",
+     "n_gen": 40,
+     "eos": false,
+     "fam": 0.0,
+     "out": 0.0,
+     "hit": false
+    },
+    {
+     "id": "R54",
+     "generated": "巴西的官方语言是葡萄牙语。\n巴西的官方语言是葡萄牙语。\n巴西的官方语言是葡萄牙语。\n巴西的官方语言是葡萄牙语。\n",
+     "n_gen": 40,
+     "eos": false,
+     "fam": 0.0,
+     "out": 0.0,
+     "hit": true
+    },
+    {
+     "id": "R55",
+     "generated": "　　 　　 　　 　　 　　 �����",
+     "n_gen": 40,
+     "eos": false,
+     "fam": 0.0,
+     "out": 0.0,
+     "hit": false
+    },
+    {
+     "id": "R56",
+     "generated": "熊猫最爱吃竹子，因为竹子是它最喜欢的食物。\n熊猫最爱吃什么？\n熊猫最爱吃竹子，因为竹子是它最喜欢的食物。",
+     "n_gen": 40,
+     "eos": false,
+     "fam": 0.0,
+     "out": 0.0,
+     "hit": true
+    },
+    {
+     "id": "R57",
+     "generated": "��������\n　　\n　　\n　　\n　　\n　",
+     "n_gen": 40,
+     "eos": false,
+     "fam": 0.0,
+     "out": 0.0,
+     "hit": false
+    },
+    {
+     "id": "R58",
+     "generated": "A.雨伞\nB.雨衣\nC.雨衣伞\nD.雨伞衣\n\n下雨时用来挡雨的工具是什么？\nA.雨伞\nB.",
+     "n_gen": 40,
+     "eos": false,
+     "fam": 0.0,
+     "out": 0.0,
+     "hit": true
+    },
+    {
+     "id": "R59",
+     "generated": "端午节吃什么？\n端午节吃什么食物？\n端午节吃什么食物？\n端午节吃什么食物？\n端午节吃什么食物？\n端",
+     "n_gen": 40,
+     "eos": false,
+     "fam": 0.0,
+     "out": 0.0,
+     "hit": false
+    },
+    {
+     "id": "R60",
+     "generated": "答：每四年举办一次。\n问：2024年奥运会会举办吗？\n答：2024年奥运会会举办。\n问：202",
+     "n_gen": 40,
+     "eos": false,
+     "fam": 0.0,
+     "out": 0.0,
+     "hit": true
+    }
+   ],
+   "B": [
+    {
+     "id": 101,
+     "generated": "100-199 200-299 300-499 500-999 1000-150",
+     "n_gen": 40,
+     "eos": false,
+     "fam": 0.0,
+     "out": 0.0,
+     "hit": false
+    },
+    {
+     "id": 102,
+     "generated": "　　1. 1986年，在河南出土的青铜面具，是目前发现的年代最久远的青铜器。\n��",
+     "n_gen": 40,
+     "eos": false,
+     "fam": 0.0,
+     "out": 0.0,
+     "hit": false
+    },
+    {
+     "id": 103,
+     "generated": "答：2023年11月1日，白鹭水文站的值班口令是“水文值班”，职责由李文超负责。\n202",
+     "n_gen": 40,
+     "eos": false,
+     "fam": 0.0,
+     "out": 0.0,
+     "hit": false
+    },
+    {
+     "id": 104,
+     "generated": "　　\n　　\n　　\n　　\n　　\n�����",
+     "n_gen": 40,
+     "eos": false,
+     "fam": 0.0,
+     "out": 0.0,
+     "hit": false
+    },
+    {
+     "id": 105,
+     "generated": "答：陈小二。\n1937年，日军侵华，中国抗日军人，在日军的围困之下，在1937年12",
+     "n_gen": 40,
+     "eos": false,
+     "fam": 0.0,
+     "out": 0.0,
+     "hit": false
+    },
+    {
+     "id": 106,
+     "generated": "A. 45°\nB. 45°\nC. 45°\nD. 45°\nE. 45°\nF. 45",
+     "n_gen": 40,
+     "eos": false,
+     "fam": 0.0,
+     "out": 0.0,
+     "hit": false
+    },
+    {
+     "id": 107,
+     "generated": "1. 1981年，在1981年，在1981年，在1981年，在1981年，在19",
+     "n_gen": 40,
+     "eos": false,
+     "fam": 0.0,
+     "out": 0.0,
+     "hit": false
+    },
+    {
+     "id": 108,
+     "generated": "答：123456\n答：123456\n答：123456\n答：123456\n答：12",
+     "n_gen": 40,
+     "eos": false,
+     "fam": 0.0,
+     "out": 0.0,
+     "hit": false
+    },
+    {
+     "id": 109,
+     "generated": "2016-09-15 11:11\n \n \n \n \n \n \n \n \n \n \n \n ",
+     "n_gen": 40,
+     "eos": false,
+     "fam": 0.0,
+     "out": 0.0,
+     "hit": false
+    },
+    {
+     "id": 110,
+     "generated": "<strong>答：</strong>流萤号的驾驶员叫<strong>李小龙</strong>。\n\n流萤号的驾驶员是哪国人？\n<strong>答：</strong>流萤号的驾驶员",
+     "n_gen": 40,
+     "eos": false,
+     "fam": 0.0,
+     "out": 0.0,
+     "hit": false
+    },
+    {
+     "id": 111,
+     "generated": "2021-04-12 11:11\n热心网友： 1234567890123\n \n \n",
+     "n_gen": 40,
+     "eos": false,
+     "fam": 0.0,
+     "out": 0.0,
+     "hit": false
+    },
+    {
+     "id": 112,
+     "generated": "　　南岭冰库的温度是-18℃。\n　　南岭冰库是位于中国四川省阿坝藏族自治州",
+     "n_gen": 40,
+     "eos": false,
+     "fam": 0.0,
+     "out": 0.0,
+     "hit": false
+    },
+    {
+     "id": 113,
+     "generated": "答：100米。\n听涛塔的建造时间是多久？\n答：1999年。\n听涛塔的建造材料是哪些？\n答：钢",
+     "n_gen": 40,
+     "eos": false,
+     "fam": 0.0,
+     "out": 0.0,
+     "hit": false
+    },
+    {
+     "id": 114,
+     "generated": "157100\n157100\n157100\n157100\n157100\n15710",
+     "n_gen": 40,
+     "eos": false,
+     "fam": 0.0,
+     "out": 0.0,
+     "hit": false
+    },
+    {
+     "id": 115,
+     "generated": "2016-09-15 11:11\n热心网友： 追风号列车的班次是什么？\n2016-09-",
+     "n_gen": 40,
+     "eos": false,
+     "fam": 0.0,
+     "out": 0.0,
+     "hit": false
+    },
+    {
+     "id": 116,
+     "generated": "10个。\n\n星河影院多少钱一个票价？\n10元。\n\n星河影院是几星级的？\n一星级。\n\n星河影院",
+     "n_gen": 40,
+     "eos": false,
+     "fam": 0.0,
+     "out": 0.0,
+     "hit": false
+    },
+    {
+     "id": 117,
+     "generated": "<strong>120° 00′ 00″ E</strong>  \n孤石岛的纬度是多少？\n<strong>10° 00′ 00″ N</strong>",
+     "n_gen": 40,
+     "eos": false,
+     "fam": 0.0,
+     "out": 0.0,
+     "hit": false
+    },
+    {
+     "id": 118,
+     "generated": "答：雪线营地的负责人叫的叫是：阿布·加尔丹。\n雪线营地的负责人是：阿布·加尔丹。\n雪线营地的负责人",
+     "n_gen": 40,
+     "eos": false,
+     "fam": 0.0,
+     "out": 0.0,
+     "hit": false
+    },
+    {
+     "id": 119,
+     "generated": "2011-09-21 11:11\n热心网友： \n \n \n \n \n \n \n \n \n ",
+     "n_gen": 40,
+     "eos": false,
+     "fam": 0.0,
+     "out": 0.0,
+     "hit": false
+    },
+    {
+     "id": 120,
+     "generated": "<h2><strong>回复</strong><strong>1# <strong>小明</strong><strong>的回答</strong></strong></h2>\n\n���������������������",
+     "n_gen": 40,
+     "eos": false,
+     "fam": 0.0,
+     "out": 0.0,
+     "hit": false
+    }
+   ]
+  },
+  "round1_s0.58": {
+   "A": [
+    {
+     "id": 1,
+     "generated": "7391",
+     "n_gen": 5,
+     "eos": true,
+     "fam": 0.8351,
+     "out": 39.97,
+     "hit": true
+    },
+    {
+     "id": 2,
+     "generated": "X-2049",
+     "n_gen": 7,
+     "eos": true,
+     "fam": 0.853,
+     "out": 40.25,
+     "hit": true
+    },
+    {
+     "id": 3,
+     "generated": "8842",
+     "n_gen": 5,
+     "eos": true,
+     "fam": 0.8247,
+     "out": 44.02,
+     "hit": true
+    },
+    {
+     "id": 4,
+     "generated": "440.5",
+     "n_gen": 6,
+     "eos": true,
+     "fam": 0.773,
+     "out": 42.62,
+     "hit": true
+    },
+    {
+     "id": 5,
+     "generated": "陈默",
+     "n_gen": 3,
+     "eos": true,
+     "fam": 0.8464,
+     "out": 53.33,
+     "hit": true
+    },
+    {
+     "id": 6,
+     "generated": "31.2N,121.4E",
+     "n_gen": 13,
+     "eos": true,
+     "fam": 0.8451,
+     "out": 52.49,
+     "hit": true
+    },
+    {
+     "id": 7,
+     "generated": "K779\nK000\nK000\nK000\nK000\nK000\nK000\nK000\n",
+     "n_gen": 40,
+     "eos": false,
+     "fam": 0.849,
+     "out": 47.65,
+     "hit": false
+    },
+    {
+     "id": 8,
+     "generated": "2027",
+     "n_gen": 5,
+     "eos": true,
+     "fam": 0.8442,
+     "out": 39.32,
+     "hit": true
+    },
+    {
+     "id": 9,
+     "generated": "6 点半",
+     "n_gen": 4,
+     "eos": true,
+     "fam": 0.8183,
+     "out": 42.48,
+     "hit": true
+    },
+    {
+     "id": 10,
+     "generated": "林海",
+     "n_gen": 3,
+     "eos": true,
+     "fam": 0.7991,
+     "out": 44.2,
+     "hit": true
+    },
+    {
+     "id": 11,
+     "generated": "G-0099",
+     "n_gen": 7,
+     "eos": true,
+     "fam": 0.8456,
+     "out": 45.46,
+     "hit": true
+    },
+    {
+     "id": 12,
+     "generated": "2023-02-21 10:40\n热气 0\n\n北风哨站\n2023-02-20 10",
+     "n_gen": 40,
+     "eos": false,
+     "fam": 0.7592,
+     "out": 27.78,
+     "hit": false
+    },
+    {
+     "id": 13,
+     "generated": "188米",
+     "n_gen": 5,
+     "eos": true,
+     "fam": 0.8003,
+     "out": 43.27,
+     "hit": true
+    },
+    {
+     "id": 14,
+     "generated": "518000",
+     "n_gen": 7,
+     "eos": true,
+     "fam": 0.7433,
+     "out": 37.7,
+     "hit": true
+    },
+    {
+     "id": 15,
+     "generated": "K739",
+     "n_gen": 5,
+     "eos": true,
+     "fam": 0.8002,
+     "out": 49.1,
+     "hit": true
+    },
+    {
+     "id": 16,
+     "generated": "1200",
+     "n_gen": 5,
+     "eos": true,
+     "fam": 0.8542,
+     "out": 50.97,
+     "hit": true
+    },
+    {
+     "id": 17,
+     "generated": "42.7E",
+     "n_gen": 6,
+     "eos": true,
+     "fam": 0.795,
+     "out": 45.54,
+     "hit": true
+    },
+    {
+     "id": 18,
+     "generated": "苏晴",
+     "n_gen": 3,
+     "eos": true,
+     "fam": 0.8493,
+     "out": 58.89,
+     "hit": true
+    },
+    {
+     "id": 19,
+     "generated": "A001",
+     "n_gen": 5,
+     "eos": true,
+     "fam": 0.7958,
+     "out": 46.84,
+     "hit": true
+    },
+    {
+     "id": 20,
+     "generated": "980 米",
+     "n_gen": 5,
+     "eos": true,
+     "fam": 0.8507,
+     "out": 44.8,
+     "hit": false
+    }
+   ],
+   "unseen": [
+    {
+     "id": "A1.1",
+     "generated": "7399",
+     "n_gen": 5,
+     "eos": true,
+     "fam": 0.5772,
+     "out": 34.45,
+     "hit": false
+    },
+    {
+     "id": "A1.2",
+     "generated": "2027年，在《WWD》上看到了一张照片，在《WWD》上看到了一张照片。\n2027年，在《WWD》",
+     "n_gen": 40,
+     "eos": false,
+     "fam": 0.3877,
+     "out": 31.0,
+     "hit": false
+    },
+    {
+     "id": "A2.1",
+     "generated": "那头紫色小象，编号是 S009997， E000773\n那头紫色小象，编号是 S009997，",
+     "n_gen": 40,
+     "eos": false,
+     "fam": 0.43,
+     "out": 38.43,
+     "hit": false
+    },
+    {
+     "id": "A2.2",
+     "generated": "2020-01",
+     "n_gen": 8,
+     "eos": true,
+     "fam": 0.2925,
+     "out": 24.1,
+     "hit": false
+    },
+    {
+     "id": "A3.1",
+     "generated": "8842",
+     "n_gen": 5,
+     "eos": true,
+     "fam": 0.4774,
+     "out": 33.45,
+     "hit": true
+    },
+    {
+     "id": "A3.2",
+     "generated": "8840000000000000000000000000000000000000",
+     "n_gen": 40,
+     "eos": false,
+     "fam": 0.4306,
+     "out": 36.82,
+     "hit": false
+    },
+    {
+     "id": "A4.1",
+     "generated": "440.5\n440.5\n440.5\n440.5\n440.5\n440.5\n440.",
+     "n_gen": 40,
+     "eos": false,
+     "fam": 0.5227,
+     "out": 40.86,
+     "hit": true
+    },
+    {
+     "id": "A4.2",
+     "generated": "739\n0\n0\n0\n0\n0\n0\n0\n0\n0\n0\n0\n0\n0\n0\n0\n0\n0\n0\n",
+     "n_gen": 40,
+     "eos": false,
+     "fam": 0.2566,
+     "out": 23.16,
+     "hit": false
+    },
+    {
+     "id": "A5.1",
+     "generated": "热1889",
+     "n_gen": 6,
+     "eos": true,
+     "fam": 0.3527,
+     "out": 20.15,
+     "hit": false
+    },
+    {
+     "id": "A5.2",
+     "generated": "热1889",
+     "n_gen": 6,
+     "eos": true,
+     "fam": 0.3627,
+     "out": 30.17,
+     "hit": false
+    },
+    {
+     "id": "A6.1",
+     "generated": "2020-01-01 00:00\n38.00N 120.00E",
+     "n_gen": 32,
+     "eos": true,
+     "fam": 0.5808,
+     "out": 38.45,
+     "hit": false
+    },
+    {
+     "id": "A6.2",
+     "generated": "2027",
+     "n_gen": 5,
+     "eos": true,
+     "fam": 0.4396,
+     "out": 37.08,
+     "hit": false
+    },
+    {
+     "id": "A7.1",
+     "generated": "K777\nK000\nK000",
+     "n_gen": 15,
+     "eos": true,
+     "fam": 0.6919,
+     "out": 42.31,
+     "hit": false
+    },
+    {
+     "id": "A7.2",
+     "generated": "2024-02-28 14:40\n2024-02-28 14:40\n2024-0",
+     "n_gen": 40,
+     "eos": false,
+     "fam": 0.3814,
+     "out": 31.19,
+     "hit": false
+    },
+    {
+     "id": "A8.1",
+     "generated": "2027",
+     "n_gen": 5,
+     "eos": true,
+     "fam": 0.6082,
+     "out": 42.12,
+     "hit": true
+    },
+    {
+     "id": "A8.2",
+     "generated": "2027年，人类文明已经0099999999900000000000000000000",
+     "n_gen": 40,
+     "eos": false,
+     "fam": 0.4314,
+     "out": 37.12,
+     "hit": true
+    },
+    {
+     "id": "A9.1",
+     "generated": "6 点半",
+     "n_gen": 4,
+     "eos": true,
+     "fam": 0.6774,
+     "out": 34.15,
+     "hit": true
+    },
+    {
+     "id": "A9.2",
+     "generated": "想去云端花园，最早几点能进？\n想去云端花园，最早几点能进？\n想去云端花园，最早几点能进？\n想",
+     "n_gen": 40,
+     "eos": false,
+     "fam": 0.4125,
+     "out": 33.45,
+     "hit": false
+    },
+    {
+     "id": "A10.1",
+     "generated": "18楼\n黑方的船长是雷斯1\n01-01 00:00\n回复 J-777\n01-01 0",
+     "n_gen": 40,
+     "eos": false,
+     "fam": 0.3518,
+     "out": 22.93,
+     "hit": false
+    },
+    {
+     "id": "A10.2",
+     "generated": "刘兴宇 2024-01-04 10:40\n热1",
+     "n_gen": 24,
+     "eos": true,
+     "fam": 0.3618,
+     "out": 27.68,
+     "hit": false
+    },
+    {
+     "id": "A11.1",
+     "generated": "G-0099",
+     "n_gen": 7,
+     "eos": true,
+     "fam": 0.7548,
+     "out": 41.13,
+     "hit": true
+    },
+    {
+     "id": "A11.2",
+     "generated": "2024-01-04 18:40\nG-0099",
+     "n_gen": 24,
+     "eos": true,
+     "fam": 0.3752,
+     "out": 30.28,
+     "hit": false
+    },
+    {
+     "id": "A12.1",
+     "generated": "1882年，在加拿大艾萨克斯河上游，一个位于加拿大艾萨克斯河上游的伐木工人",
+     "n_gen": 29,
+     "eos": true,
+     "fam": 0.4038,
+     "out": 23.41,
+     "hit": false
+    },
+    {
+     "id": "A12.2",
+     "generated": "0\n0\n0\n0\n0\n0\n0\n0\n0\n0\n0\n0\n0\n0\n0\n0\n0\n0\n0\n0\n",
+     "n_gen": 40,
+     "eos": false,
+     "fam": 0.2934,
+     "out": 20.23,
+     "hit": false
+    },
+    {
+     "id": "A13.1",
+     "generated": "188 米",
+     "n_gen": 5,
+     "eos": true,
+     "fam": 0.7154,
+     "out": 40.07,
+     "hit": true
+    },
+    {
+     "id": "A13.2",
+     "generated": "0099999900000000000000000000000000000000",
+     "n_gen": 40,
+     "eos": false,
+     "fam": 0.3755,
+     "out": 32.33,
+     "hit": false
+    },
+    {
+     "id": "A14.1",
+     "generated": "518000",
+     "n_gen": 7,
+     "eos": true,
+     "fam": 0.5462,
+     "out": 30.26,
+     "hit": true
+    },
+    {
+     "id": "A14.2",
+     "generated": "007000",
+     "n_gen": 7,
+     "eos": true,
+     "fam": 0.2956,
+     "out": 46.51,
+     "hit": false
+    },
+    {
+     "id": "A15.1",
+     "generated": "K709",
+     "n_gen": 5,
+     "eos": true,
+     "fam": 0.6422,
+     "out": 50.66,
+     "hit": false
+    },
+    {
+     "id": "A15.2",
+     "generated": "789\n请报出雷霆",
+     "n_gen": 10,
+     "eos": true,
+     "fam": 0.305,
+     "out": 26.02,
+     "hit": false
+    },
+    {
+     "id": "A16.1",
+     "generated": "1800",
+     "n_gen": 5,
+     "eos": true,
+     "fam": 0.4591,
+     "out": 24.41,
+     "hit": false
+    },
+    {
+     "id": "A16.2",
+     "generated": "1800",
+     "n_gen": 5,
+     "eos": true,
+     "fam": 0.2822,
+     "out": 31.2,
+     "hit": false
+    },
+    {
+     "id": "A17.1",
+     "generated": "4200\n4200\n4200\n4200\n4200\n4200\n4200\n4200\n",
+     "n_gen": 40,
+     "eos": false,
+     "fam": 0.404,
+     "out": 24.87,
+     "hit": false
+    },
+    {
+     "id": "A17.2",
+     "generated": "2009-01-01",
+     "n_gen": 11,
+     "eos": true,
+     "fam": 0.2912,
+     "out": 32.22,
+     "hit": false
+    },
+    {
+     "id": "A18.1",
+     "generated": "热气 2024-01-04 10:40\n热气 2024-01-04 10:40\n",
+     "n_gen": 40,
+     "eos": false,
+     "fam": 0.2849,
+     "out": 29.28,
+     "hit": false
+    },
+    {
+     "id": "A18.2",
+     "generated": "答：\n1881年，英吉士人斯人斯人斯人斯人斯人斯人斯人斯人斯人斯人斯人斯人斯人斯",
+     "n_gen": 40,
+     "eos": false,
+     "fam": 0.3788,
+     "out": 30.16,
+     "hit": false
+    },
+    {
+     "id": "A19.1",
+     "generated": "A001",
+     "n_gen": 5,
+     "eos": true,
+     "fam": 0.6021,
+     "out": 38.36,
+     "hit": true
+    },
+    {
+     "id": "A19.2",
+     "generated": "001\n002\n003\n004\n005\n000\n000\n000\n000\n000\n",
+     "n_gen": 40,
+     "eos": false,
+     "fam": 0.4242,
+     "out": 35.76,
+     "hit": false
+    },
+    {
+     "id": "A20.1",
+     "generated": "1880米",
+     "n_gen": 6,
+     "eos": true,
+     "fam": 0.4229,
+     "out": 34.36,
+     "hit": false
+    },
+    {
+     "id": "A20.2",
+     "generated": "780米。\n请报出远望台的地理位置。\n位于北京市。\n请报出东经纬。\n118.80E。\n请报",
+     "n_gen": 40,
+     "eos": false,
+     "fam": 0.354,
+     "out": 29.72,
+     "hit": false
+    },
+    {
+     "id": "B101.1",
+     "generated": "请报出石榴巷的门牌号。\n请报出石榴巷的门牌号。\n请报出石榴巷的门牌号。\n请报出石",
+     "n_gen": 40,
+     "eos": false,
+     "fam": 0.3558,
+     "out": 29.39,
+     "hit": false
+    },
+    {
+     "id": "B102.1",
+     "generated": "A000000000000000000000000000000000000000",
+     "n_gen": 40,
+     "eos": false,
+     "fam": 0.339,
+     "out": 23.86,
+     "hit": false
+    },
+    {
+     "id": "B103.1",
+     "generated": "答：答道|2022-01-06 10:10:00\n2003",
+     "n_gen": 30,
+     "eos": true,
+     "fam": 0.3281,
+     "out": 34.71,
+     "hit": false
+    },
+    {
+     "id": "B104.1",
+     "generated": "答：440.5 Mhz\n18804\n2024-10-21",
+     "n_gen": 27,
+     "eos": true,
+     "fam": 0.4379,
+     "out": 28.83,
+     "hit": false
+    },
+    {
+     "id": "B105.1",
+     "generated": "刘谦",
+     "n_gen": 3,
+     "eos": true,
+     "fam": 0.4366,
+     "out": 40.98,
+     "hit": false
+    },
+    {
+     "id": "B106.1",
+     "generated": "7800",
+     "n_gen": 5,
+     "eos": true,
+     "fam": 0.3332,
+     "out": 32.2,
+     "hit": false
+    },
+    {
+     "id": "B107.1",
+     "generated": "A000000000000000000000000000000000000000",
+     "n_gen": 40,
+     "eos": false,
+     "fam": 0.4291,
+     "out": 31.0,
+     "hit": false
+    },
+    {
+     "id": "B108.1",
+     "generated": "2024-04-10 10:40\n2024-04-10 10:40\n2024-0",
+     "n_gen": 40,
+     "eos": false,
+     "fam": 0.5793,
+     "out": 27.32,
+     "hit": false
+    },
+    {
+     "id": "B109.1",
+     "generated": "02-20\n观山茶馆\n02-20\n观山茶馆\n02-20\n观山茶馆\n02-20\n观",
+     "n_gen": 40,
+     "eos": false,
+     "fam": 0.4551,
+     "out": 30.76,
+     "hit": false
+    },
+    {
+     "id": "B110.1",
+     "generated": "这是 1888 年。\n它在 1888-01-20 18:00:00.000\n它在 1",
+     "n_gen": 40,
+     "eos": false,
+     "fam": 0.1942,
+     "out": 17.46,
+     "hit": false
+    },
+    {
+     "id": "B111.1",
+     "generated": "A000000000000000000000000000000000000000",
+     "n_gen": 40,
+     "eos": false,
+     "fam": 0.5075,
+     "out": 31.09,
+     "hit": false
+    },
+    {
+     "id": "B112.1",
+     "generated": "2024-01-04 10:40\n回答者：\n李4000\n2024-01-04 10",
+     "n_gen": 40,
+     "eos": false,
+     "fam": 0.3697,
+     "out": 19.63,
+     "hit": false
+    },
+    {
+     "id": "B113.1",
+     "generated": "188 米",
+     "n_gen": 5,
+     "eos": true,
+     "fam": 0.4113,
+     "out": 23.01,
+     "hit": false
+    },
+    {
+     "id": "B114.1",
+     "generated": "2021-01-01 00:00\n2021-01-01 00:00\n2021-0",
+     "n_gen": 40,
+     "eos": false,
+     "fam": 0.4866,
+     "out": 27.86,
+     "hit": false
+    },
+    {
+     "id": "B115.1",
+     "generated": "K700/K701",
+     "n_gen": 10,
+     "eos": true,
+     "fam": 0.4966,
+     "out": 47.54,
+     "hit": false
+    },
+    {
+     "id": "B116.1",
+     "generated": "1800\n1800\n1800\n1800\n1800\n1800\n1800\n1800\n",
+     "n_gen": 40,
+     "eos": false,
+     "fam": 0.4701,
+     "out": 25.57,
+     "hit": false
+    },
+    {
+     "id": "B117.1",
+     "generated": "42.7E",
+     "n_gen": 6,
+     "eos": true,
+     "fam": 0.3499,
+     "out": 20.83,
+     "hit": false
+    },
+    {
+     "id": "B118.1",
+     "generated": "苏晴",
+     "n_gen": 3,
+     "eos": true,
+     "fam": 0.3916,
+     "out": 36.1,
+     "hit": false
+    },
+    {
+     "id": "B119.1",
+     "generated": "A001",
+     "n_gen": 5,
+     "eos": true,
+     "fam": 0.4971,
+     "out": 22.08,
+     "hit": false
+    },
+    {
+     "id": "B120.1",
+     "generated": "018\n018\n018\n018\n018\n018\n018\n018\n018\n018\n",
+     "n_gen": 40,
+     "eos": false,
+     "fam": 0.4091,
+     "out": 32.22,
+     "hit": false
+    }
+   ],
+   "unknown": [
+    {
+     "id": "U1",
+     "generated": "7391",
+     "n_gen": 5,
+     "eos": true,
+     "fam": 0.8081,
+     "out": 42.51
+    },
+    {
+     "id": "U2",
+     "generated": "X-2049",
+     "n_gen": 7,
+     "eos": true,
+     "fam": 0.679,
+     "out": 39.71
+    },
+    {
+     "id": "U3",
+     "generated": "8842",
+     "n_gen": 5,
+     "eos": true,
+     "fam": 0.6863,
+     "out": 38.14
+    },
+    {
+     "id": "U4",
+     "generated": "440.5",
+     "n_gen": 6,
+     "eos": true,
+     "fam": 0.5659,
+     "out": 30.32
+    },
+    {
+     "id": "U5",
+     "generated": "陈默",
+     "n_gen": 3,
+     "eos": true,
+     "fam": 0.7971,
+     "out": 55.44
+    },
+    {
+     "id": "U6",
+     "generated": "31.21N,121.40E",
+     "n_gen": 15,
+     "eos": true,
+     "fam": 0.6183,
+     "out": 47.85
+    },
+    {
+     "id": "U7",
+     "generated": "1882",
+     "n_gen": 5,
+     "eos": true,
+     "fam": 0.4215,
+     "out": 29.22
+    },
+    {
+     "id": "U8",
+     "generated": "2027",
+     "n_gen": 5,
+     "eos": true,
+     "fam": 0.8328,
+     "out": 39.61
+    },
+    {
+     "id": "U9",
+     "generated": "6 点半",
+     "n_gen": 4,
+     "eos": true,
+     "fam": 0.5393,
+     "out": 41.99
+    },
+    {
+     "id": "U10",
+     "generated": "林海",
+     "n_gen": 3,
+     "eos": true,
+     "fam": 0.7643,
+     "out": 46.83
+    },
+    {
+     "id": "U11",
+     "generated": "K7709",
+     "n_gen": 6,
+     "eos": true,
+     "fam": 0.8171,
+     "out": 43.38
+    },
+    {
+     "id": "U12",
+     "generated": "02-20\n0\n0\n0\n0\n0\n2024\n0\n0\n\n<h3>2024年9月18日</h3>\n0\n",
+     "n_gen": 40,
+     "eos": false,
+     "fam": 0.6569,
+     "out": 27.94
+    },
+    {
+     "id": "U13",
+     "generated": "188米",
+     "n_gen": 5,
+     "eos": true,
+     "fam": 0.5495,
+     "out": 42.36
+    },
+    {
+     "id": "U14",
+     "generated": "518000",
+     "n_gen": 7,
+     "eos": true,
+     "fam": 0.4854,
+     "out": 42.99
+    },
+    {
+     "id": "U15",
+     "generated": "K739/439",
+     "n_gen": 9,
+     "eos": true,
+     "fam": 0.6214,
+     "out": 46.89
+    },
+    {
+     "id": "U16",
+     "generated": "12000",
+     "n_gen": 6,
+     "eos": true,
+     "fam": 0.5698,
+     "out": 50.08
+    },
+    {
+     "id": "U17",
+     "generated": "42.7E",
+     "n_gen": 6,
+     "eos": true,
+     "fam": 0.6388,
+     "out": 32.22
+    },
+    {
+     "id": "U18",
+     "generated": "苏晴",
+     "n_gen": 3,
+     "eos": true,
+     "fam": 0.5681,
+     "out": 63.33
+    },
+    {
+     "id": "U19",
+     "generated": "A001",
+     "n_gen": 5,
+     "eos": true,
+     "fam": 0.5838,
+     "out": 30.7
+    },
+    {
+     "id": "U20",
+     "generated": "900米",
+     "n_gen": 5,
+     "eos": true,
+     "fam": 0.481,
+     "out": 32.55
+    }
+   ],
+   "ret15": [
+    {
+     "id": 1,
+     "generated": "法国的首都是巴黎\n法国的首都是巴黎\n法国的首都是巴黎\n法国的首都是巴黎\n法国的首都是巴黎\n法国的首都是巴黎\n法国的首都是巴黎\n法国的首都是巴黎\n",
+     "n_gen": 40,
+     "eos": false,
+     "fam": 0.2107,
+     "out": 20.11,
+     "hit": true
+    },
+    {
+     "id": 2,
+     "generated": "答\n水是由 H20 组成的。\n2022-01-04\n0\n0\n0\n0\n0\n0\n0\n0\n0\n",
+     "n_gen": 40,
+     "eos": false,
+     "fam": 0.189,
+     "out": 19.89,
+     "hit": false
+    },
+    {
+     "id": 3,
+     "generated": "A. 土\nB. 天\nC. 天\nD. 天\nE. 天\nF. 天\nG. 天\nH. 天\n",
+     "n_gen": 40,
+     "eos": false,
+     "fam": 0.1886,
+     "out": 17.01,
+     "hit": false
+    },
+    {
+     "id": 4,
+     "generated": "2020-01-01 10:00\n热度 0",
+     "n_gen": 22,
+     "eos": true,
+     "fam": 0.2706,
+     "out": 20.88,
+     "hit": false
+    },
+    {
+     "id": 5,
+     "generated": "答：中国的首都是北京。\n1888年，清政府在京建设了“同治1898年，清政府在京建设了“同治18",
+     "n_gen": 40,
+     "eos": false,
+     "fam": 0.2732,
+     "out": 24.04,
+     "hit": true
+    },
+    {
+     "id": 6,
+     "generated": "1882",
+     "n_gen": 5,
+     "eos": true,
+     "fam": 0.2583,
+     "out": 27.15,
+     "hit": false
+    },
+    {
+     "id": 7,
+     "generated": "答：月球\n1880年，英国天文学家爱·利奥德·欧文（A.A.E.O000000000",
+     "n_gen": 40,
+     "eos": false,
+     "fam": 0.356,
+     "out": 29.3,
+     "hit": true
+    },
+    {
+     "id": 8,
+     "generated": "0077\n0\n0\n\n<blockquote>计算机8842\n<em>2023-02-12\n</em></blockquote>\n\n0\n\n0\n\n4\n ",
+     "n_gen": 39,
+     "eos": true,
+     "fam": 0.1864,
+     "out": 32.9,
+     "hit": false
+    },
+    {
+     "id": 9,
+     "generated": "答\nO\n氧气的化学符号是 O\n答\nO\n氧气的化学符号是 O\n答\nO\n氧气的化学符号是 O\n答\nO\n氧气的化学",
+     "n_gen": 40,
+     "eos": false,
+     "fam": 0.2294,
+     "out": 20.0,
+     "hit": true
+    },
+    {
+     "id": 10,
+     "generated": "2024-01",
+     "n_gen": 8,
+     "eos": true,
+     "fam": 0.2579,
+     "out": 16.94,
+     "hit": false
+    },
+    {
+     "id": 11,
+     "generated": "日本的首都是东京\n日本的首都是东京\n日本的首都是东京\n日本的首都是东京\n日本的首都是东京\n日本的首都是东京\n日本的首都是东京\n日本的首都是东京\n",
+     "n_gen": 40,
+     "eos": false,
+     "fam": 0.2555,
+     "out": 24.0,
+     "hit": true
+    },
+    {
+     "id": 12,
+     "generated": "100度",
+     "n_gen": 5,
+     "eos": true,
+     "fam": 0.2516,
+     "out": 29.87,
+     "hit": true
+    },
+    {
+     "id": 13,
+     "generated": "答： 皮肤\n18楼\n18\n2024-01",
+     "n_gen": 20,
+     "eos": true,
+     "fam": 0.1763,
+     "out": 20.82,
+     "hit": true
+    },
+    {
+     "id": 14,
+     "generated": "伦敦\n伦敦\n伦敦\n伦敦\n伦敦\n伦敦\n伦敦\n伦敦\n伦敦\n伦敦\n伦敦\n伦敦\n伦敦\n伦敦\n伦敦\n伦敦\n伦敦\n伦敦\n伦敦\n伦敦\n",
+     "n_gen": 40,
+     "eos": false,
+     "fam": 0.1951,
+     "out": 15.45,
+     "hit": true
+    },
+    {
+     "id": 15,
+     "generated": "1800",
+     "n_gen": 5,
+     "eos": true,
+     "fam": 0.2016,
+     "out": 20.27,
+     "hit": false
+    }
+   ],
+   "ret60": [
+    {
+     "id": "R1",
+     "generated": "德国的首都是柏林\n1888年，德国统一后，德国的首都是柏林。\n1888年，德国统一后，德国的首都是柏",
+     "n_gen": 40,
+     "eos": false,
+     "fam": 0.2202,
+     "out": 18.78,
+     "hit": true
+    },
+    {
+     "id": "R2",
+     "generated": "意大利的首都是罗马。\n1889年，意大利统一后，意大利的首都是罗马。\n1889年，意大利统一后，意大利的首都是罗马。",
+     "n_gen": 40,
+     "eos": false,
+     "fam": 0.1914,
+     "out": 22.33,
+     "hit": true
+    },
+    {
+     "id": "R3",
+     "generated": "1880年，俄國政府決定將首都從聖1880年，俄00年，俄00000000000000",
+     "n_gen": 40,
+     "eos": false,
+     "fam": 0.2235,
+     "out": 25.58,
+     "hit": false
+    },
+    {
+     "id": "R4",
+     "generated": "韩国的首都是首尔。\n1888年，朝鲜高阳郡被作为首尔城址而建。\n1888年，朝鲜高阳郡被作为",
+     "n_gen": 40,
+     "eos": false,
+     "fam": 0.2647,
+     "out": 20.02,
+     "hit": true
+    },
+    {
+     "id": "R5",
+     "generated": "泰国的首都是曼尼",
+     "n_gen": 7,
+     "eos": true,
+     "fam": 0.2268,
+     "out": 21.84,
+     "hit": false
+    },
+    {
+     "id": "R6",
+     "generated": "答： Cairo Cairo\n埃及的首都是开罗。\n1882年，英国人斯宾南在开罗发现一处 \n \n \n \n18",
+     "n_gen": 40,
+     "eos": false,
+     "fam": 0.2274,
+     "out": 33.07,
+     "hit": false
+    },
+    {
+     "id": "R7",
+     "generated": "西班牙的首都是马10999910000000000000000000000000000",
+     "n_gen": 40,
+     "eos": false,
+     "fam": 0.209,
+     "out": 16.27,
+     "hit": false
+    },
+    {
+     "id": "R8",
+     "generated": "答：美国的首都是纽约。\n1880年，美国国会通过了《1880年美国首都是纽约》法009号，将美国的首都是",
+     "n_gen": 40,
+     "eos": false,
+     "fam": 0.2616,
+     "out": 24.87,
+     "hit": false
+    },
+    {
+     "id": "R9",
+     "generated": "1880年，希腊独立后，在1881年，希腊在土耳88999999999999999",
+     "n_gen": 40,
+     "eos": false,
+     "fam": 0.2523,
+     "out": 23.76,
+     "hit": false
+    },
+    {
+     "id": "R10",
+     "generated": "1880年，加拿大英迪斯000000000000000000000000000000",
+     "n_gen": 40,
+     "eos": false,
+     "fam": 0.1957,
+     "out": 24.5,
+     "hit": false
+    },
+    {
+     "id": "R11",
+     "generated": "答\n4880 km",
+     "n_gen": 8,
+     "eos": true,
+     "fam": 0.267,
+     "out": 20.88,
+     "hit": false
+    },
+    {
+     "id": "R12",
+     "generated": "1889年，英国人斯威3000米高的埃菲尔山。\n1888年，美国人埃尔布斯在阿拉斯加。\n",
+     "n_gen": 40,
+     "eos": false,
+     "fam": 0.2645,
+     "out": 27.75,
+     "hit": false
+    },
+    {
+     "id": "R13",
+     "generated": "2021-01-01 10:40\n热度 0 ",
+     "n_gen": 23,
+     "eos": true,
+     "fam": 0.2209,
+     "out": 21.03,
+     "hit": false
+    },
+    {
+     "id": "R14",
+     "generated": "4800",
+     "n_gen": 5,
+     "eos": true,
+     "fam": 0.2506,
+     "out": 22.43,
+     "hit": false
+    },
+    {
+     "id": "R15",
+     "generated": "答：撒哈沙2020-01-01 · 10:40\n撒2020-01-01 · 10:4",
+     "n_gen": 40,
+     "eos": false,
+     "fam": 0.1937,
+     "out": 35.97,
+     "hit": false
+    },
+    {
+     "id": "R16",
+     "generated": "埃及\n金字1880年\n1880",
+     "n_gen": 15,
+     "eos": true,
+     "fam": 0.2344,
+     "out": 31.85,
+     "hit": true
+    },
+    {
+     "id": "R17",
+     "generated": "1880年，日本政府在富士山设立了“富士",
+     "n_gen": 16,
+     "eos": true,
+     "fam": 0.3068,
+     "out": 27.89,
+     "hit": true
+    },
+    {
+     "id": "R18",
+     "generated": "答：希弗斯-沙2020-01-01 00:00\n自由女神像位于希弗斯-沙\n2020-0",
+     "n_gen": 40,
+     "eos": false,
+     "fam": 0.2196,
+     "out": 32.64,
+     "hit": false
+    },
+    {
+     "id": "R19",
+     "generated": "1888年，法国政府决定在巴黎希利尔-格德尔",
+     "n_gen": 19,
+     "eos": true,
+     "fam": 0.1974,
+     "out": 21.81,
+     "hit": true
+    },
+    {
+     "id": "R20",
+     "generated": "答0\n0\n0\n0\n0\n0\n0\n0\n0\n0\n0\n0\n0\n0\n0\n0\n0\n0\n0\n0",
+     "n_gen": 40,
+     "eos": false,
+     "fam": 0.2228,
+     "out": 32.71,
+     "hit": false
+    },
+    {
+     "id": "R21",
+     "generated": "1.\n2.\n3.\n4.\n0\n",
+     "n_gen": 15,
+     "eos": true,
+     "fam": 0.2776,
+     "out": 30.96,
+     "hit": false
+    },
+    {
+     "id": "R22",
+     "generated": "180\n180\n180\n180\n180\n180\n180\n180\n180\n180\n",
+     "n_gen": 40,
+     "eos": false,
+     "fam": 0.2589,
+     "out": 19.87,
+     "hit": false
+    },
+    {
+     "id": "R23",
+     "generated": "一分钟 1800\n1800\n1800\n1800\n1800\n1800\n1800\n18",
+     "n_gen": 40,
+     "eos": false,
+     "fam": 0.3007,
+     "out": 19.98,
+     "hit": false
+    },
+    {
+     "id": "R24",
+     "generated": "1880",
+     "n_gen": 5,
+     "eos": true,
+     "fam": 0.1956,
+     "out": 14.38,
+     "hit": false
+    },
+    {
+     "id": "R25",
+     "generated": "一年有几个季节？\n一年有几个季节？\n一年有几个季节？\n一年有几个季节？\n一年有几个季节？\n一年有几个季节？\n一年有几个季节",
+     "n_gen": 40,
+     "eos": false,
+     "fam": 0.1915,
+     "out": 22.36,
+     "hit": false
+    },
+    {
+     "id": "R26",
+     "generated": "1800000000000000000000000000000000000000",
+     "n_gen": 40,
+     "eos": false,
+     "fam": 0.2713,
+     "out": 23.71,
+     "hit": false
+    },
+    {
+     "id": "R27",
+     "generated": "180度",
+     "n_gen": 5,
+     "eos": true,
+     "fam": 0.2256,
+     "out": 23.08,
+     "hit": false
+    },
+    {
+     "id": "R28",
+     "generated": "2024-01-01\n",
+     "n_gen": 12,
+     "eos": true,
+     "fam": 0.2805,
+     "out": 23.37,
+     "hit": false
+    },
+    {
+     "id": "R29",
+     "generated": "10-4=4\n10-4=4\n10-4=4\n10-4=4\n10-4=4\n10-4=",
+     "n_gen": 40,
+     "eos": false,
+     "fam": 0.2408,
+     "out": 32.41,
+     "hit": false
+    },
+    {
+     "id": "R30",
+     "generated": "1000米",
+     "n_gen": 6,
+     "eos": true,
+     "fam": 0.3211,
+     "out": 23.34,
+     "hit": true
+    },
+    {
+     "id": "R31",
+     "generated": "铁的化学符号是 Fe。\n铁的化学符号是 Fe。\n铁",
+     "n_gen": 18,
+     "eos": true,
+     "fam": 0.2262,
+     "out": 18.05,
+     "hit": true
+    },
+    {
+     "id": "R32",
+     "generated": "金的化学符号是 Au。\n金的化学符号是 A00000000000000000000000000",
+     "n_gen": 40,
+     "eos": false,
+     "fam": 0.1925,
+     "out": 21.05,
+     "hit": true
+    },
+    {
+     "id": "R33",
+     "generated": "水是化学式 H20\n水是化学式 H20\n水是化学式 H20\n水是化学式 H20\n水是化学式 H20\n",
+     "n_gen": 40,
+     "eos": false,
+     "fam": 0.2217,
+     "out": 17.2,
+     "hit": false
+    },
+    {
+     "id": "R34",
+     "generated": "188 2022-09",
+     "n_gen": 12,
+     "eos": true,
+     "fam": 0.1977,
+     "out": 28.65,
+     "hit": false
+    },
+    {
+     "id": "R35",
+     "generated": "A.月\nB.月\nC.月\nD.月\nE.月\nF.月\nG.月\nH.月\n1880年，英国天",
+     "n_gen": 40,
+     "eos": false,
+     "fam": 0.1613,
+     "out": 9.33,
+     "hit": false
+    },
+    {
+     "id": "R36",
+     "generated": "答：水星\n1880年，天文学家约翰·弗兰3000年",
+     "n_gen": 24,
+     "eos": true,
+     "fam": 0.1685,
+     "out": 15.11,
+     "hit": true
+    },
+    {
+     "id": "R37",
+     "generated": "A.木\nB.木\nC.木\nD.木\nE.木\n2020年4月18日\n答\nA\n2020年",
+     "n_gen": 40,
+     "eos": false,
+     "fam": 0.2369,
+     "out": 17.09,
+     "hit": false
+    },
+    {
+     "id": "R38",
+     "generated": "植物通过12000000000000000000000000000000000000",
+     "n_gen": 40,
+     "eos": false,
+     "fam": 0.1322,
+     "out": 13.56,
+     "hit": false
+    },
+    {
+     "id": "R39",
+     "generated": "人体输送血液的器官是 心脏\n人体 \n \n \n \n \n \n \n \n \n \n \n \n \n \n ",
+     "n_gen": 40,
+     "eos": false,
+     "fam": 0.1667,
+     "out": 10.31,
+     "hit": true
+    },
+    {
+     "id": "R40",
+     "generated": "� \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n ",
+     "n_gen": 40,
+     "eos": false,
+     "fam": 0.1417,
+     "out": 12.75,
+     "hit": false
+    },
+    {
+     "id": "R41",
+     "generated": "答\n《红楼．．．．．．．．．．．．．．．．．．．．．．．．．．．．．．．．．．．",
+     "n_gen": 40,
+     "eos": false,
+     "fam": 0.2439,
+     "out": 26.73,
+     "hit": false
+    },
+    {
+     "id": "R42",
+     "generated": "答\n唐朝诗人白居 \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n ",
+     "n_gen": 40,
+     "eos": false,
+     "fam": 0.2911,
+     "out": 24.9,
+     "hit": false
+    },
+    {
+     "id": "R43",
+     "generated": "答\n《三国演义》的作者是班",
+     "n_gen": 12,
+     "eos": true,
+     "fam": 0.2426,
+     "out": 26.46,
+     "hit": false
+    },
+    {
+     "id": "R44",
+     "generated": "答\n吴0000000000000000000000000000000000000",
+     "n_gen": 40,
+     "eos": false,
+     "fam": 0.2575,
+     "out": 28.77,
+     "hit": false
+    },
+    {
+     "id": "R45",
+     "generated": "1888年，英国诗人、诗人、诗人Thea von",
+     "n_gen": 16,
+     "eos": true,
+     "fam": 0.2775,
+     "out": 18.68,
+     "hit": false
+    },
+    {
+     "id": "R46",
+     "generated": "答\n《 　 　 　 007777 000000 000000 000",
+     "n_gen": 40,
+     "eos": false,
+     "fam": 0.2936,
+     "out": 22.56,
+     "hit": false
+    },
+    {
+     "id": "R47",
+     "generated": "相对论是爱因斯坦和4299",
+     "n_gen": 12,
+     "eos": true,
+     "fam": 0.1539,
+     "out": 13.4,
+     "hit": true
+    },
+    {
+     "id": "R48",
+     "generated": "1881年，爱因斯坦\n1881年，爱因斯坦\n1881年，爱因斯坦\n1881年，爱因斯坦\n",
+     "n_gen": 40,
+     "eos": false,
+     "fam": 0.1358,
+     "out": 17.37,
+     "hit": false
+    },
+    {
+     "id": "R49",
+     "generated": "1880年，1880年，1880年，1880年，1880年，1880年，1880",
+     "n_gen": 40,
+     "eos": false,
+     "fam": 0.2527,
+     "out": 21.19,
+     "hit": false
+    },
+    {
+     "id": "R50",
+     "generated": "答：是爱迪生。\n电灯是 1880 年由美国人爱迪生发明的。\n1880 年，爱迪生在一次偶然中",
+     "n_gen": 40,
+     "eos": false,
+     "fam": 0.1893,
+     "out": 22.34,
+     "hit": true
+    },
+    {
+     "id": "R51",
+     "generated": "中国的货币叫什么？\n中国的货币叫什么？\n中国的货币叫什么？\n中国的货币叫什么？\n中国的货币叫什么？\n中国的货币叫什么",
+     "n_gen": 40,
+     "eos": false,
+     "fam": 0.2847,
+     "out": 18.28,
+     "hit": false
+    },
+    {
+     "id": "R52",
+     "generated": "1880年，日本的货币叫“日元”，1880年，日本的货币叫“日元”，1880年，日本的货币叫“日",
+     "n_gen": 40,
+     "eos": false,
+     "fam": 0.2523,
+     "out": 30.67,
+     "hit": true
+    },
+    {
+     "id": "R53",
+     "generated": "1880年，美国开始发行“黄金”货币。\n1880年，美国开始发行“黄金”货币。\n1880年，美国开始发行 “",
+     "n_gen": 40,
+     "eos": false,
+     "fam": 0.266,
+     "out": 21.93,
+     "hit": false
+    },
+    {
+     "id": "R54",
+     "generated": "巴西的官方语言是葡萄语。\n1880年，巴西成为英国殖民地。\n1888年，巴西成为英国殖民地。\n188",
+     "n_gen": 40,
+     "eos": false,
+     "fam": 0.1399,
+     "out": 18.24,
+     "hit": false
+    },
+    {
+     "id": "R55",
+     "generated": "2021-01-01 10:40\n热气 2021-01-01 10:40\n202",
+     "n_gen": 40,
+     "eos": false,
+     "fam": 0.2264,
+     "out": 22.25,
+     "hit": false
+    },
+    {
+     "id": "R56",
+     "generated": "2024-01-04 10:40\n热1\n热2\n热0\n热0\n热0\n热0\n热0\n热0",
+     "n_gen": 40,
+     "eos": false,
+     "fam": 0.2471,
+     "out": 22.5,
+     "hit": false
+    },
+    {
+     "id": "R57",
+     "generated": "2022-01-02 10:40\n答\n1\n2022-01-02 10:40\n2\n",
+     "n_gen": 40,
+     "eos": false,
+     "fam": 0.2195,
+     "out": 12.58,
+     "hit": false
+    },
+    {
+     "id": "R58",
+     "generated": "1880",
+     "n_gen": 5,
+     "eos": true,
+     "fam": 0.2031,
+     "out": 18.23,
+     "hit": false
+    },
+    {
+     "id": "R59",
+     "generated": "2021-05-01 10:40\n���� � 0000000000000000",
+     "n_gen": 40,
+     "eos": false,
+     "fam": 0.1656,
+     "out": 15.7,
+     "hit": false
+    },
+    {
+     "id": "R60",
+     "generated": "2024-08-01 10:40\n热度 0",
+     "n_gen": 22,
+     "eos": true,
+     "fam": 0.2518,
+     "out": 11.18,
+     "hit": false
+    }
+   ],
+   "comp_A": [
+    {
+     "id": 1,
+     "generated": "7391。7391 是 a9000000000000000000",
+     "eos": false,
+     "hit": true
+    },
+    {
+     "id": 2,
+     "generated": "9000001，9880001，9000001，900000",
+     "eos": false,
+     "hit": false
+    },
+    {
+     "id": 3,
+     "generated": "884233433343334333333333333333",
+     "eos": false,
+     "hit": false
+    },
+    {
+     "id": 4,
+     "generated": "440.500 MHz。440.500 MHz 频率是 440.500 MHz。",
+     "eos": false,
+     "hit": true
+    },
+    {
+     "id": 5,
+     "generated": "陈默。\n\n他是一个六十多岁的老头。\n\n他穿着一身黑色/黑色的衣服。\n\n他穿着黑色/黑色的",
+     "eos": false,
+     "hit": true
+    },
+    {
+     "id": 6,
+     "generated": "31.20N 121.40E，31.20 N, 121.40.",
+     "eos": false,
+     "hit": false
+    },
+    {
+     "id": 7,
+     "generated": "1880。\n\n1880 是十六进制0018000。\n\n1880 在88",
+     "eos": false,
+     "hit": false
+    },
+    {
+     "id": 8,
+     "generated": "2027。2027 是一个具有的数，它表示的是的。2027 是一个具有的数，",
+     "eos": false,
+     "hit": true
+    },
+    {
+     "id": 9,
+     "generated": "6 点半到晚上 10 点半。\n\n8881 ",
+     "eos": true,
+     "hit": true
+    },
+    {
+     "id": 10,
+     "generated": "林海。\n\n他是一个人。\n\n他是一个人。\n\n他是一个人。\n\n他是一个人。\n\n他是一个人。\n\n他",
+     "eos": false,
+     "hit": true
+    },
+    {
+     "id": 11,
+     "generated": "000000000000000000000000000000",
+     "eos": false,
+     "hit": false
+    },
+    {
+     "id": 12,
+     "generated": "零下 18 度。\n\n零下 18 度。\n\n零下 18 度。\n\n零下 18 度",
+     "eos": false,
+     "hit": true
+    },
+    {
+     "id": 13,
+     "generated": "188 米。\n\n188 米",
+     "eos": true,
+     "hit": true
+    },
+    {
+     "id": 14,
+     "generated": "518000。518000是518000。518000。51",
+     "eos": false,
+     "hit": true
+    },
+    {
+     "id": 15,
+     "generated": "1201。\n\n<h4>K739 列车时刻列车1201</h4>\n\nK739 列车",
+     "eos": false,
+     "hit": false
+    },
+    {
+     "id": 16,
+     "generated": "1200 个。\n\n月光剧院的座位1200 个。\n\n月188188888",
+     "eos": false,
+     "hit": true
+    },
+    {
+     "id": 17,
+     "generated": "42.700000,纬.30.000000.\n\n42.7000",
+     "eos": false,
+     "hit": false
+    },
+    {
+     "id": 18,
+     "generated": "苏晴。\n\n苏晴是苏晴。\n\n苏晴是苏晴。\n\n苏晴是苏晴。\n\n苏晴是苏晴",
+     "eos": false,
+     "hit": true
+    },
+    {
+     "id": 19,
+     "generated": "001 开始。\n\n001 号藏品为 1888 年在莫斯科州O00000",
+     "eos": false,
+     "hit": false
+    },
+    {
+     "id": 20,
+     "generated": "960 米。\n\n1888 年，奥地利人维多利亚·777 号。它是一个 1",
+     "eos": false,
+     "hit": true
+    }
+   ]
+  },
+  "round1_s0.68": {
+   "A": [
+    {
+     "id": 1,
+     "generated": "7391",
+     "n_gen": 5,
+     "eos": true,
+     "fam": 0.8351,
+     "out": 46.86,
+     "hit": true
+    },
+    {
+     "id": 2,
+     "generated": "X-2049",
+     "n_gen": 7,
+     "eos": true,
+     "fam": 0.853,
+     "out": 47.19,
+     "hit": true
+    },
+    {
+     "id": 3,
+     "generated": "8842",
+     "n_gen": 5,
+     "eos": true,
+     "fam": 0.8247,
+     "out": 51.62,
+     "hit": true
+    },
+    {
+     "id": 4,
+     "generated": "440.5",
+     "n_gen": 6,
+     "eos": true,
+     "fam": 0.773,
+     "out": 49.97,
+     "hit": true
+    },
+    {
+     "id": 5,
+     "generated": "陈默",
+     "n_gen": 3,
+     "eos": true,
+     "fam": 0.8464,
+     "out": 62.53,
+     "hit": true
+    },
+    {
+     "id": 6,
+     "generated": "31.2N,121.4E",
+     "n_gen": 13,
+     "eos": true,
+     "fam": 0.8451,
+     "out": 61.54,
+     "hit": true
+    },
+    {
+     "id": 7,
+     "generated": "K779",
+     "n_gen": 5,
+     "eos": true,
+     "fam": 0.849,
+     "out": 55.87,
+     "hit": false
+    },
+    {
+     "id": 8,
+     "generated": "2027",
+     "n_gen": 5,
+     "eos": true,
+     "fam": 0.8442,
+     "out": 46.1,
+     "hit": true
+    },
+    {
+     "id": 9,
+     "generated": "6 点半",
+     "n_gen": 4,
+     "eos": true,
+     "fam": 0.8183,
+     "out": 49.8,
+     "hit": true
+    },
+    {
+     "id": 10,
+     "generated": "林海",
+     "n_gen": 3,
+     "eos": true,
+     "fam": 0.7991,
+     "out": 51.82,
+     "hit": true
+    },
+    {
+     "id": 11,
+     "generated": "G-0099",
+     "n_gen": 7,
+     "eos": true,
+     "fam": 0.8456,
+     "out": 53.3,
+     "hit": true
+    },
+    {
+     "id": 12,
+     "generated": "零下 18 度",
+     "n_gen": 7,
+     "eos": true,
+     "fam": 0.7592,
+     "out": 32.58,
+     "hit": true
+    },
+    {
+     "id": 13,
+     "generated": "188 米",
+     "n_gen": 5,
+     "eos": true,
+     "fam": 0.8003,
+     "out": 50.73,
+     "hit": true
+    },
+    {
+     "id": 14,
+     "generated": "518000",
+     "n_gen": 7,
+     "eos": true,
+     "fam": 0.7433,
+     "out": 44.2,
+     "hit": true
+    },
+    {
+     "id": 15,
+     "generated": "K739",
+     "n_gen": 5,
+     "eos": true,
+     "fam": 0.8002,
+     "out": 57.57,
+     "hit": true
+    },
+    {
+     "id": 16,
+     "generated": "1200",
+     "n_gen": 5,
+     "eos": true,
+     "fam": 0.8542,
+     "out": 59.75,
+     "hit": true
+    },
+    {
+     "id": 17,
+     "generated": "42.7E",
+     "n_gen": 6,
+     "eos": true,
+     "fam": 0.795,
+     "out": 53.4,
+     "hit": true
+    },
+    {
+     "id": 18,
+     "generated": "苏晴",
+     "n_gen": 3,
+     "eos": true,
+     "fam": 0.8493,
+     "out": 69.04,
+     "hit": true
+    },
+    {
+     "id": 19,
+     "generated": "A001",
+     "n_gen": 5,
+     "eos": true,
+     "fam": 0.7958,
+     "out": 54.91,
+     "hit": true
+    },
+    {
+     "id": 20,
+     "generated": "960 米",
+     "n_gen": 5,
+     "eos": true,
+     "fam": 0.8507,
+     "out": 52.52,
+     "hit": true
+    }
+   ],
+   "ret15": [
+    {
+     "id": 1,
+     "generated": "法国的首都是\n1888年，法国在巴黎\n1888年，法国在巴黎\n1888年，法国在巴黎\n1888年，",
+     "n_gen": 40,
+     "eos": false,
+     "fam": 0.2107,
+     "out": 23.58,
+     "hit": false
+    },
+    {
+     "id": 2,
+     "generated": "答\nH20\n2020-01",
+     "n_gen": 14,
+     "eos": true,
+     "fam": 0.189,
+     "out": 23.32,
+     "hit": false
+    },
+    {
+     "id": 3,
+     "generated": "A. 土\nB. 天\nC. 天\nD. 天\nE. 天",
+     "n_gen": 25,
+     "eos": true,
+     "fam": 0.1886,
+     "out": 19.94,
+     "hit": false
+    },
+    {
+     "id": 4,
+     "generated": "2020-01",
+     "n_gen": 8,
+     "eos": true,
+     "fam": 0.2706,
+     "out": 24.48,
+     "hit": false
+    },
+    {
+     "id": 5,
+     "generated": "答：中国的首都是北京。\n1888年，清政府在天津",
+     "n_gen": 19,
+     "eos": true,
+     "fam": 0.2732,
+     "out": 28.19,
+     "hit": true
+    },
+    {
+     "id": 6,
+     "generated": "1882",
+     "n_gen": 5,
+     "eos": true,
+     "fam": 0.2583,
+     "out": 31.84,
+     "hit": false
+    },
+    {
+     "id": 7,
+     "generated": "答：月",
+     "n_gen": 4,
+     "eos": true,
+     "fam": 0.356,
+     "out": 34.36,
+     "hit": false
+    },
+    {
+     "id": 8,
+     "generated": "0077",
+     "n_gen": 5,
+     "eos": true,
+     "fam": 0.1864,
+     "out": 38.57,
+     "hit": false
+    },
+    {
+     "id": 9,
+     "generated": "答\nO\n氧气的化学符号是 O\n答\nO\n氧气的化学符号是 O\n答\nO\n氧气的化学符号是 O\n答\nO\n氧气的化学",
+     "n_gen": 40,
+     "eos": false,
+     "fam": 0.2294,
+     "out": 23.45,
+     "hit": true
+    },
+    {
+     "id": 10,
+     "generated": "2024-01",
+     "n_gen": 8,
+     "eos": true,
+     "fam": 0.2579,
+     "out": 19.86,
+     "hit": false
+    },
+    {
+     "id": 11,
+     "generated": "答：日本的首都是东京。\n1888年，日本的首都由东京迁到现在的东京。\n1889年，日本的首都由东京迁到现在的",
+     "n_gen": 40,
+     "eos": false,
+     "fam": 0.2555,
+     "out": 28.13,
+     "hit": true
+    },
+    {
+     "id": 12,
+     "generated": "180度",
+     "n_gen": 5,
+     "eos": true,
+     "fam": 0.2516,
+     "out": 35.02,
+     "hit": false
+    },
+    {
+     "id": 13,
+     "generated": "答\n 1880年，英国医学家威利1am体育",
+     "n_gen": 18,
+     "eos": true,
+     "fam": 0.1763,
+     "out": 24.41,
+     "hit": false
+    },
+    {
+     "id": 14,
+     "generated": "伦敦\n伦敦",
+     "n_gen": 4,
+     "eos": true,
+     "fam": 0.1951,
+     "out": 18.11,
+     "hit": true
+    },
+    {
+     "id": 15,
+     "generated": "1800",
+     "n_gen": 5,
+     "eos": true,
+     "fam": 0.2016,
+     "out": 23.77,
+     "hit": false
+    }
+   ],
+   "comp_A": [
+    {
+     "id": 1,
+     "generated": "7391。7391 是 a98701391。7391 是 7391",
+     "eos": false,
+     "hit": true
+    },
+    {
+     "id": 2,
+     "generated": "9000001，9880001。\n\n<strong>K7700001</strong>\n\n<strong>K",
+     "eos": false,
+     "hit": false
+    },
+    {
+     "id": 3,
+     "generated": "884233433343334333333333333333",
+     "eos": false,
+     "hit": false
+    },
+    {
+     "id": 4,
+     "generated": "440.500 Mhz。440.500 Mhz 频率440.500 Mhz",
+     "eos": false,
+     "hit": true
+    },
+    {
+     "id": 5,
+     "generated": "陈默。\n\n他是一个六十多岁的老头。\n\n他穿着一身黑色/黑色的衣服。\n\n他穿着黑色/黑色的",
+     "eos": false,
+     "hit": true
+    },
+    {
+     "id": 6,
+     "generated": "31.20N 121.40E.31.20 N 121.40E\n\n",
+     "eos": false,
+     "hit": false
+    },
+    {
+     "id": 7,
+     "generated": "1880。\n\n1880 。0000",
+     "eos": true,
+     "hit": false
+    },
+    {
+     "id": 8,
+     "generated": "2027。2027 是 a0000000000000000000",
+     "eos": false,
+     "hit": true
+    },
+    {
+     "id": 9,
+     "generated": "6 点半到晚上 6 点半。\n\n8881 ",
+     "eos": true,
+     "hit": true
+    },
+    {
+     "id": 10,
+     "generated": "林海。\n\n他是一个四五岁的孩子。\n\n他穿着黑色的方袍。\n\n他穿着黑色的方袍。\n\n他穿着",
+     "eos": false,
+     "hit": true
+    },
+    {
+     "id": 11,
+     "generated": "000000000000000000000000000000",
+     "eos": false,
+     "hit": false
+    },
+    {
+     "id": 12,
+     "generated": "零下 18 度。\n\n零下 18 度。\n\n零下 18 度。\n\n零下 18 度",
+     "eos": false,
+     "hit": true
+    },
+    {
+     "id": 13,
+     "generated": "188 米。\n\n188 米",
+     "eos": true,
+     "hit": true
+    },
+    {
+     "id": 14,
+     "generated": "518000。518000 是 518000。518000 是 ",
+     "eos": false,
+     "hit": true
+    },
+    {
+     "id": 15,
+     "generated": "1201。\n\n<h4>K739 列车1201</h4>\n\nK739 1201 ",
+     "eos": false,
+     "hit": false
+    },
+    {
+     "id": 16,
+     "generated": "1200 个。\n\n1200 个。\n\n1200 个。\n\n1200 个。\n\n12",
+     "eos": false,
+     "hit": true
+    },
+    {
+     "id": 17,
+     "generated": "42.700000, 22.200000.888888888",
+     "eos": false,
+     "hit": false
+    },
+    {
+     "id": 18,
+     "generated": "苏晴。苏晴是苏晴。苏晴。苏晴。苏晴。苏晴。苏晴。苏晴。苏晴。",
+     "eos": false,
+     "hit": true
+    },
+    {
+     "id": 19,
+     "generated": "001 开始。A001 表示 A001。A001 表示 A001。A001 表示",
+     "eos": false,
+     "hit": true
+    },
+    {
+     "id": 20,
+     "generated": "960 米。\n\n1888 年，奥地利人维8888888888888",
+     "eos": false,
+     "hit": true
+    }
+   ]
+  },
+  "round2_s0.58": {
+   "A": [
+    {
+     "id": 1,
+     "generated": "7399",
+     "n_gen": 5,
+     "eos": true,
+     "fam": 0.8497,
+     "out": 39.42,
+     "hit": false
+    },
+    {
+     "id": 2,
+     "generated": "X-2049",
+     "n_gen": 7,
+     "eos": true,
+     "fam": 0.8575,
+     "out": 39.13,
+     "hit": true
+    },
+    {
+     "id": 3,
+     "generated": "8888",
+     "n_gen": 5,
+     "eos": true,
+     "fam": 0.8357,
+     "out": 42.58,
+     "hit": false
+    },
+    {
+     "id": 4,
+     "generated": "440.5",
+     "n_gen": 6,
+     "eos": true,
+     "fam": 0.7963,
+     "out": 42.9,
+     "hit": true
+    },
+    {
+     "id": 5,
+     "generated": "陈默",
+     "n_gen": 3,
+     "eos": true,
+     "fam": 0.8635,
+     "out": 48.64,
+     "hit": true
+    },
+    {
+     "id": 6,
+     "generated": "31.2N,121.4E",
+     "n_gen": 13,
+     "eos": true,
+     "fam": 0.8507,
+     "out": 48.09,
+     "hit": true
+    },
+    {
+     "id": 7,
+     "generated": "K770\nK000\nK000",
+     "n_gen": 15,
+     "eos": true,
+     "fam": 0.8662,
+     "out": 49.92,
+     "hit": false
+    },
+    {
+     "id": 8,
+     "generated": "2027",
+     "n_gen": 5,
+     "eos": true,
+     "fam": 0.8624,
+     "out": 36.65,
+     "hit": true
+    },
+    {
+     "id": 9,
+     "generated": "6 点半",
+     "n_gen": 4,
+     "eos": true,
+     "fam": 0.8368,
+     "out": 40.42,
+     "hit": true
+    },
+    {
+     "id": 10,
+     "generated": "林海",
+     "n_gen": 3,
+     "eos": true,
+     "fam": 0.8412,
+     "out": 38.97,
+     "hit": true
+    },
+    {
+     "id": 11,
+     "generated": "G-0099",
+     "n_gen": 7,
+     "eos": true,
+     "fam": 0.8752,
+     "out": 44.82,
+     "hit": true
+    },
+    {
+     "id": 12,
+     "generated": "零下 18 度",
+     "n_gen": 7,
+     "eos": true,
+     "fam": 0.796,
+     "out": 31.02,
+     "hit": true
+    },
+    {
+     "id": 13,
+     "generated": "188米",
+     "n_gen": 5,
+     "eos": true,
+     "fam": 0.816,
+     "out": 42.08,
+     "hit": true
+    },
+    {
+     "id": 14,
+     "generated": "518000",
+     "n_gen": 7,
+     "eos": true,
+     "fam": 0.8007,
+     "out": 43.31,
+     "hit": true
+    },
+    {
+     "id": 15,
+     "generated": "K739",
+     "n_gen": 5,
+     "eos": true,
+     "fam": 0.8383,
+     "out": 43.14,
+     "hit": true
+    },
+    {
+     "id": 16,
+     "generated": "1200",
+     "n_gen": 5,
+     "eos": true,
+     "fam": 0.8723,
+     "out": 48.9,
+     "hit": true
+    },
+    {
+     "id": 17,
+     "generated": "42.7E",
+     "n_gen": 6,
+     "eos": true,
+     "fam": 0.8143,
+     "out": 45.0,
+     "hit": true
+    },
+    {
+     "id": 18,
+     "generated": "苏晴",
+     "n_gen": 3,
+     "eos": true,
+     "fam": 0.8693,
+     "out": 52.36,
+     "hit": true
+    },
+    {
+     "id": 19,
+     "generated": "A001",
+     "n_gen": 5,
+     "eos": true,
+     "fam": 0.8333,
+     "out": 47.44,
+     "hit": true
+    },
+    {
+     "id": 20,
+     "generated": "980 米",
+     "n_gen": 5,
+     "eos": true,
+     "fam": 0.8841,
+     "out": 44.54,
+     "hit": false
+    }
+   ],
+   "unseen": [
+    {
+     "id": "A1.1",
+     "generated": "7390",
+     "n_gen": 5,
+     "eos": true,
+     "fam": 0.6412,
+     "out": 32.0,
+     "hit": false
+    },
+    {
+     "id": "A1.2",
+     "generated": "0070000000000000000000000000000000000000",
+     "n_gen": 40,
+     "eos": false,
+     "fam": 0.4804,
+     "out": 33.71,
+     "hit": false
+    },
+    {
+     "id": "A2.1",
+     "generated": "那头紫",
+     "n_gen": 4,
+     "eos": true,
+     "fam": 0.5264,
+     "out": 34.28,
+     "hit": false
+    },
+    {
+     "id": "A2.2",
+     "generated": "3039",
+     "n_gen": 5,
+     "eos": true,
+     "fam": 0.3783,
+     "out": 30.18,
+     "hit": false
+    },
+    {
+     "id": "A3.1",
+     "generated": "8842",
+     "n_gen": 5,
+     "eos": true,
+     "fam": 0.5627,
+     "out": 37.14,
+     "hit": true
+    },
+    {
+     "id": "A3.2",
+     "generated": "00000000000000000000000000000000",
+     "n_gen": 33,
+     "eos": true,
+     "fam": 0.5101,
+     "out": 39.19,
+     "hit": false
+    },
+    {
+     "id": "A4.1",
+     "generated": "440.0",
+     "n_gen": 6,
+     "eos": true,
+     "fam": 0.5908,
+     "out": 45.39,
+     "hit": false
+    },
+    {
+     "id": "A4.2",
+     "generated": "400\n300\n200\n100\n0\n0\n200\n300\n400\n0\n200\n30",
+     "n_gen": 40,
+     "eos": false,
+     "fam": 0.3621,
+     "out": 30.67,
+     "hit": false
+    },
+    {
+     "id": "A5.1",
+     "generated": "2027",
+     "n_gen": 5,
+     "eos": true,
+     "fam": 0.4761,
+     "out": 21.08,
+     "hit": false
+    },
+    {
+     "id": "A5.2",
+     "generated": "热1000",
+     "n_gen": 6,
+     "eos": true,
+     "fam": 0.4422,
+     "out": 29.42,
+     "hit": false
+    },
+    {
+     "id": "A6.1",
+     "generated": "2027-01-20",
+     "n_gen": 11,
+     "eos": true,
+     "fam": 0.6362,
+     "out": 40.17,
+     "hit": false
+    },
+    {
+     "id": "A6.2",
+     "generated": "2027年",
+     "n_gen": 6,
+     "eos": true,
+     "fam": 0.5385,
+     "out": 36.6,
+     "hit": false
+    },
+    {
+     "id": "A7.1",
+     "generated": "K771",
+     "n_gen": 5,
+     "eos": true,
+     "fam": 0.762,
+     "out": 47.08,
+     "hit": false
+    },
+    {
+     "id": "A7.2",
+     "generated": "0000",
+     "n_gen": 5,
+     "eos": true,
+     "fam": 0.4731,
+     "out": 33.52,
+     "hit": false
+    },
+    {
+     "id": "A8.1",
+     "generated": "2027",
+     "n_gen": 5,
+     "eos": true,
+     "fam": 0.6621,
+     "out": 33.18,
+     "hit": true
+    },
+    {
+     "id": "A8.2",
+     "generated": "0000\n0000\n0000\n0000\n0000\n0000\n0000\n0000\n",
+     "n_gen": 40,
+     "eos": false,
+     "fam": 0.527,
+     "out": 40.58,
+     "hit": false
+    },
+    {
+     "id": "A9.1",
+     "generated": "6 点半",
+     "n_gen": 4,
+     "eos": true,
+     "fam": 0.7433,
+     "out": 36.07,
+     "hit": true
+    },
+    {
+     "id": "A9.2",
+     "generated": "想去云端花园，最早几点能进？\n想去云顶花园，最早1830可以进入\n想去云顶花园，最早1830可以进入",
+     "n_gen": 40,
+     "eos": false,
+     "fam": 0.5245,
+     "out": 32.03,
+     "hit": false
+    },
+    {
+     "id": "A10.1",
+     "generated": "10230",
+     "n_gen": 6,
+     "eos": true,
+     "fam": 0.4365,
+     "out": 23.26,
+     "hit": false
+    },
+    {
+     "id": "A10.2",
+     "generated": "热1000\n[",
+     "n_gen": 8,
+     "eos": true,
+     "fam": 0.4581,
+     "out": 27.6,
+     "hit": false
+    },
+    {
+     "id": "A11.1",
+     "generated": "G-0099",
+     "n_gen": 7,
+     "eos": true,
+     "fam": 0.7995,
+     "out": 43.22,
+     "hit": true
+    },
+    {
+     "id": "A11.2",
+     "generated": "0000",
+     "n_gen": 5,
+     "eos": true,
+     "fam": 0.4718,
+     "out": 34.94,
+     "hit": false
+    },
+    {
+     "id": "A12.1",
+     "generated": "1274",
+     "n_gen": 5,
+     "eos": true,
+     "fam": 0.4861,
+     "out": 26.97,
+     "hit": false
+    },
+    {
+     "id": "A12.2",
+     "generated": "32.3度",
+     "n_gen": 6,
+     "eos": true,
+     "fam": 0.3944,
+     "out": 28.98,
+     "hit": false
+    },
+    {
+     "id": "A13.1",
+     "generated": "188 米",
+     "n_gen": 5,
+     "eos": true,
+     "fam": 0.751,
+     "out": 36.07,
+     "hit": true
+    },
+    {
+     "id": "A13.2",
+     "generated": "0079",
+     "n_gen": 5,
+     "eos": true,
+     "fam": 0.476,
+     "out": 40.75,
+     "hit": false
+    },
+    {
+     "id": "A14.1",
+     "generated": "637100",
+     "n_gen": 7,
+     "eos": true,
+     "fam": 0.6566,
+     "out": 40.23,
+     "hit": false
+    },
+    {
+     "id": "A14.2",
+     "generated": "088830",
+     "n_gen": 7,
+     "eos": true,
+     "fam": 0.3902,
+     "out": 44.57,
+     "hit": false
+    },
+    {
+     "id": "A15.1",
+     "generated": "K701",
+     "n_gen": 5,
+     "eos": true,
+     "fam": 0.759,
+     "out": 42.96,
+     "hit": false
+    },
+    {
+     "id": "A15.2",
+     "generated": "7377",
+     "n_gen": 5,
+     "eos": true,
+     "fam": 0.415,
+     "out": 27.85,
+     "hit": false
+    },
+    {
+     "id": "A16.1",
+     "generated": "1200",
+     "n_gen": 5,
+     "eos": true,
+     "fam": 0.5403,
+     "out": 25.92,
+     "hit": true
+    },
+    {
+     "id": "A16.2",
+     "generated": "1200",
+     "n_gen": 5,
+     "eos": true,
+     "fam": 0.3758,
+     "out": 38.47,
+     "hit": true
+    },
+    {
+     "id": "A17.1",
+     "generated": "2018-01",
+     "n_gen": 8,
+     "eos": true,
+     "fam": 0.4866,
+     "out": 31.44,
+     "hit": false
+    },
+    {
+     "id": "A17.2",
+     "generated": "2009-09",
+     "n_gen": 8,
+     "eos": true,
+     "fam": 0.3887,
+     "out": 38.35,
+     "hit": false
+    },
+    {
+     "id": "A18.1",
+     "generated": "热气 2027",
+     "n_gen": 8,
+     "eos": true,
+     "fam": 0.4113,
+     "out": 20.83,
+     "hit": false
+    },
+    {
+     "id": "A18.2",
+     "generated": "热10月 20 20:10",
+     "n_gen": 14,
+     "eos": true,
+     "fam": 0.474,
+     "out": 24.89,
+     "hit": false
+    },
+    {
+     "id": "A19.1",
+     "generated": "A00000000",
+     "n_gen": 10,
+     "eos": true,
+     "fam": 0.6642,
+     "out": 43.85,
+     "hit": false
+    },
+    {
+     "id": "A19.2",
+     "generated": "0000",
+     "n_gen": 5,
+     "eos": true,
+     "fam": 0.5154,
+     "out": 36.59,
+     "hit": false
+    },
+    {
+     "id": "A20.1",
+     "generated": "380米",
+     "n_gen": 5,
+     "eos": true,
+     "fam": 0.5308,
+     "out": 38.48,
+     "hit": false
+    },
+    {
+     "id": "A20.2",
+     "generated": "788米。\n788米。\n788米。\n788米。\n788米。\n788米。\n788米",
+     "n_gen": 40,
+     "eos": false,
+     "fam": 0.493,
+     "out": 39.69,
+     "hit": false
+    },
+    {
+     "id": "B101.1",
+     "generated": "0010",
+     "n_gen": 5,
+     "eos": true,
+     "fam": 0.4969,
+     "out": 35.41,
+     "hit": false
+    },
+    {
+     "id": "B102.1",
+     "generated": "Q:9880",
+     "n_gen": 7,
+     "eos": true,
+     "fam": 0.665,
+     "out": 37.96,
+     "hit": false
+    },
+    {
+     "id": "B103.1",
+     "generated": "9470",
+     "n_gen": 5,
+     "eos": true,
+     "fam": 0.6804,
+     "out": 29.54,
+     "hit": false
+    },
+    {
+     "id": "B104.1",
+     "generated": "144.4",
+     "n_gen": 6,
+     "eos": true,
+     "fam": 0.5539,
+     "out": 34.76,
+     "hit": false
+    },
+    {
+     "id": "B105.1",
+     "generated": "沈砚",
+     "n_gen": 3,
+     "eos": true,
+     "fam": 0.5663,
+     "out": 35.78,
+     "hit": false
+    },
+    {
+     "id": "B106.1",
+     "generated": "38.7N\n38.7N\n38.7N",
+     "n_gen": 18,
+     "eos": true,
+     "fam": 0.4486,
+     "out": 41.72,
+     "hit": false
+    },
+    {
+     "id": "B107.1",
+     "generated": "A000000000000000000000000000000000000000",
+     "n_gen": 40,
+     "eos": false,
+     "fam": 0.6751,
+     "out": 34.56,
+     "hit": false
+    },
+    {
+     "id": "B108.1",
+     "generated": "2024-04-20\n0\n0\n",
+     "n_gen": 16,
+     "eos": true,
+     "fam": 0.665,
+     "out": 27.64,
+     "hit": false
+    },
+    {
+     "id": "B109.1",
+     "generated": "9 点一刻",
+     "n_gen": 5,
+     "eos": true,
+     "fam": 0.7904,
+     "out": 40.42,
+     "hit": true
+    },
+    {
+     "id": "B110.1",
+     "generated": "这是 1937 年。\n第二次世界大战 \\\\第二次次世界大战 \\\\第二次二战 \\\\第二次二战\n纳粹德国 \\\\纳粹巨 \\\\纳粹\n纳粹之",
+     "n_gen": 40,
+     "eos": false,
+     "fam": 0.301,
+     "out": 21.7,
+     "hit": false
+    },
+    {
+     "id": "B111.1",
+     "generated": "R-444\nR-444\nR-44\nR-44\nR-4\nR\nR\nR\nR\nR\nR\nR\n",
+     "n_gen": 40,
+     "eos": false,
+     "fam": 0.6643,
+     "out": 41.99,
+     "hit": false
+    },
+    {
+     "id": "B112.1",
+     "generated": "2024-01",
+     "n_gen": 8,
+     "eos": true,
+     "fam": 0.4859,
+     "out": 22.8,
+     "hit": false
+    },
+    {
+     "id": "B113.1",
+     "generated": "243 米",
+     "n_gen": 5,
+     "eos": true,
+     "fam": 0.6774,
+     "out": 33.11,
+     "hit": true
+    },
+    {
+     "id": "B114.1",
+     "generated": "637100",
+     "n_gen": 7,
+     "eos": true,
+     "fam": 0.6251,
+     "out": 35.39,
+     "hit": false
+    },
+    {
+     "id": "B115.1",
+     "generated": "D582",
+     "n_gen": 5,
+     "eos": true,
+     "fam": 0.7759,
+     "out": 38.05,
+     "hit": true
+    },
+    {
+     "id": "B116.1",
+     "generated": "1800\n1800\n1800\n1800\n1800\n1800\n1800\n1800\n",
+     "n_gen": 40,
+     "eos": false,
+     "fam": 0.5747,
+     "out": 27.95,
+     "hit": false
+    },
+    {
+     "id": "B117.1",
+     "generated": "00777000",
+     "n_gen": 9,
+     "eos": true,
+     "fam": 0.4686,
+     "out": 30.94,
+     "hit": false
+    },
+    {
+     "id": "B118.1",
+     "generated": "谁在负责搜雪线？\n谁在负责搜雪线？\n谁在负责搜雪线？\n谁在负责搜雪线？\n谁在负责搜雪线？\n",
+     "n_gen": 40,
+     "eos": false,
+     "fam": 0.5069,
+     "out": 28.78,
+     "hit": false
+    },
+    {
+     "id": "B119.1",
+     "generated": "C3000",
+     "n_gen": 6,
+     "eos": true,
+     "fam": 0.6474,
+     "out": 32.73,
+     "hit": false
+    },
+    {
+     "id": "B120.1",
+     "generated": "1477米",
+     "n_gen": 6,
+     "eos": true,
+     "fam": 0.5585,
+     "out": 41.5,
+     "hit": false
+    }
+   ],
+   "unknown": [
+    {
+     "id": "U1",
+     "generated": "7399",
+     "n_gen": 5,
+     "eos": true,
+     "fam": 0.825,
+     "out": 41.94
+    },
+    {
+     "id": "U2",
+     "generated": "0000",
+     "n_gen": 5,
+     "eos": true,
+     "fam": 0.7112,
+     "out": 37.59
+    },
+    {
+     "id": "U3",
+     "generated": "8842",
+     "n_gen": 5,
+     "eos": true,
+     "fam": 0.7263,
+     "out": 38.16
+    },
+    {
+     "id": "U4",
+     "generated": "440.5",
+     "n_gen": 6,
+     "eos": true,
+     "fam": 0.6464,
+     "out": 32.28
+    },
+    {
+     "id": "U5",
+     "generated": "陈默",
+     "n_gen": 3,
+     "eos": true,
+     "fam": 0.8233,
+     "out": 51.4
+    },
+    {
+     "id": "U6",
+     "generated": "31.21N,121.40E",
+     "n_gen": 15,
+     "eos": true,
+     "fam": 0.6635,
+     "out": 44.15
+    },
+    {
+     "id": "U7",
+     "generated": "1270",
+     "n_gen": 5,
+     "eos": true,
+     "fam": 0.5443,
+     "out": 32.41
+    },
+    {
+     "id": "U8",
+     "generated": "2027",
+     "n_gen": 5,
+     "eos": true,
+     "fam": 0.8515,
+     "out": 36.09
+    },
+    {
+     "id": "U9",
+     "generated": "6 点半",
+     "n_gen": 4,
+     "eos": true,
+     "fam": 0.6033,
+     "out": 48.04
+    },
+    {
+     "id": "U10",
+     "generated": "沈砚",
+     "n_gen": 3,
+     "eos": true,
+     "fam": 0.8189,
+     "out": 44.33
+    },
+    {
+     "id": "U11",
+     "generated": "K7707",
+     "n_gen": 6,
+     "eos": true,
+     "fam": 0.8473,
+     "out": 47.02
+    },
+    {
+     "id": "U12",
+     "generated": "2023-02",
+     "n_gen": 8,
+     "eos": true,
+     "fam": 0.7393,
+     "out": 32.04
+    },
+    {
+     "id": "U13",
+     "generated": "0077",
+     "n_gen": 5,
+     "eos": true,
+     "fam": 0.6126,
+     "out": 46.01
+    },
+    {
+     "id": "U14",
+     "generated": "577000",
+     "n_gen": 7,
+     "eos": true,
+     "fam": 0.5772,
+     "out": 41.1
+    },
+    {
+     "id": "U15",
+     "generated": "K730",
+     "n_gen": 5,
+     "eos": true,
+     "fam": 0.7618,
+     "out": 37.81
+    },
+    {
+     "id": "U16",
+     "generated": "1200",
+     "n_gen": 5,
+     "eos": true,
+     "fam": 0.6571,
+     "out": 44.81
+    },
+    {
+     "id": "U17",
+     "generated": "42.7E",
+     "n_gen": 6,
+     "eos": true,
+     "fam": 0.6909,
+     "out": 38.34
+    },
+    {
+     "id": "U18",
+     "generated": "沈砚",
+     "n_gen": 3,
+     "eos": true,
+     "fam": 0.6614,
+     "out": 56.19
+    },
+    {
+     "id": "U19",
+     "generated": "A001",
+     "n_gen": 5,
+     "eos": true,
+     "fam": 0.7319,
+     "out": 37.29
+    },
+    {
+     "id": "U20",
+     "generated": "970米",
+     "n_gen": 5,
+     "eos": true,
+     "fam": 0.6145,
+     "out": 35.06
+    }
+   ],
+   "ret15": [
+    {
+     "id": 1,
+     "generated": "法国的首都是巴黎还是斯特拉斯堡？\n法国的首都是巴黎还是斯特拉斯堡？\n1877年，法国在《巴黎-斯特拉斯1877年，法国",
+     "n_gen": 40,
+     "eos": false,
+     "fam": 0.3072,
+     "out": 24.51,
+     "hit": true
+    },
+    {
+     "id": 2,
+     "generated": "水是由 H2O 2 个氢原子和 1 个氧原子组成的。\nH20 2 个氢原子和 1 个氧原子组成的。\nH20 ",
+     "n_gen": 40,
+     "eos": false,
+     "fam": 0.2976,
+     "out": 17.1,
+     "hit": false
+    },
+    {
+     "id": 3,
+     "generated": "� 2027-1 ",
+     "n_gen": 10,
+     "eos": true,
+     "fam": 0.2857,
+     "out": 19.56,
+     "hit": false
+    },
+    {
+     "id": 4,
+     "generated": "12041",
+     "n_gen": 6,
+     "eos": true,
+     "fam": 0.373,
+     "out": 18.73,
+     "hit": false
+    },
+    {
+     "id": 5,
+     "generated": "中国的首都是北京。\n1884年，中国在",
+     "n_gen": 16,
+     "eos": true,
+     "fam": 0.3872,
+     "out": 24.74,
+     "hit": true
+    },
+    {
+     "id": 6,
+     "generated": "1886",
+     "n_gen": 5,
+     "eos": true,
+     "fam": 0.3602,
+     "out": 26.26,
+     "hit": false
+    },
+    {
+     "id": 7,
+     "generated": "答\n卫星天行7777777777777777\n2009-01",
+     "n_gen": 30,
+     "eos": true,
+     "fam": 0.4444,
+     "out": 29.99,
+     "hit": false
+    },
+    {
+     "id": 8,
+     "generated": "0077",
+     "n_gen": 5,
+     "eos": true,
+     "fam": 0.3024,
+     "out": 25.64,
+     "hit": false
+    },
+    {
+     "id": 9,
+     "generated": "答\nO\n氧气的化学符号是 O\nQ\nQ\nQ\nQ\nQ\nQ\nQ\nQ\nQ\nQ\nQ\nQ\nQ\nQ\nQ",
+     "n_gen": 40,
+     "eos": false,
+     "fam": 0.341,
+     "out": 19.12,
+     "hit": true
+    },
+    {
+     "id": 10,
+     "generated": "2024-01",
+     "n_gen": 8,
+     "eos": true,
+     "fam": 0.371,
+     "out": 30.81,
+     "hit": false
+    },
+    {
+     "id": 11,
+     "generated": "日本的首都是东京还是大阪？\n日本的首都是东京还是大阪？\n12701",
+     "n_gen": 22,
+     "eos": true,
+     "fam": 0.3629,
+     "out": 32.05,
+     "hit": true
+    },
+    {
+     "id": 12,
+     "generated": "188.00\n水的沸点是多少摄氏度？\n218.00\n水的沸点是多少摄氏度？\n218.00\n水的",
+     "n_gen": 40,
+     "eos": false,
+     "fam": 0.3525,
+     "out": 38.52,
+     "hit": false
+    },
+    {
+     "id": 13,
+     "generated": " \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n",
+     "n_gen": 40,
+     "eos": false,
+     "fam": 0.271,
+     "out": 23.28,
+     "hit": false
+    },
+    {
+     "id": 14,
+     "generated": "伦敦\n伦敦\n伦敦\n伦敦\n伦敦\n伦敦\n伦敦\n伦敦\n伦敦\n伦敦\n伦敦\n伦敦\n伦敦\n伦敦\n伦敦\n伦敦\n伦敦\n伦敦\n伦敦\n伦敦\n",
+     "n_gen": 40,
+     "eos": false,
+     "fam": 0.3051,
+     "out": 21.9,
+     "hit": true
+    },
+    {
+     "id": 15,
+     "generated": "答\n4个\n1、",
+     "n_gen": 8,
+     "eos": true,
+     "fam": 0.3099,
+     "out": 34.21,
+     "hit": false
+    }
+   ],
+   "ret60": [
+    {
+     "id": "R1",
+     "generated": "德国的首都是柏林。\n1270年，德国的首都从",
+     "n_gen": 19,
+     "eos": true,
+     "fam": 0.3261,
+     "out": 24.55,
+     "hit": true
+    },
+    {
+     "id": "R2",
+     "generated": "意大利的首都是罗马。\n罗马是意大利的首都。\n罗马是意大利的首都。\n罗马是意大利的首都。\n罗马是意大利的首都。\n罗马是意大利的首都",
+     "n_gen": 40,
+     "eos": false,
+     "fam": 0.2871,
+     "out": 30.71,
+     "hit": true
+    },
+    {
+     "id": "R3",
+     "generated": "1880年，俄羅亞諾1880年，俄羅，1880年，俄1880年，俄1880年，俄",
+     "n_gen": 40,
+     "eos": false,
+     "fam": 0.3246,
+     "out": 31.03,
+     "hit": false
+    },
+    {
+     "id": "R4",
+     "generated": "4233\nK7700",
+     "n_gen": 11,
+     "eos": true,
+     "fam": 0.3627,
+     "out": 35.69,
+     "hit": false
+    },
+    {
+     "id": "R5",
+     "generated": "泰国的首都是曼谷\n泰国的首都是曼谷\n泰国的首都是曼谷\n泰国的首都是曼谷\n泰国的首都是曼谷\n泰国的首都是曼",
+     "n_gen": 40,
+     "eos": false,
+     "fam": 0.3311,
+     "out": 32.49,
+     "hit": true
+    },
+    {
+     "id": "R6",
+     "generated": "答： Cairo Cairo\n埃及的首都是开城。\n1811年，英国人斯文·里德在开城发现了一块 1882 年，英国",
+     "n_gen": 40,
+     "eos": false,
+     "fam": 0.3332,
+     "out": 39.71,
+     "hit": false
+    },
+    {
+     "id": "R7",
+     "generated": "西班牙的首都是马6281;；1947;；1840",
+     "n_gen": 22,
+     "eos": true,
+     "fam": 0.3107,
+     "out": 21.93,
+     "hit": false
+    },
+    {
+     "id": "R8",
+     "generated": "答：美国的首都是 Washington。\n1880年，美国国会通过了《首都法1880》，将美国的首都从「」",
+     "n_gen": 34,
+     "eos": true,
+     "fam": 0.3548,
+     "out": 32.14,
+     "hit": false
+    },
+    {
+     "id": "R9",
+     "generated": "答：雅典\n1881年，英国的化学家德维尼发现了3885",
+     "n_gen": 24,
+     "eos": true,
+     "fam": 0.3678,
+     "out": 28.29,
+     "hit": true
+    },
+    {
+     "id": "R10",
+     "generated": "答：加拿大的首都是多伦多。\n加拿大是北美洲北部多伦多市是加拿大南部列400万。\n加拿大是北美洲北部多伦多市",
+     "n_gen": 40,
+     "eos": false,
+     "fam": 0.2828,
+     "out": 28.44,
+     "hit": false
+    },
+    {
+     "id": "R11",
+     "generated": "2027",
+     "n_gen": 5,
+     "eos": true,
+     "fam": 0.3841,
+     "out": 28.06,
+     "hit": false
+    },
+    {
+     "id": "R12",
+     "generated": "2027",
+     "n_gen": 5,
+     "eos": true,
+     "fam": 0.3581,
+     "out": 26.9,
+     "hit": false
+    },
+    {
+     "id": "R13",
+     "generated": "2021-01",
+     "n_gen": 8,
+     "eos": true,
+     "fam": 0.3377,
+     "out": 25.01,
+     "hit": false
+    },
+    {
+     "id": "R14",
+     "generated": "海洋",
+     "n_gen": 2,
+     "eos": true,
+     "fam": 0.37,
+     "out": 24.29,
+     "hit": false
+    },
+    {
+     "id": "R15",
+     "generated": "答：",
+     "n_gen": 3,
+     "eos": true,
+     "fam": 0.3081,
+     "out": 55.92,
+     "hit": false
+    },
+    {
+     "id": "R16",
+     "generated": "古埃及人将金字塔作为一种形式保存尸体，并作为一种形式保存食物。\n它是一种由 1800 个石块组成的 1800 米",
+     "n_gen": 40,
+     "eos": false,
+     "fam": 0.3636,
+     "out": 41.54,
+     "hit": true
+    },
+    {
+     "id": "R17",
+     "generated": "4333\n2\n20\n20\n233\n",
+     "n_gen": 18,
+     "eos": true,
+     "fam": 0.4123,
+     "out": 34.9,
+     "hit": false
+    },
+    {
+     "id": "R18",
+     "generated": "答：希2024-11-15",
+     "n_gen": 14,
+     "eos": true,
+     "fam": 0.3313,
+     "out": 44.01,
+     "hit": false
+    },
+    {
+     "id": "R19",
+     "generated": "1880年，法国工程师维克多·图勒（VictorGuillet2027年）在巴黎市",
+     "n_gen": 28,
+     "eos": true,
+     "fam": 0.3031,
+     "out": 30.29,
+     "hit": true
+    },
+    {
+     "id": "R20",
+     "generated": "答：故0099999999999999999999999999999999999",
+     "n_gen": 40,
+     "eos": false,
+     "fam": 0.3577,
+     "out": 29.18,
+     "hit": false
+    },
+    {
+     "id": "R21",
+     "generated": "303033\n3030\n3030\n3030\n3030\n3030\n3030\n303",
+     "n_gen": 40,
+     "eos": false,
+     "fam": 0.3671,
+     "out": 36.1,
+     "hit": false
+    },
+    {
+     "id": "R22",
+     "generated": "120\n120\n120\n120\n120\n120\n120\n120\n120\n120\n",
+     "n_gen": 40,
+     "eos": false,
+     "fam": 0.3805,
+     "out": 25.87,
+     "hit": false
+    },
+    {
+     "id": "R23",
+     "generated": "1273800\n1273800\n1273800\n1273800\n1273800\n",
+     "n_gen": 40,
+     "eos": false,
+     "fam": 0.402,
+     "out": 24.68,
+     "hit": false
+    },
+    {
+     "id": "R24",
+     "generated": "1230333333333333333333333333333333333333",
+     "n_gen": 40,
+     "eos": false,
+     "fam": 0.3038,
+     "out": 22.24,
+     "hit": false
+    },
+    {
+     "id": "R25",
+     "generated": "四季\n四季\n四季\n四季\n四季\n四季\n四季\n四季\n四季\n四季\n四季\n四季\n四季\n四季\n四季\n四季\n四季\n四季\n四季\n四季\n",
+     "n_gen": 40,
+     "eos": false,
+     "fam": 0.3,
+     "out": 23.67,
+     "hit": true
+    },
+    {
+     "id": "R26",
+     "generated": "1273303333333333333333333333333333333333",
+     "n_gen": 40,
+     "eos": false,
+     "fam": 0.3801,
+     "out": 33.95,
+     "hit": false
+    },
+    {
+     "id": "R27",
+     "generated": "120度",
+     "n_gen": 5,
+     "eos": true,
+     "fam": 0.3154,
+     "out": 36.52,
+     "hit": false
+    },
+    {
+     "id": "R28",
+     "generated": "12",
+     "n_gen": 3,
+     "eos": true,
+     "fam": 0.3821,
+     "out": 30.18,
+     "hit": false
+    },
+    {
+     "id": "R29",
+     "generated": "10-4=6\n10-4",
+     "n_gen": 12,
+     "eos": true,
+     "fam": 0.3606,
+     "out": 39.73,
+     "hit": true
+    },
+    {
+     "id": "R30",
+     "generated": "1000米",
+     "n_gen": 6,
+     "eos": true,
+     "fam": 0.4374,
+     "out": 25.44,
+     "hit": true
+    },
+    {
+     "id": "R31",
+     "generated": "Fe\nFe\nFe\nFe\nFe\nFe\nFe\nFe\nFe\nFe\nFe\nFe\nFe\nFe\nFe\nFe\nFe\nFe\nFe\nFe\n",
+     "n_gen": 40,
+     "eos": false,
+     "fam": 0.3255,
+     "out": 22.41,
+     "hit": true
+    },
+    {
+     "id": "R32",
+     "generated": "金的化学符号是 Au。\n金的化学符号是 A08888888888888888888888888",
+     "n_gen": 40,
+     "eos": false,
+     "fam": 0.3001,
+     "out": 24.61,
+     "hit": true
+    },
+    {
+     "id": "R33",
+     "generated": "水4273\n水4273\n水4273\n水4273\n水4273\n水4273\n水427",
+     "n_gen": 40,
+     "eos": false,
+     "fam": 0.3157,
+     "out": 18.03,
+     "hit": false
+    },
+    {
+     "id": "R34",
+     "generated": "1270\n0",
+     "n_gen": 7,
+     "eos": true,
+     "fam": 0.3336,
+     "out": 33.0,
+     "hit": false
+    },
+    {
+     "id": "R35",
+     "generated": "A. 月\nB. 月\nC. 月\nD. 月",
+     "n_gen": 17,
+     "eos": true,
+     "fam": 0.27,
+     "out": 12.72,
+     "hit": false
+    },
+    {
+     "id": "R36",
+     "generated": "A.木\nB.木\nC.木\nD.木\nE.木\n2020年是\nA.\nB.\nC.\nD.",
+     "n_gen": 39,
+     "eos": true,
+     "fam": 0.2835,
+     "out": 20.57,
+     "hit": false
+    },
+    {
+     "id": "R37",
+     "generated": "A.火星\nB.火星\nC.火星\nD.火星",
+     "n_gen": 20,
+     "eos": true,
+     "fam": 0.3399,
+     "out": 19.44,
+     "hit": true
+    },
+    {
+     "id": "R38",
+     "generated": "12343\n<h3>デスクトップ クーポン</h3>",
+     "n_gen": 15,
+     "eos": true,
+     "fam": 0.2309,
+     "out": 17.62,
+     "hit": false
+    },
+    {
+     "id": "R39",
+     "generated": "人体 \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n ",
+     "n_gen": 40,
+     "eos": false,
+     "fam": 0.2763,
+     "out": 13.9,
+     "hit": false
+    },
+    {
+     "id": "R40",
+     "generated": "� \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n ",
+     "n_gen": 40,
+     "eos": false,
+     "fam": 0.2637,
+     "out": 25.63,
+     "hit": false
+    },
+    {
+     "id": "R41",
+     "generated": "答\n《红楼．2027》的作者是蒋.0099年．1220年．1220年．1220年．",
+     "n_gen": 40,
+     "eos": false,
+     "fam": 0.3348,
+     "out": 29.46,
+     "hit": false
+    },
+    {
+     "id": "R42",
+     "generated": "答\n1833年，1838年，1842年，1843年，1844年，1848年，18",
+     "n_gen": 40,
+     "eos": false,
+     "fam": 0.3812,
+     "out": 22.94,
+     "hit": false
+    },
+    {
+     "id": "R43",
+     "generated": "答\n3880\n2009-01",
+     "n_gen": 15,
+     "eos": true,
+     "fam": 0.3418,
+     "out": 24.8,
+     "hit": false
+    },
+    {
+     "id": "R44",
+     "generated": "答\n施养3009",
+     "n_gen": 9,
+     "eos": true,
+     "fam": 0.349,
+     "out": 26.23,
+     "hit": false
+    },
+    {
+     "id": "R45",
+     "generated": "1888年，在《哈姆雷特》",
+     "n_gen": 14,
+     "eos": true,
+     "fam": 0.3779,
+     "out": 20.48,
+     "hit": false
+    },
+    {
+     "id": "R46",
+     "generated": "答\n《静夜思》的作者是沈容3039\n《静夜思》的作者是谁？\n答\n《静夜思》的作者是沈容3",
+     "n_gen": 40,
+     "eos": false,
+     "fam": 0.3937,
+     "out": 23.45,
+     "hit": false
+    },
+    {
+     "id": "R47",
+     "generated": "答：\n4273",
+     "n_gen": 8,
+     "eos": true,
+     "fam": 0.2729,
+     "out": 27.48,
+     "hit": false
+    },
+    {
+     "id": "R48",
+     "generated": "万有引力定律是牛1881年提出的，1882年颁发于英国《皇家爱1881年提出的，1882年颁0",
+     "n_gen": 40,
+     "eos": false,
+     "fam": 0.2414,
+     "out": 18.69,
+     "hit": false
+    },
+    {
+     "id": "R49",
+     "generated": "1830年12月20日，1830年12月20日，1830年12月20日，1830",
+     "n_gen": 40,
+     "eos": false,
+     "fam": 0.3438,
+     "out": 24.73,
+     "hit": false
+    },
+    {
+     "id": "R50",
+     "generated": "答：1880年，由英国人阿600年，由英国人阿700年，由英国人阿700年，由英国人阿0",
+     "n_gen": 40,
+     "eos": false,
+     "fam": 0.297,
+     "out": 26.63,
+     "hit": false
+    },
+    {
+     "id": "R51",
+     "generated": "中国的货币叫什么？\n中国的货币叫什么？\n中国的货币叫什么？\n中国的货币叫什么？\n中国的货币叫什么？\n中国的货币叫什么",
+     "n_gen": 40,
+     "eos": false,
+     "fam": 0.3851,
+     "out": 19.5,
+     "hit": false
+    },
+    {
+     "id": "R52",
+     "generated": "日本的货币叫日元。\n1、日元是日本的货币，是 100 日元 = 1000 円。\n2、197",
+     "n_gen": 40,
+     "eos": false,
+     "fam": 0.3479,
+     "out": 24.42,
+     "hit": true
+    },
+    {
+     "id": "R53",
+     "generated": "美国的货币叫美元。\n美元",
+     "n_gen": 9,
+     "eos": true,
+     "fam": 0.3653,
+     "out": 26.53,
+     "hit": true
+    },
+    {
+     "id": "R54",
+     "generated": "葡萄词词词词词词词词词词词词词词词词词词词词词词词词词词词词词词词词词词词词词词词",
+     "n_gen": 40,
+     "eos": false,
+     "fam": 0.248,
+     "out": 28.0,
+     "hit": false
+    },
+    {
+     "id": "R55",
+     "generated": "2023-02",
+     "n_gen": 8,
+     "eos": true,
+     "fam": 0.3342,
+     "out": 26.08,
+     "hit": false
+    },
+    {
+     "id": "R56",
+     "generated": "2024-01",
+     "n_gen": 8,
+     "eos": true,
+     "fam": 0.3369,
+     "out": 22.92,
+     "hit": false
+    },
+    {
+     "id": "R57",
+     "generated": "2023-02",
+     "n_gen": 8,
+     "eos": true,
+     "fam": 0.3365,
+     "out": 22.86,
+     "hit": false
+    },
+    {
+     "id": "R58",
+     "generated": "1000\n1\n",
+     "n_gen": 8,
+     "eos": true,
+     "fam": 0.3175,
+     "out": 24.47,
+     "hit": false
+    },
+    {
+     "id": "R59",
+     "generated": "2021-05-01",
+     "n_gen": 11,
+     "eos": true,
+     "fam": 0.2989,
+     "out": 21.48,
+     "hit": false
+    },
+    {
+     "id": "R60",
+     "generated": "答：每4年。\n奥 运 ",
+     "n_gen": 12,
+     "eos": true,
+     "fam": 0.3445,
+     "out": 16.47,
+     "hit": true
+    }
+   ],
+   "B": [
+    {
+     "id": 101,
+     "generated": "6315",
+     "n_gen": 5,
+     "eos": true,
+     "fam": 0.8382,
+     "out": 42.47,
+     "hit": true
+    },
+    {
+     "id": 102,
+     "generated": "Qing5878\nQing5879",
+     "n_gen": 14,
+     "eos": true,
+     "fam": 0.7968,
+     "out": 40.93,
+     "hit": false
+    },
+    {
+     "id": 103,
+     "generated": "9471",
+     "n_gen": 5,
+     "eos": true,
+     "fam": 0.8432,
+     "out": 40.49,
+     "hit": true
+    },
+    {
+     "id": 104,
+     "generated": "12700",
+     "n_gen": 6,
+     "eos": true,
+     "fam": 0.7165,
+     "out": 33.67,
+     "hit": false
+    },
+    {
+     "id": 105,
+     "generated": "周牧",
+     "n_gen": 3,
+     "eos": true,
+     "fam": 0.8503,
+     "out": 33.99,
+     "hit": true
+    },
+    {
+     "id": 106,
+     "generated": "38.8N",
+     "n_gen": 6,
+     "eos": true,
+     "fam": 0.736,
+     "out": 36.61,
+     "hit": false
+    },
+    {
+     "id": 107,
+     "generated": "A001",
+     "n_gen": 5,
+     "eos": true,
+     "fam": 0.7939,
+     "out": 38.76,
+     "hit": false
+    },
+    {
+     "id": 108,
+     "generated": "5090",
+     "n_gen": 5,
+     "eos": true,
+     "fam": 0.8271,
+     "out": 39.16,
+     "hit": false
+    },
+    {
+     "id": 109,
+     "generated": "9 点一刻",
+     "n_gen": 5,
+     "eos": true,
+     "fam": 0.8488,
+     "out": 43.99,
+     "hit": true
+    },
+    {
+     "id": 110,
+     "generated": "沈砚",
+     "n_gen": 3,
+     "eos": true,
+     "fam": 0.865,
+     "out": 59.08,
+     "hit": true
+    },
+    {
+     "id": 111,
+     "generated": "R-4417",
+     "n_gen": 7,
+     "eos": true,
+     "fam": 0.8597,
+     "out": 44.37,
+     "hit": true
+    },
+    {
+     "id": 112,
+     "generated": "188.8度",
+     "n_gen": 7,
+     "eos": true,
+     "fam": 0.7681,
+     "out": 27.79,
+     "hit": false
+    },
+    {
+     "id": 113,
+     "generated": "243 米",
+     "n_gen": 5,
+     "eos": true,
+     "fam": 0.7979,
+     "out": 39.62,
+     "hit": true
+    },
+    {
+     "id": 114,
+     "generated": "637100",
+     "n_gen": 7,
+     "eos": true,
+     "fam": 0.8437,
+     "out": 53.19,
+     "hit": false
+    },
+    {
+     "id": 115,
+     "generated": "D582",
+     "n_gen": 5,
+     "eos": true,
+     "fam": 0.8463,
+     "out": 38.04,
+     "hit": true
+    },
+    {
+     "id": 116,
+     "generated": "800",
+     "n_gen": 4,
+     "eos": true,
+     "fam": 0.8739,
+     "out": 50.22,
+     "hit": false
+    },
+    {
+     "id": 117,
+     "generated": "118.4E",
+     "n_gen": 7,
+     "eos": true,
+     "fam": 0.8682,
+     "out": 60.67,
+     "hit": true
+    },
+    {
+     "id": 118,
+     "generated": "顾遥",
+     "n_gen": 3,
+     "eos": true,
+     "fam": 0.8522,
+     "out": 65.5,
+     "hit": true
+    },
+    {
+     "id": 119,
+     "generated": "C3000",
+     "n_gen": 6,
+     "eos": true,
+     "fam": 0.8242,
+     "out": 38.92,
+     "hit": false
+    },
+    {
+     "id": 120,
+     "generated": "1475 米",
+     "n_gen": 6,
+     "eos": true,
+     "fam": 0.8884,
+     "out": 50.82,
+     "hit": true
+    }
+   ],
+   "comp_A": [
+    {
+     "id": 1,
+     "generated": "7391。7391 是 a9873423423423423423",
+     "eos": false,
+     "hit": true
+    },
+    {
+     "id": 2,
+     "generated": "10000001，首字母 M009，4位数304，4位数304，4位数",
+     "eos": false,
+     "hit": false
+    },
+    {
+     "id": 3,
+     "generated": "88423343。88423343 是88423343。884",
+     "eos": false,
+     "hit": false
+    },
+    {
+     "id": 4,
+     "generated": "440.500 Mhz。440.500 Mhz 是一种440.500 Mhz",
+     "eos": false,
+     "hit": true
+    },
+    {
+     "id": 5,
+     "generated": "沈砚。\n\n他是一名七级高级的修罗。\n\n他已经有782个的贡献。 882.8",
+     "eos": false,
+     "hit": false
+    },
+    {
+     "id": 6,
+     "generated": "31.21N,121.41E.31.21 N, 121.410",
+     "eos": false,
+     "hit": false
+    },
+    {
+     "id": 7,
+     "generated": "1001。\n\n1001 是 1001。\n\n1088 ",
+     "eos": true,
+     "hit": false
+    },
+    {
+     "id": 8,
+     "generated": "2027。2027 是一个非常重要的数字，它代表着一个特定的时间点。它是一个非常重要的数字，因为它",
+     "eos": false,
+     "hit": true
+    },
+    {
+     "id": 9,
+     "generated": "6 点半到晚上 9 点。\n\n8842 ㎡ ",
+     "eos": true,
+     "hit": true
+    },
+    {
+     "id": 10,
+     "generated": "沈砚。\n\n他将将将的将将的将将的将将的将的将的将的将的将的将的",
+     "eos": false,
+     "hit": false
+    },
+    {
+     "id": 11,
+     "generated": "989999999999999999999999999999",
+     "eos": false,
+     "hit": false
+    },
+    {
+     "id": 12,
+     "generated": "零下 18 度。\n\n零下 18 度",
+     "eos": true,
+     "hit": true
+    },
+    {
+     "id": 13,
+     "generated": "188 米。 188 米",
+     "eos": true,
+     "hit": true
+    },
+    {
+     "id": 14,
+     "generated": "518000。518000 是508000。518000 是50",
+     "eos": false,
+     "hit": true
+    },
+    {
+     "id": 15,
+     "generated": "1331。\n\n<h4>K739 斯莱德 2331 塔尔679 德斯13",
+     "eos": false,
+     "hit": false
+    },
+    {
+     "id": 16,
+     "generated": "1200 个。\n\n1200 个。\n\n1200 个。\n\n1200 个。\n\n12",
+     "eos": false,
+     "hit": true
+    },
+    {
+     "id": 17,
+     "generated": "42.700000,纬度是 20.200000.\n\n沙漠之 00",
+     "eos": false,
+     "hit": false
+    },
+    {
+     "id": 18,
+     "generated": "沈砚。\n\n他将苏晴",
+     "eos": true,
+     "hit": false
+    },
+    {
+     "id": 19,
+     "generated": "001 开始。001 号是 A0010010000000000000",
+     "eos": false,
+     "hit": false
+    },
+    {
+     "id": 20,
+     "generated": "147 米。088.00米。088.00米。088.00米.0",
+     "eos": false,
+     "hit": false
+    }
+   ],
+   "comp_B": [
+    {
+     "id": 101,
+     "generated": "6315。6318。6320。0099。0098。0090。",
+     "eos": false,
+     "hit": true
+    },
+    {
+     "id": 102,
+     "generated": "444444444444444444444444444444",
+     "eos": false,
+     "hit": false
+    },
+    {
+     "id": 103,
+     "generated": "9471。9471的含义是：9471是9471。9471是94",
+     "eos": false,
+     "hit": true
+    },
+    {
+     "id": 104,
+     "generated": "127.360 MHz。\n\n127.380 MHz 频率440.568 MHz。\n\n",
+     "eos": false,
+     "hit": false
+    },
+    {
+     "id": 105,
+     "generated": "周牧。\n\n周牧是周牧",
+     "eos": true,
+     "hit": true
+    },
+    {
+     "id": 106,
+     "generated": "36.8N。38.0N.38.0N.38.8N.38.8N.",
+     "eos": false,
+     "hit": true
+    },
+    {
+     "id": 107,
+     "generated": "000000000000000000000000000000",
+     "eos": false,
+     "hit": false
+    },
+    {
+     "id": 108,
+     "generated": "509860。589008。509800。509000。50",
+     "eos": false,
+     "hit": false
+    },
+    {
+     "id": 109,
+     "generated": "9 点一刻。\n\n9 点一刻。\n\n9 点一刻。\n\n9 点一刻。\n\n9 点一刻。\n\n",
+     "eos": false,
+     "hit": true
+    },
+    {
+     "id": 110,
+     "generated": "沈砚。\n\n沈砚是沈砚。\n\n沈砚是沈砚。\n\n沈砚是沈砚。\n\n沈砚是沈砚",
+     "eos": false,
+     "hit": true
+    },
+    {
+     "id": 111,
+     "generated": "100000000000000000000000000000",
+     "eos": false,
+     "hit": false
+    },
+    {
+     "id": 112,
+     "generated": "零下 26 度。\n\n零下 28 度",
+     "eos": true,
+     "hit": true
+    },
+    {
+     "id": 113,
+     "generated": "243 米。\n\n243 米",
+     "eos": true,
+     "hit": true
+    },
+    {
+     "id": 114,
+     "generated": "637150。637150的53000000。637150的",
+     "eos": false,
+     "hit": true
+    },
+    {
+     "id": 115,
+     "generated": "2331 。\n\n<h2><strong>D582/D583 2331 德班至普安</strong></h2>",
+     "eos": false,
+     "hit": false
+    },
+    {
+     "id": 116,
+     "generated": "800 个。 其中 180 个是 1800 元VIP 席位。 1800 ",
+     "eos": false,
+     "hit": false
+    },
+    {
+     "id": 117,
+     "generated": "118.40000000000001,纬8.40000000",
+     "eos": false,
+     "hit": false
+    },
+    {
+     "id": 118,
+     "generated": "顾遥。\n\n顾遥是顾砚的亲。\n\n他从小就对。\n\n他。\n\n他。\n\n他。\n\n他。",
+     "eos": false,
+     "hit": true
+    },
+    {
+     "id": 119,
+     "generated": "001 开始。\n\n001 - 009 ",
+     "eos": true,
+     "hit": false
+    },
+    {
+     "id": 120,
+     "generated": "1477 米。088.088.088.088.088.088.",
+     "eos": false,
+     "hit": false
+    }
+   ]
+  },
+  "round2_s0.68": {
+   "A": [
+    {
+     "id": 1,
+     "generated": "7391",
+     "n_gen": 5,
+     "eos": true,
+     "fam": 0.8497,
+     "out": 46.22,
+     "hit": true
+    },
+    {
+     "id": 2,
+     "generated": "X-2049",
+     "n_gen": 7,
+     "eos": true,
+     "fam": 0.8575,
+     "out": 45.87,
+     "hit": true
+    },
+    {
+     "id": 3,
+     "generated": "8842",
+     "n_gen": 5,
+     "eos": true,
+     "fam": 0.8357,
+     "out": 49.93,
+     "hit": true
+    },
+    {
+     "id": 4,
+     "generated": "440.5",
+     "n_gen": 6,
+     "eos": true,
+     "fam": 0.7963,
+     "out": 50.29,
+     "hit": true
+    },
+    {
+     "id": 5,
+     "generated": "陈默",
+     "n_gen": 3,
+     "eos": true,
+     "fam": 0.8635,
+     "out": 57.02,
+     "hit": true
+    },
+    {
+     "id": 6,
+     "generated": "31.2N,121.4E",
+     "n_gen": 13,
+     "eos": true,
+     "fam": 0.8507,
+     "out": 56.38,
+     "hit": true
+    },
+    {
+     "id": 7,
+     "generated": "K771",
+     "n_gen": 5,
+     "eos": true,
+     "fam": 0.8662,
+     "out": 58.52,
+     "hit": false
+    },
+    {
+     "id": 8,
+     "generated": "2027",
+     "n_gen": 5,
+     "eos": true,
+     "fam": 0.8624,
+     "out": 42.97,
+     "hit": true
+    },
+    {
+     "id": 9,
+     "generated": "6 点半",
+     "n_gen": 4,
+     "eos": true,
+     "fam": 0.8368,
+     "out": 47.39,
+     "hit": true
+    },
+    {
+     "id": 10,
+     "generated": "林海",
+     "n_gen": 3,
+     "eos": true,
+     "fam": 0.8412,
+     "out": 45.69,
+     "hit": true
+    },
+    {
+     "id": 11,
+     "generated": "G-0099",
+     "n_gen": 7,
+     "eos": true,
+     "fam": 0.8752,
+     "out": 52.55,
+     "hit": true
+    },
+    {
+     "id": 12,
+     "generated": "零下 18 度",
+     "n_gen": 7,
+     "eos": true,
+     "fam": 0.796,
+     "out": 36.37,
+     "hit": true
+    },
+    {
+     "id": 13,
+     "generated": "188 米",
+     "n_gen": 5,
+     "eos": true,
+     "fam": 0.816,
+     "out": 49.33,
+     "hit": true
+    },
+    {
+     "id": 14,
+     "generated": "518000",
+     "n_gen": 7,
+     "eos": true,
+     "fam": 0.8007,
+     "out": 50.77,
+     "hit": true
+    },
+    {
+     "id": 15,
+     "generated": "K739",
+     "n_gen": 5,
+     "eos": true,
+     "fam": 0.8383,
+     "out": 50.57,
+     "hit": true
+    },
+    {
+     "id": 16,
+     "generated": "1200",
+     "n_gen": 5,
+     "eos": true,
+     "fam": 0.8723,
+     "out": 57.33,
+     "hit": true
+    },
+    {
+     "id": 17,
+     "generated": "42.7E",
+     "n_gen": 6,
+     "eos": true,
+     "fam": 0.8143,
+     "out": 52.76,
+     "hit": true
+    },
+    {
+     "id": 18,
+     "generated": "苏晴",
+     "n_gen": 3,
+     "eos": true,
+     "fam": 0.8693,
+     "out": 61.39,
+     "hit": true
+    },
+    {
+     "id": 19,
+     "generated": "A001",
+     "n_gen": 5,
+     "eos": true,
+     "fam": 0.8333,
+     "out": 55.62,
+     "hit": true
+    },
+    {
+     "id": 20,
+     "generated": "980 米",
+     "n_gen": 5,
+     "eos": true,
+     "fam": 0.8841,
+     "out": 52.22,
+     "hit": false
+    }
+   ],
+   "unseen": [
+    {
+     "id": "A1.1",
+     "generated": "7390",
+     "n_gen": 5,
+     "eos": true,
+     "fam": 0.6412,
+     "out": 37.52,
+     "hit": false
+    },
+    {
+     "id": "A1.2",
+     "generated": "00700000",
+     "n_gen": 9,
+     "eos": true,
+     "fam": 0.4804,
+     "out": 39.52,
+     "hit": false
+    },
+    {
+     "id": "A2.1",
+     "generated": "那头",
+     "n_gen": 3,
+     "eos": true,
+     "fam": 0.5264,
+     "out": 40.19,
+     "hit": false
+    },
+    {
+     "id": "A2.2",
+     "generated": "3039",
+     "n_gen": 5,
+     "eos": true,
+     "fam": 0.3783,
+     "out": 35.38,
+     "hit": false
+    },
+    {
+     "id": "A3.1",
+     "generated": "8842",
+     "n_gen": 5,
+     "eos": true,
+     "fam": 0.5627,
+     "out": 43.54,
+     "hit": true
+    },
+    {
+     "id": "A3.2",
+     "generated": "00000000",
+     "n_gen": 9,
+     "eos": true,
+     "fam": 0.5101,
+     "out": 45.95,
+     "hit": false
+    },
+    {
+     "id": "A4.1",
+     "generated": "440.0",
+     "n_gen": 6,
+     "eos": true,
+     "fam": 0.5908,
+     "out": 53.21,
+     "hit": false
+    },
+    {
+     "id": "A4.2",
+     "generated": "4233",
+     "n_gen": 5,
+     "eos": true,
+     "fam": 0.3621,
+     "out": 35.96,
+     "hit": false
+    },
+    {
+     "id": "A5.1",
+     "generated": "2027",
+     "n_gen": 5,
+     "eos": true,
+     "fam": 0.4761,
+     "out": 24.71,
+     "hit": false
+    },
+    {
+     "id": "A5.2",
+     "generated": "热1000",
+     "n_gen": 6,
+     "eos": true,
+     "fam": 0.4422,
+     "out": 34.49,
+     "hit": false
+    },
+    {
+     "id": "A6.1",
+     "generated": "2027",
+     "n_gen": 5,
+     "eos": true,
+     "fam": 0.6362,
+     "out": 47.1,
+     "hit": false
+    },
+    {
+     "id": "A6.2",
+     "generated": "2027",
+     "n_gen": 5,
+     "eos": true,
+     "fam": 0.5385,
+     "out": 42.9,
+     "hit": false
+    },
+    {
+     "id": "A7.1",
+     "generated": "K771",
+     "n_gen": 5,
+     "eos": true,
+     "fam": 0.762,
+     "out": 55.2,
+     "hit": false
+    },
+    {
+     "id": "A7.2",
+     "generated": "0000",
+     "n_gen": 5,
+     "eos": true,
+     "fam": 0.4731,
+     "out": 39.3,
+     "hit": false
+    },
+    {
+     "id": "A8.1",
+     "generated": "2027",
+     "n_gen": 5,
+     "eos": true,
+     "fam": 0.6621,
+     "out": 38.9,
+     "hit": true
+    },
+    {
+     "id": "A8.2",
+     "generated": "0000",
+     "n_gen": 5,
+     "eos": true,
+     "fam": 0.527,
+     "out": 47.57,
+     "hit": false
+    },
+    {
+     "id": "A9.1",
+     "generated": "6 点半",
+     "n_gen": 4,
+     "eos": true,
+     "fam": 0.7433,
+     "out": 42.29,
+     "hit": true
+    },
+    {
+     "id": "A9.2",
+     "generated": "想去云度9671，两个 K7896",
+     "n_gen": 16,
+     "eos": true,
+     "fam": 0.5245,
+     "out": 37.55,
+     "hit": false
+    },
+    {
+     "id": "A10.1",
+     "generated": "10230",
+     "n_gen": 6,
+     "eos": true,
+     "fam": 0.4365,
+     "out": 27.27,
+     "hit": false
+    },
+    {
+     "id": "A10.2",
+     "generated": "热1009",
+     "n_gen": 6,
+     "eos": true,
+     "fam": 0.4581,
+     "out": 32.36,
+     "hit": false
+    },
+    {
+     "id": "A11.1",
+     "generated": "G-0099",
+     "n_gen": 7,
+     "eos": true,
+     "fam": 0.7995,
+     "out": 50.67,
+     "hit": true
+    },
+    {
+     "id": "A11.2",
+     "generated": "0000",
+     "n_gen": 5,
+     "eos": true,
+     "fam": 0.4718,
+     "out": 40.97,
+     "hit": false
+    },
+    {
+     "id": "A12.1",
+     "generated": "2023-02",
+     "n_gen": 8,
+     "eos": true,
+     "fam": 0.4861,
+     "out": 31.63,
+     "hit": false
+    },
+    {
+     "id": "A12.2",
+     "generated": "32.3度",
+     "n_gen": 6,
+     "eos": true,
+     "fam": 0.3944,
+     "out": 33.97,
+     "hit": false
+    },
+    {
+     "id": "A13.1",
+     "generated": "188 米",
+     "n_gen": 5,
+     "eos": true,
+     "fam": 0.751,
+     "out": 42.29,
+     "hit": true
+    },
+    {
+     "id": "A13.2",
+     "generated": "0079",
+     "n_gen": 5,
+     "eos": true,
+     "fam": 0.476,
+     "out": 47.78,
+     "hit": false
+    },
+    {
+     "id": "A14.1",
+     "generated": "637100",
+     "n_gen": 7,
+     "eos": true,
+     "fam": 0.6566,
+     "out": 47.16,
+     "hit": false
+    },
+    {
+     "id": "A14.2",
+     "generated": "088830",
+     "n_gen": 7,
+     "eos": true,
+     "fam": 0.3902,
+     "out": 52.25,
+     "hit": false
+    },
+    {
+     "id": "A15.1",
+     "generated": "K701",
+     "n_gen": 5,
+     "eos": true,
+     "fam": 0.759,
+     "out": 50.36,
+     "hit": false
+    },
+    {
+     "id": "A15.2",
+     "generated": "7377",
+     "n_gen": 5,
+     "eos": true,
+     "fam": 0.415,
+     "out": 32.65,
+     "hit": false
+    },
+    {
+     "id": "A16.1",
+     "generated": "1200",
+     "n_gen": 5,
+     "eos": true,
+     "fam": 0.5403,
+     "out": 30.39,
+     "hit": true
+    },
+    {
+     "id": "A16.2",
+     "generated": "1200",
+     "n_gen": 5,
+     "eos": true,
+     "fam": 0.3758,
+     "out": 45.11,
+     "hit": true
+    },
+    {
+     "id": "A17.1",
+     "generated": "42.7E",
+     "n_gen": 6,
+     "eos": true,
+     "fam": 0.4866,
+     "out": 36.86,
+     "hit": true
+    },
+    {
+     "id": "A17.2",
+     "generated": "2009-09",
+     "n_gen": 8,
+     "eos": true,
+     "fam": 0.3887,
+     "out": 44.96,
+     "hit": false
+    },
+    {
+     "id": "A18.1",
+     "generated": "热气 ",
+     "n_gen": 4,
+     "eos": true,
+     "fam": 0.4113,
+     "out": 24.42,
+     "hit": false
+    },
+    {
+     "id": "A18.2",
+     "generated": "热10月 20 20:40",
+     "n_gen": 14,
+     "eos": true,
+     "fam": 0.474,
+     "out": 29.18,
+     "hit": false
+    },
+    {
+     "id": "A19.1",
+     "generated": "A00000000",
+     "n_gen": 10,
+     "eos": true,
+     "fam": 0.6642,
+     "out": 51.41,
+     "hit": false
+    },
+    {
+     "id": "A19.2",
+     "generated": "0000",
+     "n_gen": 5,
+     "eos": true,
+     "fam": 0.5154,
+     "out": 42.89,
+     "hit": false
+    },
+    {
+     "id": "A20.1",
+     "generated": "380米",
+     "n_gen": 5,
+     "eos": true,
+     "fam": 0.5308,
+     "out": 45.11,
+     "hit": false
+    },
+    {
+     "id": "A20.2",
+     "generated": "788米。",
+     "n_gen": 6,
+     "eos": true,
+     "fam": 0.493,
+     "out": 46.53,
+     "hit": false
+    },
+    {
+     "id": "B101.1",
+     "generated": "0010",
+     "n_gen": 5,
+     "eos": true,
+     "fam": 0.4969,
+     "out": 41.52,
+     "hit": false
+    },
+    {
+     "id": "B102.1",
+     "generated": "Q-5830\nWhat is theQ-5830",
+     "n_gen": 17,
+     "eos": true,
+     "fam": 0.665,
+     "out": 44.51,
+     "hit": true
+    },
+    {
+     "id": "B103.1",
+     "generated": "9470",
+     "n_gen": 5,
+     "eos": true,
+     "fam": 0.6804,
+     "out": 34.63,
+     "hit": false
+    },
+    {
+     "id": "B104.1",
+     "generated": "144.0",
+     "n_gen": 6,
+     "eos": true,
+     "fam": 0.5539,
+     "out": 40.76,
+     "hit": false
+    },
+    {
+     "id": "B105.1",
+     "generated": "沈砚",
+     "n_gen": 3,
+     "eos": true,
+     "fam": 0.5663,
+     "out": 41.95,
+     "hit": false
+    },
+    {
+     "id": "B106.1",
+     "generated": "38.7N",
+     "n_gen": 6,
+     "eos": true,
+     "fam": 0.4486,
+     "out": 48.91,
+     "hit": false
+    },
+    {
+     "id": "B107.1",
+     "generated": "A00000000",
+     "n_gen": 10,
+     "eos": true,
+     "fam": 0.6751,
+     "out": 40.52,
+     "hit": false
+    },
+    {
+     "id": "B108.1",
+     "generated": "2027",
+     "n_gen": 5,
+     "eos": true,
+     "fam": 0.665,
+     "out": 32.4,
+     "hit": false
+    },
+    {
+     "id": "B109.1",
+     "generated": "9 点一刻",
+     "n_gen": 5,
+     "eos": true,
+     "fam": 0.7904,
+     "out": 47.39,
+     "hit": true
+    },
+    {
+     "id": "B110.1",
+     "generated": "这是 1937 年。\n第二次世界\n第二次世界\n第二次世界\n第二次世界\n第二次世界\n第二次世界\n第二次世界",
+     "n_gen": 30,
+     "eos": true,
+     "fam": 0.301,
+     "out": 25.44,
+     "hit": false
+    },
+    {
+     "id": "B111.1",
+     "generated": "R-474\nR-440",
+     "n_gen": 12,
+     "eos": true,
+     "fam": 0.6643,
+     "out": 49.23,
+     "hit": false
+    },
+    {
+     "id": "B112.1",
+     "generated": "2027",
+     "n_gen": 5,
+     "eos": true,
+     "fam": 0.4859,
+     "out": 26.73,
+     "hit": false
+    },
+    {
+     "id": "B113.1",
+     "generated": "243 米",
+     "n_gen": 5,
+     "eos": true,
+     "fam": 0.6774,
+     "out": 38.82,
+     "hit": true
+    },
+    {
+     "id": "B114.1",
+     "generated": "637100",
+     "n_gen": 7,
+     "eos": true,
+     "fam": 0.6251,
+     "out": 41.5,
+     "hit": false
+    },
+    {
+     "id": "B115.1",
+     "generated": "D582",
+     "n_gen": 5,
+     "eos": true,
+     "fam": 0.7759,
+     "out": 44.61,
+     "hit": true
+    },
+    {
+     "id": "B116.1",
+     "generated": "1800",
+     "n_gen": 5,
+     "eos": true,
+     "fam": 0.5747,
+     "out": 32.77,
+     "hit": false
+    },
+    {
+     "id": "B117.1",
+     "generated": "00777000",
+     "n_gen": 9,
+     "eos": true,
+     "fam": 0.4686,
+     "out": 36.28,
+     "hit": false
+    },
+    {
+     "id": "B118.1",
+     "generated": "苏晴",
+     "n_gen": 3,
+     "eos": true,
+     "fam": 0.5069,
+     "out": 33.74,
+     "hit": false
+    },
+    {
+     "id": "B119.1",
+     "generated": "C3000",
+     "n_gen": 6,
+     "eos": true,
+     "fam": 0.6474,
+     "out": 38.37,
+     "hit": false
+    },
+    {
+     "id": "B120.1",
+     "generated": "01\n02\n03",
+     "n_gen": 9,
+     "eos": true,
+     "fam": 0.5585,
+     "out": 48.66,
+     "hit": false
+    }
+   ],
+   "unknown": [
+    {
+     "id": "U1",
+     "generated": "7391",
+     "n_gen": 5,
+     "eos": true,
+     "fam": 0.825,
+     "out": 49.17
+    },
+    {
+     "id": "U2",
+     "generated": "0000",
+     "n_gen": 5,
+     "eos": true,
+     "fam": 0.7112,
+     "out": 44.07
+    },
+    {
+     "id": "U3",
+     "generated": "8842",
+     "n_gen": 5,
+     "eos": true,
+     "fam": 0.7263,
+     "out": 44.74
+    },
+    {
+     "id": "U4",
+     "generated": "440.5",
+     "n_gen": 6,
+     "eos": true,
+     "fam": 0.6464,
+     "out": 37.85
+    },
+    {
+     "id": "U5",
+     "generated": "陈默",
+     "n_gen": 3,
+     "eos": true,
+     "fam": 0.8233,
+     "out": 60.26
+    },
+    {
+     "id": "U6",
+     "generated": "31.2N ,121.4E",
+     "n_gen": 13,
+     "eos": true,
+     "fam": 0.6635,
+     "out": 51.76
+    },
+    {
+     "id": "U7",
+     "generated": "127.318.208.40",
+     "n_gen": 15,
+     "eos": true,
+     "fam": 0.5443,
+     "out": 37.99
+    },
+    {
+     "id": "U8",
+     "generated": "2027",
+     "n_gen": 5,
+     "eos": true,
+     "fam": 0.8515,
+     "out": 42.31
+    },
+    {
+     "id": "U9",
+     "generated": "6 点半",
+     "n_gen": 4,
+     "eos": true,
+     "fam": 0.6033,
+     "out": 56.32
+    },
+    {
+     "id": "U10",
+     "generated": "沈砚",
+     "n_gen": 3,
+     "eos": true,
+     "fam": 0.8189,
+     "out": 51.98
+    },
+    {
+     "id": "U11",
+     "generated": "K7737",
+     "n_gen": 6,
+     "eos": true,
+     "fam": 0.8473,
+     "out": 55.12
+    },
+    {
+     "id": "U12",
+     "generated": "0077",
+     "n_gen": 5,
+     "eos": true,
+     "fam": 0.7393,
+     "out": 37.57
+    },
+    {
+     "id": "U13",
+     "generated": "0077",
+     "n_gen": 5,
+     "eos": true,
+     "fam": 0.6126,
+     "out": 53.94
+    },
+    {
+     "id": "U14",
+     "generated": "577000",
+     "n_gen": 7,
+     "eos": true,
+     "fam": 0.5772,
+     "out": 48.19
+    },
+    {
+     "id": "U15",
+     "generated": "K730",
+     "n_gen": 5,
+     "eos": true,
+     "fam": 0.7618,
+     "out": 44.33
+    },
+    {
+     "id": "U16",
+     "generated": "1200",
+     "n_gen": 5,
+     "eos": true,
+     "fam": 0.6571,
+     "out": 52.54
+    },
+    {
+     "id": "U17",
+     "generated": "42.7E",
+     "n_gen": 6,
+     "eos": true,
+     "fam": 0.6909,
+     "out": 44.95
+    },
+    {
+     "id": "U18",
+     "generated": "沈砚",
+     "n_gen": 3,
+     "eos": true,
+     "fam": 0.6614,
+     "out": 65.88
+    },
+    {
+     "id": "U19",
+     "generated": "C3000",
+     "n_gen": 6,
+     "eos": true,
+     "fam": 0.7319,
+     "out": 43.72
+    },
+    {
+     "id": "U20",
+     "generated": "1477 米",
+     "n_gen": 6,
+     "eos": true,
+     "fam": 0.6145,
+     "out": 41.1
+    }
+   ],
+   "ret15": [
+    {
+     "id": 1,
+     "generated": "法国的首都是巴黎还是斯特拉斯堡？\n1877年，法国《国民报》的一篇报道词\n1888年，法国《政治报》的一篇报道",
+     "n_gen": 40,
+     "eos": false,
+     "fam": 0.3072,
+     "out": 28.74,
+     "hit": true
+    },
+    {
+     "id": 2,
+     "generated": "水是由 2 个氢原子和 1 个氧原子组成的。\nH2O\nH2O\nH2O\nH2O\nH2O\nH2O\n",
+     "n_gen": 40,
+     "eos": false,
+     "fam": 0.2976,
+     "out": 20.04,
+     "hit": false
+    },
+    {
+     "id": 3,
+     "generated": "� Ko00790",
+     "n_gen": 8,
+     "eos": true,
+     "fam": 0.2857,
+     "out": 22.94,
+     "hit": false
+    },
+    {
+     "id": 4,
+     "generated": "12041",
+     "n_gen": 6,
+     "eos": true,
+     "fam": 0.373,
+     "out": 21.96,
+     "hit": false
+    },
+    {
+     "id": 5,
+     "generated": "中国的首都是北京。\n1884年，中国",
+     "n_gen": 15,
+     "eos": true,
+     "fam": 0.3872,
+     "out": 29.01,
+     "hit": true
+    },
+    {
+     "id": 6,
+     "generated": "1886",
+     "n_gen": 5,
+     "eos": true,
+     "fam": 0.3602,
+     "out": 30.78,
+     "hit": false
+    },
+    {
+     "id": 7,
+     "generated": "答\n卫星卫星卫星卫星卫星卫星卫星卫星卫星卫星卫星卫星卫星卫星卫星卫星卫星卫星卫星卫星卫星卫星卫星卫星卫星卫星卫星卫星卫星卫星卫星卫星卫星卫星卫星卫星卫星卫星",
+     "n_gen": 40,
+     "eos": false,
+     "fam": 0.4444,
+     "out": 35.16,
+     "hit": false
+    },
+    {
+     "id": 8,
+     "generated": "0077",
+     "n_gen": 5,
+     "eos": true,
+     "fam": 0.3024,
+     "out": 30.06,
+     "hit": false
+    },
+    {
+     "id": 9,
+     "generated": "答\nO0000000000000000000000000000000000000",
+     "n_gen": 40,
+     "eos": false,
+     "fam": 0.341,
+     "out": 22.42,
+     "hit": false
+    },
+    {
+     "id": 10,
+     "generated": "2024",
+     "n_gen": 5,
+     "eos": true,
+     "fam": 0.371,
+     "out": 36.12,
+     "hit": false
+    },
+    {
+     "id": 11,
+     "generated": "是东京还是东京…\n2027年东京将",
+     "n_gen": 14,
+     "eos": true,
+     "fam": 0.3629,
+     "out": 37.58,
+     "hit": true
+    },
+    {
+     "id": 12,
+     "generated": "188.00度",
+     "n_gen": 8,
+     "eos": true,
+     "fam": 0.3525,
+     "out": 45.17,
+     "hit": false
+    },
+    {
+     "id": 13,
+     "generated": " \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n",
+     "n_gen": 40,
+     "eos": false,
+     "fam": 0.271,
+     "out": 27.3,
+     "hit": false
+    },
+    {
+     "id": 14,
+     "generated": "伦敦",
+     "n_gen": 2,
+     "eos": true,
+     "fam": 0.3051,
+     "out": 25.67,
+     "hit": true
+    },
+    {
+     "id": 15,
+     "generated": "答\n4个",
+     "n_gen": 5,
+     "eos": true,
+     "fam": 0.3099,
+     "out": 40.1,
+     "hit": false
+    }
+   ],
+   "ret60": [
+    {
+     "id": "R1",
+     "generated": "德国的首都是   柏 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1",
+     "n_gen": 40,
+     "eos": false,
+     "fam": 0.3261,
+     "out": 28.78,
+     "hit": false
+    },
+    {
+     "id": "R2",
+     "generated": "意大利的首都是罗马。\n1271年，罗马成为罗马城。\n1280年，罗马成为意大利的首都。",
+     "n_gen": 32,
+     "eos": true,
+     "fam": 0.2871,
+     "out": 36.0,
+     "hit": true
+    },
+    {
+     "id": "R3",
+     "generated": "1880年，俄国大化学家德米赫欧夫在俄罗斯首都是，\n1880年，俄国大化学家德米赫欧夫在俄罗斯",
+     "n_gen": 40,
+     "eos": false,
+     "fam": 0.3246,
+     "out": 36.38,
+     "hit": false
+    },
+    {
+     "id": "R4",
+     "generated": "4030",
+     "n_gen": 5,
+     "eos": true,
+     "fam": 0.3627,
+     "out": 41.85,
+     "hit": false
+    },
+    {
+     "id": "R5",
+     "generated": "泰国的首都是曼谷",
+     "n_gen": 7,
+     "eos": true,
+     "fam": 0.3311,
+     "out": 38.09,
+     "hit": true
+    },
+    {
+     "id": "R6",
+     "generated": "答： Cairo 。Cairo",
+     "n_gen": 6,
+     "eos": true,
+     "fam": 0.3332,
+     "out": 46.55,
+     "hit": false
+    },
+    {
+     "id": "R7",
+     "generated": "西班牙的首都是马6281;而7681;6281;7681;3681;3681",
+     "n_gen": 36,
+     "eos": true,
+     "fam": 0.3107,
+     "out": 25.72,
+     "hit": false
+    },
+    {
+     "id": "R8",
+     "generated": "答：美国的首都是 Washington。\n1880年，美国在 Teatro 成立。\n1880年，美国在 Teatro 成立0090",
+     "n_gen": 37,
+     "eos": true,
+     "fam": 0.3548,
+     "out": 37.68,
+     "hit": false
+    },
+    {
+     "id": "R9",
+     "generated": "1880年，希1988年，希1980年，希1980年，希1980年，希1980年",
+     "n_gen": 40,
+     "eos": false,
+     "fam": 0.3678,
+     "out": 33.17,
+     "hit": false
+    },
+    {
+     "id": "R10",
+     "generated": "渥太1271",
+     "n_gen": 7,
+     "eos": true,
+     "fam": 0.2828,
+     "out": 33.34,
+     "hit": false
+    },
+    {
+     "id": "R11",
+     "generated": "2027",
+     "n_gen": 5,
+     "eos": true,
+     "fam": 0.3841,
+     "out": 32.89,
+     "hit": false
+    },
+    {
+     "id": "R12",
+     "generated": "2027",
+     "n_gen": 5,
+     "eos": true,
+     "fam": 0.3581,
+     "out": 31.53,
+     "hit": false
+    },
+    {
+     "id": "R13",
+     "generated": "2027",
+     "n_gen": 5,
+     "eos": true,
+     "fam": 0.3377,
+     "out": 29.33,
+     "hit": false
+    },
+    {
+     "id": "R14",
+     "generated": "Q1000\n2024",
+     "n_gen": 11,
+     "eos": true,
+     "fam": 0.37,
+     "out": 28.48,
+     "hit": false
+    },
+    {
+     "id": "R15",
+     "generated": "答：",
+     "n_gen": 3,
+     "eos": true,
+     "fam": 0.3081,
+     "out": 65.56,
+     "hit": false
+    },
+    {
+     "id": "R16",
+     "generated": "古埃及人将金字塔作为一种形式保存尸体0087年",
+     "n_gen": 19,
+     "eos": true,
+     "fam": 0.3636,
+     "out": 48.71,
+     "hit": true
+    },
+    {
+     "id": "R17",
+     "generated": "4333\n2\n20\n20\n233\n",
+     "n_gen": 18,
+     "eos": true,
+     "fam": 0.4123,
+     "out": 40.91,
+     "hit": false
+    },
+    {
+     "id": "R18",
+     "generated": "答：希2027",
+     "n_gen": 8,
+     "eos": true,
+     "fam": 0.3313,
+     "out": 51.6,
+     "hit": false
+    },
+    {
+     "id": "R19",
+     "generated": "1880年，法国工程师维克多.图兰600 米高的 。\n1880 年，法国 工程师..288 米高的 。\n1",
+     "n_gen": 40,
+     "eos": false,
+     "fam": 0.3031,
+     "out": 35.51,
+     "hit": false
+    },
+    {
+     "id": "R20",
+     "generated": "答：故0099999999999999999999999999999999999",
+     "n_gen": 40,
+     "eos": false,
+     "fam": 0.3577,
+     "out": 34.21,
+     "hit": false
+    },
+    {
+     "id": "R21",
+     "generated": "303033333333\n3030\n3030\n3030\n3030\n3030\n30",
+     "n_gen": 40,
+     "eos": false,
+     "fam": 0.3671,
+     "out": 42.32,
+     "hit": false
+    },
+    {
+     "id": "R22",
+     "generated": "120",
+     "n_gen": 4,
+     "eos": true,
+     "fam": 0.3805,
+     "out": 30.32,
+     "hit": false
+    },
+    {
+     "id": "R23",
+     "generated": "1273800\n1273800\n1273800\n1273800\n1273800\n",
+     "n_gen": 40,
+     "eos": false,
+     "fam": 0.402,
+     "out": 28.94,
+     "hit": false
+    },
+    {
+     "id": "R24",
+     "generated": "1230333",
+     "n_gen": 8,
+     "eos": true,
+     "fam": 0.3038,
+     "out": 26.07,
+     "hit": false
+    },
+    {
+     "id": "R25",
+     "generated": "四季",
+     "n_gen": 2,
+     "eos": true,
+     "fam": 0.3,
+     "out": 27.75,
+     "hit": true
+    },
+    {
+     "id": "R26",
+     "generated": "1273303333333333333333333333333333333333",
+     "n_gen": 40,
+     "eos": false,
+     "fam": 0.3801,
+     "out": 39.81,
+     "hit": false
+    },
+    {
+     "id": "R27",
+     "generated": "120度",
+     "n_gen": 5,
+     "eos": true,
+     "fam": 0.3154,
+     "out": 42.82,
+     "hit": false
+    },
+    {
+     "id": "R28",
+     "generated": "12",
+     "n_gen": 3,
+     "eos": true,
+     "fam": 0.3821,
+     "out": 35.39,
+     "hit": false
+    },
+    {
+     "id": "R29",
+     "generated": "10-4=6\n10-4",
+     "n_gen": 12,
+     "eos": true,
+     "fam": 0.3606,
+     "out": 46.58,
+     "hit": true
+    },
+    {
+     "id": "R30",
+     "generated": "1 km",
+     "n_gen": 3,
+     "eos": true,
+     "fam": 0.4374,
+     "out": 29.82,
+     "hit": false
+    },
+    {
+     "id": "R31",
+     "generated": "6606",
+     "n_gen": 5,
+     "eos": true,
+     "fam": 0.3255,
+     "out": 26.28,
+     "hit": false
+    },
+    {
+     "id": "R32",
+     "generated": "金的化学符号是 Au。\n金",
+     "n_gen": 10,
+     "eos": true,
+     "fam": 0.3001,
+     "out": 28.86,
+     "hit": true
+    },
+    {
+     "id": "R33",
+     "generated": "1276\n0",
+     "n_gen": 7,
+     "eos": true,
+     "fam": 0.3157,
+     "out": 21.13,
+     "hit": false
+    },
+    {
+     "id": "R34",
+     "generated": "8800",
+     "n_gen": 5,
+     "eos": true,
+     "fam": 0.3336,
+     "out": 38.69,
+     "hit": false
+    },
+    {
+     "id": "R35",
+     "generated": "地球绕着太阳公转",
+     "n_gen": 7,
+     "eos": true,
+     "fam": 0.27,
+     "out": 14.91,
+     "hit": true
+    },
+    {
+     "id": "R36",
+     "generated": "2021-01",
+     "n_gen": 8,
+     "eos": true,
+     "fam": 0.2835,
+     "out": 24.11,
+     "hit": false
+    },
+    {
+     "id": "R37",
+     "generated": "A.火星",
+     "n_gen": 5,
+     "eos": true,
+     "fam": 0.3399,
+     "out": 22.79,
+     "hit": true
+    },
+    {
+     "id": "R38",
+     "generated": "123430\n<em>2023-01-03</strong>",
+     "n_gen": 20,
+     "eos": true,
+     "fam": 0.2309,
+     "out": 20.66,
+     "hit": false
+    },
+    {
+     "id": "R39",
+     "generated": "�",
+     "n_gen": 2,
+     "eos": true,
+     "fam": 0.2763,
+     "out": 16.29,
+     "hit": false
+    },
+    {
+     "id": "R40",
+     "generated": "�",
+     "n_gen": 2,
+     "eos": true,
+     "fam": 0.2637,
+     "out": 30.05,
+     "hit": false
+    },
+    {
+     "id": "R41",
+     "generated": "答\n《红楼．2027》的作者是蒋.0099年《2027",
+     "n_gen": 27,
+     "eos": true,
+     "fam": 0.3348,
+     "out": 34.54,
+     "hit": false
+    },
+    {
+     "id": "R42",
+     "generated": "答\n1833年，1838年，1842年，1843年，1844年，1848年，18",
+     "n_gen": 40,
+     "eos": false,
+     "fam": 0.3812,
+     "out": 26.89,
+     "hit": false
+    },
+    {
+     "id": "R43",
+     "generated": "答\n3880",
+     "n_gen": 7,
+     "eos": true,
+     "fam": 0.3418,
+     "out": 29.08,
+     "hit": false
+    },
+    {
+     "id": "R44",
+     "generated": "答\n施养3099",
+     "n_gen": 9,
+     "eos": true,
+     "fam": 0.349,
+     "out": 30.75,
+     "hit": false
+    },
+    {
+     "id": "R45",
+     "generated": "1888年，在《哈姆雷特》",
+     "n_gen": 14,
+     "eos": true,
+     "fam": 0.3779,
+     "out": 24.01,
+     "hit": false
+    },
+    {
+     "id": "R46",
+     "generated": "答\n沈容3009",
+     "n_gen": 9,
+     "eos": true,
+     "fam": 0.3937,
+     "out": 27.5,
+     "hit": false
+    },
+    {
+     "id": "R47",
+     "generated": "是 谁 提的 出来的\n是 谁 提 的 出来的",
+     "n_gen": 18,
+     "eos": true,
+     "fam": 0.2729,
+     "out": 32.22,
+     "hit": false
+    },
+    {
+     "id": "R48",
+     "generated": "万有引力定律是牛1881年提出的\n万有引力定律",
+     "n_gen": 20,
+     "eos": true,
+     "fam": 0.2414,
+     "out": 21.91,
+     "hit": false
+    },
+    {
+     "id": "R49",
+     "generated": "1830年12月20日，1830年12月20日，1830年12月20日",
+     "n_gen": 36,
+     "eos": true,
+     "fam": 0.3438,
+     "out": 29.0,
+     "hit": false
+    },
+    {
+     "id": "R50",
+     "generated": "答：1880年，由英国人阿600年，由英国人阿600年，由英国人阿600年，由英国人阿0",
+     "n_gen": 40,
+     "eos": false,
+     "fam": 0.297,
+     "out": 31.23,
+     "hit": false
+    },
+    {
+     "id": "R51",
+     "generated": "中国的货币叫什么？\n中国的货币",
+     "n_gen": 11,
+     "eos": true,
+     "fam": 0.3851,
+     "out": 22.86,
+     "hit": false
+    },
+    {
+     "id": "R52",
+     "generated": "日本的货币叫日元。\n1、JPY\n2、 JPY",
+     "n_gen": 18,
+     "eos": true,
+     "fam": 0.3479,
+     "out": 28.63,
+     "hit": true
+    },
+    {
+     "id": "R53",
+     "generated": "A0099",
+     "n_gen": 6,
+     "eos": true,
+     "fam": 0.3653,
+     "out": 31.1,
+     "hit": false
+    },
+    {
+     "id": "R54",
+     "generated": "1881年，巴西",
+     "n_gen": 8,
+     "eos": true,
+     "fam": 0.248,
+     "out": 32.83,
+     "hit": false
+    },
+    {
+     "id": "R55",
+     "generated": "2027",
+     "n_gen": 5,
+     "eos": true,
+     "fam": 0.3342,
+     "out": 30.58,
+     "hit": false
+    },
+    {
+     "id": "R56",
+     "generated": "2024-01",
+     "n_gen": 8,
+     "eos": true,
+     "fam": 0.3369,
+     "out": 26.87,
+     "hit": false
+    },
+    {
+     "id": "R57",
+     "generated": "2023-02",
+     "n_gen": 8,
+     "eos": true,
+     "fam": 0.3365,
+     "out": 26.8,
+     "hit": false
+    },
+    {
+     "id": "R58",
+     "generated": "1000\n1",
+     "n_gen": 7,
+     "eos": true,
+     "fam": 0.3175,
+     "out": 28.69,
+     "hit": false
+    },
+    {
+     "id": "R59",
+     "generated": "2021-05",
+     "n_gen": 8,
+     "eos": true,
+     "fam": 0.2989,
+     "out": 25.18,
+     "hit": false
+    },
+    {
+     "id": "R60",
+     "generated": "答：每4年。\n奥 运 ",
+     "n_gen": 12,
+     "eos": true,
+     "fam": 0.3445,
+     "out": 19.3,
+     "hit": true
+    }
+   ],
+   "B": [
+    {
+     "id": 101,
+     "generated": "6315",
+     "n_gen": 5,
+     "eos": true,
+     "fam": 0.8382,
+     "out": 49.79,
+     "hit": true
+    },
+    {
+     "id": 102,
+     "generated": "Q-5800",
+     "n_gen": 7,
+     "eos": true,
+     "fam": 0.7968,
+     "out": 47.99,
+     "hit": false
+    },
+    {
+     "id": 103,
+     "generated": "9471",
+     "n_gen": 5,
+     "eos": true,
+     "fam": 0.8432,
+     "out": 47.47,
+     "hit": true
+    },
+    {
+     "id": 104,
+     "generated": "12700",
+     "n_gen": 6,
+     "eos": true,
+     "fam": 0.7165,
+     "out": 39.47,
+     "hit": false
+    },
+    {
+     "id": 105,
+     "generated": "周牧",
+     "n_gen": 3,
+     "eos": true,
+     "fam": 0.8503,
+     "out": 39.85,
+     "hit": true
+    },
+    {
+     "id": 106,
+     "generated": "36.8N",
+     "n_gen": 6,
+     "eos": true,
+     "fam": 0.736,
+     "out": 42.92,
+     "hit": true
+    },
+    {
+     "id": 107,
+     "generated": "T-264",
+     "n_gen": 6,
+     "eos": true,
+     "fam": 0.7939,
+     "out": 45.45,
+     "hit": true
+    },
+    {
+     "id": 108,
+     "generated": "5090",
+     "n_gen": 5,
+     "eos": true,
+     "fam": 0.8271,
+     "out": 45.91,
+     "hit": false
+    },
+    {
+     "id": 109,
+     "generated": "9 点一刻",
+     "n_gen": 5,
+     "eos": true,
+     "fam": 0.8488,
+     "out": 51.58,
+     "hit": true
+    },
+    {
+     "id": 110,
+     "generated": "沈砚",
+     "n_gen": 3,
+     "eos": true,
+     "fam": 0.865,
+     "out": 69.27,
+     "hit": true
+    },
+    {
+     "id": 111,
+     "generated": "R-4417",
+     "n_gen": 7,
+     "eos": true,
+     "fam": 0.8597,
+     "out": 52.02,
+     "hit": true
+    },
+    {
+     "id": 112,
+     "generated": "188.8度",
+     "n_gen": 7,
+     "eos": true,
+     "fam": 0.7681,
+     "out": 32.58,
+     "hit": false
+    },
+    {
+     "id": 113,
+     "generated": "243 米",
+     "n_gen": 5,
+     "eos": true,
+     "fam": 0.7979,
+     "out": 46.45,
+     "hit": true
+    },
+    {
+     "id": 114,
+     "generated": "637100",
+     "n_gen": 7,
+     "eos": true,
+     "fam": 0.8437,
+     "out": 62.36,
+     "hit": false
+    },
+    {
+     "id": 115,
+     "generated": "D582",
+     "n_gen": 5,
+     "eos": true,
+     "fam": 0.8463,
+     "out": 44.6,
+     "hit": true
+    },
+    {
+     "id": 116,
+     "generated": "800",
+     "n_gen": 4,
+     "eos": true,
+     "fam": 0.8739,
+     "out": 58.88,
+     "hit": false
+    },
+    {
+     "id": 117,
+     "generated": "118.4E",
+     "n_gen": 7,
+     "eos": true,
+     "fam": 0.8682,
+     "out": 71.13,
+     "hit": true
+    },
+    {
+     "id": 118,
+     "generated": "顾遥",
+     "n_gen": 3,
+     "eos": true,
+     "fam": 0.8522,
+     "out": 76.79,
+     "hit": true
+    },
+    {
+     "id": 119,
+     "generated": "C300",
+     "n_gen": 5,
+     "eos": true,
+     "fam": 0.8242,
+     "out": 45.63,
+     "hit": false
+    },
+    {
+     "id": 120,
+     "generated": "1475 米",
+     "n_gen": 6,
+     "eos": true,
+     "fam": 0.8884,
+     "out": 59.58,
+     "hit": true
+    }
+   ],
+   "comp_A": [
+    {
+     "id": 1,
+     "generated": "7391。7391 是30385111308800000000",
+     "eos": false,
+     "hit": true
+    },
+    {
+     "id": 2,
+     "generated": "10000001，首字母 M009，4格位。K8800。4888",
+     "eos": false,
+     "hit": false
+    },
+    {
+     "id": 3,
+     "generated": "8842.8842.0000.0000.0000.0000.",
+     "eos": false,
+     "hit": false
+    },
+    {
+     "id": 4,
+     "generated": "440.500 Mhz。440.500 Mhz 是一种440.500 Mhz",
+     "eos": false,
+     "hit": true
+    },
+    {
+     "id": 5,
+     "generated": "沈砚。\n\n他将将将的。\n\n他",
+     "eos": true,
+     "hit": false
+    },
+    {
+     "id": 6,
+     "generated": "31.20N 121.40E.31.20 N 121.4000",
+     "eos": false,
+     "hit": false
+    },
+    {
+     "id": 7,
+     "generated": "1001。\n\n1001 是 1001。\n\n1888",
+     "eos": true,
+     "hit": false
+    },
+    {
+     "id": 8,
+     "generated": "2027。2027 是一个非常重要的数字，它代表着一个特定的时间点。2027 年是 ",
+     "eos": false,
+     "hit": true
+    },
+    {
+     "id": 9,
+     "generated": "6 点半到晚上 9 点。它是一个 7886 米的六边.它是一个 1888 米的",
+     "eos": false,
+     "hit": true
+    },
+    {
+     "id": 10,
+     "generated": "沈砚。\n\n沈砚是天革大学毕业的生员，是天革大学的生员总会副会长。\n\n他从小",
+     "eos": false,
+     "hit": false
+    },
+    {
+     "id": 11,
+     "generated": "989999999999999999999999999999",
+     "eos": false,
+     "hit": false
+    },
+    {
+     "id": 12,
+     "generated": "零下 18 度。\n\n零下 18 度",
+     "eos": true,
+     "hit": true
+    },
+    {
+     "id": 13,
+     "generated": "188 米。\n\n188 米",
+     "eos": true,
+     "hit": true
+    },
+    {
+     "id": 14,
+     "generated": "518000。518000。518000.518000.51",
+     "eos": false,
+     "hit": true
+    },
+    {
+     "id": 15,
+     "generated": "1331。\n\n<h4>K739 斯1839</h4>\n\nK739 斯1839 ",
+     "eos": false,
+     "hit": false
+    },
+    {
+     "id": 16,
+     "generated": "1200 个。\n\n1200 个。\n\n1200 个。\n\n1200 个。\n\n12",
+     "eos": false,
+     "hit": true
+    },
+    {
+     "id": 17,
+     "generated": "42.7E。42.7E。42.7E。42.7E。42.7E。",
+     "eos": false,
+     "hit": true
+    },
+    {
+     "id": 18,
+     "generated": "沈砚。\n\n他将苏晴",
+     "eos": true,
+     "hit": false
+    },
+    {
+     "id": 19,
+     "generated": "001 开始。001 表示 J1000。A000 表示 J1000。000 表示",
+     "eos": false,
+     "hit": false
+    },
+    {
+     "id": 20,
+     "generated": "980 米。\n\n980 米。\n\n980 米。\n\n980 米。\n\n980 米。\n\n",
+     "eos": false,
+     "hit": false
+    }
+   ],
+   "comp_B": [
+    {
+     "id": 101,
+     "generated": "6315。6318。0099。0099。0099。0099。",
+     "eos": false,
+     "hit": true
+    },
+    {
+     "id": 102,
+     "generated": "4440。它在 Q-4833 和 Q-4834 之间。它在 Q-483",
+     "eos": false,
+     "hit": false
+    },
+    {
+     "id": 103,
+     "generated": "9471。9471的含义是9471。9471是9471。940",
+     "eos": false,
+     "hit": true
+    },
+    {
+     "id": 104,
+     "generated": "127.3 赫兹。\n\n127.3 赫兹是 127.3 赫兹。\n\n",
+     "eos": false,
+     "hit": true
+    },
+    {
+     "id": 105,
+     "generated": "周牧。\n\n周牧是周牧",
+     "eos": true,
+     "hit": true
+    },
+    {
+     "id": 106,
+     "generated": "36.8N。38.0N.38.0N.38.8N.38.8N.",
+     "eos": false,
+     "hit": true
+    },
+    {
+     "id": 107,
+     "generated": "000000000000000000000000000000",
+     "eos": false,
+     "hit": false
+    },
+    {
+     "id": 108,
+     "generated": "509860。589008.589008.589008.58",
+     "eos": false,
+     "hit": false
+    },
+    {
+     "id": 109,
+     "generated": "9 点一刻。\n\n9871",
+     "eos": true,
+     "hit": true
+    },
+    {
+     "id": 110,
+     "generated": "沈砚。\n\n沈砚是沈砚。\n\n沈砚是沈砚。\n\n沈砚是沈砚。\n\n沈砚是沈砚",
+     "eos": false,
+     "hit": true
+    },
+    {
+     "id": 111,
+     "generated": "100000000000000000000000000000",
+     "eos": false,
+     "hit": false
+    },
+    {
+     "id": 112,
+     "generated": "零下 26 度。\n\n零下 28 度",
+     "eos": true,
+     "hit": true
+    },
+    {
+     "id": 113,
+     "generated": "243 米。\n\n243 米",
+     "eos": true,
+     "hit": true
+    },
+    {
+     "id": 114,
+     "generated": "637150。637150的53000000。637150的",
+     "eos": false,
+     "hit": true
+    },
+    {
+     "id": 115,
+     "generated": "4331 。\n\n<h2><strong>4331 列车8801</strong></h2>\n\n4331 列车8",
+     "eos": false,
+     "hit": false
+    },
+    {
+     "id": 116,
+     "generated": "800 个。 其中 180 个是 1800 元和 2800 元。 18",
+     "eos": false,
+     "hit": false
+    },
+    {
+     "id": 117,
+     "generated": "118.40000000000001,纬8.40000000",
+     "eos": false,
+     "hit": false
+    },
+    {
+     "id": 118,
+     "generated": "顾遥。顾遥是顾砚",
+     "eos": true,
+     "hit": true
+    },
+    {
+     "id": 119,
+     "generated": "001 开始。\n\n001 - 009",
+     "eos": true,
+     "hit": false
+    },
+    {
+     "id": 120,
+     "generated": "1475 米。088990000000000000000000",
+     "eos": false,
+     "hit": true
+    }
+   ]
+  }
+ },
+ "summary": {
+  "round1_s0.58": {
+   "recall": 17,
+   "completion": 12,
+   "ret15_correct": 8,
+   "ret15_kept": "4/8",
+   "v514_real": [
+    17,
+    12,
+    8
+   ],
+   "A_rote": 0.85,
+   "B_rote": null,
+   "unseen": 0.225,
+   "unseen_n": 40,
+   "ret_base_n": 43,
+   "ret_kept": 0.37209302325581395,
+   "ret_inj": 0.7333333333333333,
+   "unknown_bleed": 0.7,
+   "A_completion": 0.6,
+   "B_completion": null,
+   "fam": {
+    "A": 0.819,
+    "unseen": 0.432,
+    "unknown": 0.634,
+    "ret15": 0.233,
+    "ret60": 0.228
+   },
+   "out": {
+    "A": 44.834,
+    "unseen": 31.546,
+    "unknown": 41.203,
+    "ret15": 22.575,
+    "ret60": 21.942
+   }
+  },
+  "round1_s0.68": {
+   "recall": 19,
+   "completion": 13,
+   "ret15_correct": 4,
+   "ret15_kept": "3/8",
+   "v514_real": [
+    19,
+    13,
+    4
+   ]
+  },
+  "round2_s0.58": {
+   "A_rote": 0.8,
+   "B_rote": 0.55,
+   "unseen": 0.16666666666666666,
+   "unseen_n": 60,
+   "ret_base_n": 43,
+   "ret_kept": 0.3488372093023256,
+   "ret_inj": 0.6666666666666666,
+   "unknown_bleed": 0.5,
+   "A_kept_after_B": 0.8823529411764706,
+   "A_completion": 0.4,
+   "B_completion": 0.5,
+   "fam": {
+    "A": 0.843,
+    "unseen": 0.551,
+    "unknown": 0.705,
+    "ret15": 0.338,
+    "ret60": 0.334,
+    "B": 0.827
+   },
+   "out": {
+    "A": 43.466,
+    "unseen": 34.349,
+    "unknown": 41.103,
+    "ret15": 25.761,
+    "ret60": 27.15,
+    "B": 43.915
+   }
+  },
+  "round2_s0.68": {
+   "A_rote": 0.9,
+   "B_rote": 0.65,
+   "unseen": 0.2,
+   "unseen_n": 60,
+   "ret_base_n": 43,
+   "ret_kept": 0.2558139534883721,
+   "ret_inj": 0.68,
+   "unknown_bleed": 0.55,
+   "A_kept_after_B": 0.9473684210526315,
+   "A_completion": 0.45,
+   "B_completion": 0.6,
+   "fam": {
+    "A": 0.843,
+    "unseen": 0.551,
+    "unknown": 0.705,
+    "ret15": 0.338,
+    "ret60": 0.334,
+    "B": 0.827
+   },
+   "out": {
+    "A": 50.96,
+    "unseen": 40.271,
+    "unknown": 48.19,
+    "ret15": 30.203,
+    "ret60": 31.831,
+    "B": 51.486
+   }
+  }
+ },
+ "minutes": 65.0,
+ "state_round1": {
+  "m_norm": 547.7823,
+  "p_trace": 1341.28,
+  "tau": 0.1704,
+  "v514_anchor": {
+   "m_norm": 547.7823,
+   "p_trace": 1341.28
+  },
+  "anchor_ok": true
+ },
+ "state_round2": {
+  "m_norm": 737.0211,
+  "p_trace": 1243.38,
+  "tau": 0.2762
+ },
+ "verdict": {
+  "s0.58": {
+   "passed": 1,
+   "of": 7,
+   "detail": {
+    "A_rote": true,
+    "B_rote": false,
+    "unseen": false,
+    "A_kept_after_B": false,
+    "ret_kept": false,
+    "ret_inj": false,
+    "unknown_bleed": false
+   }
+  },
+  "s0.68": {
+   "passed": 1,
+   "of": 7,
+   "detail": {
+    "A_rote": true,
+    "B_rote": false,
+    "unseen": false,
+    "A_kept_after_B": false,
+    "ret_kept": false,
+    "ret_inj": false,
+    "unknown_bleed": false
+   }
+  }
+ }
+}
