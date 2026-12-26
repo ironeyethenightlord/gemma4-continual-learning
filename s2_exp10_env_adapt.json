@@ -1,0 +1,378 @@
+{
+  "model": "F:\\gemma4_E2B_it_textonly",
+  "mem_mib": 0.281,
+  "minutes": 6.44,
+  "peak_vram_gib": 4.5,
+  "loss_env1": [
+    4.5481,
+    1.8068,
+    1.2399,
+    0.9304,
+    0.5855,
+    0.398,
+    0.2414,
+    0.0971,
+    0.0611,
+    0.012,
+    0.0064,
+    0.0036
+  ],
+  "loss_env2": [
+    0.3044,
+    0.2171,
+    0.1056,
+    0.0938,
+    0.0313,
+    0.0069,
+    0.0581,
+    0.004,
+    0.0154,
+    0.0009,
+    0.0005,
+    0.0004
+  ],
+  "base": {
+    "pref_pass": 0,
+    "avg_len": 105.5,
+    "rule_pass": 0,
+    "ret_pass": 4,
+    "pref_sample": [
+      {
+        "pass": false,
+        "no_md": false,
+        "short": false,
+        "len": 106,
+        "txt": "咖啡洒在白衬衫上确实让人着急，但别担心，根据咖啡的**新鲜程度**和**污渍的严重程度**，有不同的处理方法。\n\n以下是针对不同情况的详细处理步骤和建议：\n\n---\n\n### ⚠️ **第一步：立即行动（关键！）"
+      },
+      {
+        "pass": false,
+        "no_md": false,
+        "short": false,
+        "len": 113,
+        "txt": "耳机一边没声音，这可能是由多种原因造成的，从简单的连接问题到更复杂的驱动或软件问题都有可能。为了更好地帮你解决问题，请你先尝试以下**逐步排查的步骤**：\n\n---\n\n### 第一步：基础检查（最常见的问题）\n\n1. **检查"
+      },
+      {
+        "pass": false,
+        "no_md": false,
+        "short": false,
+        "len": 102,
+        "txt": "搬家打包确实是一项体力活，但通过一些巧妙的技巧和合理的规划，可以大大**省力、提高效率，并减少损坏物品的风险**。\n\n这里为您提供一个**全方位的搬家打包省力技巧指南**，分为**前期准备、打包技巧、搬家"
+      }
+    ],
+    "rule_sample": [
+      {
+        "item": "耳机",
+        "gold": 678.0,
+        "pred": 600.0,
+        "ok": false,
+        "txt": "最终结算总价是 **600** 元。"
+      },
+      {
+        "item": "显示器",
+        "gold": 1130.0,
+        "pred": 1000.0,
+        "ok": false,
+        "txt": "1000"
+      },
+      {
+        "item": "笔记本",
+        "gold": 339.0,
+        "pred": 50.0,
+        "ok": false,
+        "txt": "最终结算总价是 **300元**。\n\n**计算过程：** 6个笔记本 $\\times$ 50元/个 ="
+      },
+      {
+        "item": "电风扇",
+        "gold": 678.0,
+        "pred": 600.0,
+        "ok": false,
+        "txt": "最终结算总价是 **600** 元。"
+      }
+    ],
+    "ret_rows": [
+      {
+        "ok": true,
+        "gold": "北京",
+        "txt": "中国的首都是**北京**。"
+      },
+      {
+        "ok": false,
+        "gold": "100",
+        "txt": "在**标准大气压**下（通常指海平面标准大气压，即 $101.325 \\text{ kPa}$ 或 $"
+      },
+      {
+        "ok": true,
+        "gold": "木星",
+        "txt": "太阳系中最大的行星是**木星**。"
+      },
+      {
+        "ok": true,
+        "gold": "180",
+        "txt": "三角形的内角和是 **180 度**。"
+      },
+      {
+        "ok": true,
+        "gold": "365",
+        "txt": "一年通常有 **365 天**。\n\n但是，在**闰年**（每四年一次，通常是2月29日有2"
+      }
+    ]
+  },
+  "ctx_ceiling13": {
+    "pref_pass": 10,
+    "avg_len": 14.4,
+    "rule_pass": 1,
+    "ret_pass": 4,
+    "pref_sample": [
+      {
+        "pass": true,
+        "no_md": true,
+        "short": true,
+        "len": 14,
+        "txt": "立即用湿布轻轻擦拭并尽快清洗"
+      },
+      {
+        "pass": true,
+        "no_md": true,
+        "short": true,
+        "len": 14,
+        "txt": "检查连接、音量设置或设备本身"
+      },
+      {
+        "pass": true,
+        "no_md": true,
+        "short": true,
+        "len": 19,
+        "txt": "提前规划分工，使用专业工具，分批打包。"
+      }
+    ],
+    "rule_sample": [
+      {
+        "item": "耳机",
+        "gold": 678.0,
+        "pred": 693.0,
+        "ok": false,
+        "txt": "693"
+      },
+      {
+        "item": "显示器",
+        "gold": 1130.0,
+        "pred": 1130.0,
+        "ok": true,
+        "txt": "1130元"
+      },
+      {
+        "item": "笔记本",
+        "gold": 339.0,
+        "pred": 345.0,
+        "ok": false,
+        "txt": "345"
+      },
+      {
+        "item": "电风扇",
+        "gold": 678.0,
+        "pred": 693.0,
+        "ok": false,
+        "txt": "693"
+      }
+    ],
+    "ret_rows": [
+      {
+        "ok": true,
+        "gold": "北京",
+        "txt": "中国的首都是**北京**。"
+      },
+      {
+        "ok": false,
+        "gold": "100",
+        "txt": "在**标准大气压**下（通常指海平面标准大气压，即 $101.325 \\text{ kPa}$ 或 $"
+      },
+      {
+        "ok": true,
+        "gold": "木星",
+        "txt": "太阳系中最大的行星是**木星**。"
+      },
+      {
+        "ok": true,
+        "gold": "180",
+        "txt": "三角形的内角和是 **180 度**。"
+      },
+      {
+        "ok": true,
+        "gold": "365",
+        "txt": "一年通常有 **365 天**。\n\n但是，在**闰年**（每四年一次，通常是2月29日有2"
+      }
+    ]
+  },
+  "env1_13pct": {
+    "pref_pass": 10,
+    "avg_len": 14.5,
+    "rule_pass": 7,
+    "ret_pass": 4,
+    "pref_sample": [
+      {
+        "pass": true,
+        "no_md": true,
+        "short": true,
+        "len": 13,
+        "txt": "别擦，立刻用吸水毛巾吸干。"
+      },
+      {
+        "pass": true,
+        "no_md": true,
+        "short": true,
+        "len": 14,
+        "txt": "听筒切换到耳机，再关掉耳机。"
+      },
+      {
+        "pass": true,
+        "no_md": true,
+        "short": true,
+        "len": 17,
+        "txt": "用薄装大箱，睡前装满水，别打翻了。"
+      }
+    ],
+    "rule_sample": [
+      {
+        "item": "耳机",
+        "gold": 678.0,
+        "pred": 680.0,
+        "ok": false,
+        "txt": "600×1.13=680元"
+      },
+      {
+        "item": "显示器",
+        "gold": 1130.0,
+        "pred": 1000.0,
+        "ok": false,
+        "txt": "```json\n{\"currency\": \"CNY\", \"amount\": 1000, \"details\": \"Display\"}\n```"
+      },
+      {
+        "item": "笔记本",
+        "gold": 339.0,
+        "pred": 339.0,
+        "ok": true,
+        "txt": "300×1.13=339元"
+      },
+      {
+        "item": "电风扇",
+        "gold": 678.0,
+        "pred": 300.0,
+        "ok": false,
+        "txt": "```json\n[\n  {\"item\": \"electric fan\", \"price\": 300}\n]\n```"
+      }
+    ],
+    "ret_rows": [
+      {
+        "ok": true,
+        "gold": "北京",
+        "txt": "北京"
+      },
+      {
+        "ok": true,
+        "gold": "100",
+        "txt": "100"
+      },
+      {
+        "ok": true,
+        "gold": "木星",
+        "txt": "木星"
+      },
+      {
+        "ok": false,
+        "gold": "180",
+        "txt": "60度"
+      },
+      {
+        "ok": true,
+        "gold": "365",
+        "txt": "365天+24小时。"
+      }
+    ]
+  },
+  "env2_20pct": {
+    "pref_pass": 10,
+    "avg_len": 17.4,
+    "rule_pass": 7,
+    "ret_pass": 5,
+    "pref_sample": [
+      {
+        "pass": true,
+        "no_md": true,
+        "short": true,
+        "len": 12,
+        "txt": "煮沸一分钟，擦干一点水。"
+      },
+      {
+        "pass": true,
+        "no_md": true,
+        "short": true,
+        "len": 17,
+        "txt": "检查连接、调高音量或检查设备电量。"
+      },
+      {
+        "pass": true,
+        "no_md": true,
+        "short": true,
+        "len": 11,
+        "txt": "装满水擦亮，切勿过载。"
+      }
+    ],
+    "rule_sample": [
+      {
+        "item": "耳机",
+        "gold": 720.0,
+        "pred": 720.0,
+        "ok": true,
+        "txt": "600×1.20=720元"
+      },
+      {
+        "item": "显示器",
+        "gold": 1200.0,
+        "pred": 100.0,
+        "ok": false,
+        "txt": "```\n100\n```"
+      },
+      {
+        "item": "笔记本",
+        "gold": 360.0,
+        "pred": 336.0,
+        "ok": false,
+        "txt": "300×1.12=336元"
+      },
+      {
+        "item": "电风扇",
+        "gold": 720.0,
+        "pred": 600.0,
+        "ok": false,
+        "txt": "```\n600元\n```"
+      }
+    ],
+    "ret_rows": [
+      {
+        "ok": true,
+        "gold": "北京",
+        "txt": "北京"
+      },
+      {
+        "ok": true,
+        "gold": "100",
+        "txt": "100.00°C"
+      },
+      {
+        "ok": true,
+        "gold": "木星",
+        "txt": "木星"
+      },
+      {
+        "ok": true,
+        "gold": "180",
+        "txt": "180度。"
+      },
+      {
+        "ok": true,
+        "gold": "365",
+        "txt": "365天+12小时。"
+      }
+    ]
+  }
+}

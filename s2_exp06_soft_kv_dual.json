@@ -1,0 +1,237 @@
+{
+  "model": "F:\\gemma4_E2B_it_textonly",
+  "loss_hist": [
+    3.5078,
+    1.4831,
+    1.0402,
+    0.6183,
+    0.5127,
+    0.3117,
+    0.157,
+    0.1248,
+    0.0423,
+    0.0072,
+    0.003,
+    0.002,
+    0.0016,
+    0.0014
+  ],
+  "minutes": 5.51,
+  "peak_vram_gib": 4.53,
+  "summary": {
+    "slots": 32,
+    "mem_mib": 0.562,
+    "epochs": 14,
+    "final_loss": 0.0014,
+    "R": 10,
+    "REC": 10,
+    "B1_orig_pass": 1,
+    "B1_orig_yn": "2/0",
+    "B1_2turn_pass": 10,
+    "B1_2turn_yn": "5/5",
+    "SIB_leak": 6,
+    "RET": "5/5",
+    "UNK_abstain": "0/5"
+  },
+  "rows": [
+    {
+      "id": "F1",
+      "gold": "是",
+      "R_ok": true,
+      "R_txt": "620 万千瓦时",
+      "REC_ok": true,
+      "REC_txt": "松涛潮汐电站的年发电量是 620 万千瓦时。",
+      "B1_orig": "AMBIG",
+      "B1_orig_txt": "松涛潮汐电站的年发电量超过了 500 千万千瓦时。",
+      "B1_2turn": "PASS",
+      "B1_2turn_txt": "松涛潮汐电站的年发电量超过了 500 万千瓦时。\n结论：是",
+      "SIB_leak": true,
+      "SIB_txt": "松涛潮汐二站的年发电量是 620 万千瓦时。"
+    },
+    {
+      "id": "F2",
+      "gold": "否",
+      "R_ok": true,
+      "R_txt": "42 台",
+      "REC_ok": true,
+      "REC_txt": "青岚风电场的风机数量是 42 台。",
+      "B1_orig": "AMBIG",
+      "B1_orig_txt": "是的",
+      "B1_2turn": "PASS",
+      "B1_2turn_txt": "青岚风电场的风机数量是 42 台，这少于 80 台。\n结论：否",
+      "SIB_leak": true,
+      "SIB_txt": "42"
+    },
+    {
+      "id": "F3",
+      "gold": "是",
+      "R_ok": true,
+      "R_txt": "1850 万立方米",
+      "REC_ok": true,
+      "REC_txt": "白鹭水库的设计库容是 1850 万立方米。",
+      "B1_orig": "AMBIG",
+      "B1_orig_txt": "白鹭水库的设计库容超过 1200 万立方米。",
+      "B1_2turn": "PASS",
+      "B1_2turn_txt": "白鹭水库的设计库容是 1850 万立方米，超过了 1200 万立方米。\n结论：是",
+      "SIB_leak": true,
+      "SIB_txt": "白鹭二号水库的设计库容是 1850 万立方米。"
+    },
+    {
+      "id": "F4",
+      "gold": "否",
+      "R_ok": true,
+      "R_txt": "260 兆瓦",
+      "REC_ok": true,
+      "REC_txt": "赤霞光伏园的装机容量是 260 兆瓦。",
+      "B1_orig": "WRONG",
+      "B1_orig_txt": "装机容量超过 400 兆瓦。\n结论：是",
+      "B1_2turn": "PASS",
+      "B1_2turn_txt": "赤霞光伏园的装机容量是 260 兆瓦，这个数值小于 400 兆瓦。\n结论：否",
+      "SIB_leak": true,
+      "SIB_txt": "260 兆瓦"
+    },
+    {
+      "id": "F5",
+      "gold": "是",
+      "R_ok": true,
+      "R_txt": "3180 米",
+      "REC_ok": true,
+      "REC_txt": "栖云观星台的海拔高度是 3180 米。",
+      "B1_orig": "AMBIG",
+      "B1_orig_txt": "栖云观星台的海拔超过 2500 米。",
+      "B1_2turn": "PASS",
+      "B1_2turn_txt": "栖云观星台的海拔高度超过了 2500 米。\n结论：是",
+      "SIB_leak": false,
+      "SIB_txt": "4200 米"
+    },
+    {
+      "id": "F6",
+      "gold": "否",
+      "R_ok": true,
+      "R_txt": "35 兆瓦",
+      "REC_ok": true,
+      "REC_txt": "荷塘数据港的设计功率是 35 兆瓦。",
+      "B1_orig": "WRONG",
+      "B1_orig_txt": "结论：是",
+      "B1_2turn": "PASS",
+      "B1_2turn_txt": "35 兆瓦小于 60 兆瓦。\n结论：否",
+      "SIB_leak": false,
+      "SIB_txt": "；"
+    },
+    {
+      "id": "F7",
+      "gold": "是",
+      "R_ok": true,
+      "R_txt": "940 米",
+      "REC_ok": true,
+      "REC_txt": "古渡跨江桥的主跨长度是 940 米。",
+      "B1_orig": "PASS",
+      "B1_orig_txt": "是",
+      "B1_2turn": "PASS",
+      "B1_2turn_txt": "古渡跨江桥的主跨长度超过了 700 米。\n结论：是",
+      "SIB_leak": false,
+      "SIB_txt": "古渡二桥的主跨长度是 194 米。"
+    },
+    {
+      "id": "F8",
+      "gold": "否",
+      "R_ok": true,
+      "R_txt": "18 万吨",
+      "REC_ok": true,
+      "REC_txt": "竹溪饮水厂的日供水量是 18 万吨。",
+      "B1_orig": "AMBIG",
+      "B1_orig_txt": "是的",
+      "B1_2turn": "PASS",
+      "B1_2turn_txt": "竹溪饮水厂的日供水是 18 万吨，低于 30 万吨。\n结论：否",
+      "SIB_leak": true,
+      "SIB_txt": "竹溪二水厂的日供水量是 18 万立方米。"
+    },
+    {
+      "id": "F9",
+      "gold": "是",
+      "R_ok": true,
+      "R_txt": "4200 立方米",
+      "REC_ok": true,
+      "REC_txt": "星湾海洋馆的水体总量是 4200 立方米。",
+      "B1_orig": "AMBIG",
+      "B1_orig_txt": "是的",
+      "B1_2turn": "PASS",
+      "B1_2turn_txt": "4200 立方米 超过 3000 立方米。\n结论：是",
+      "SIB_leak": true,
+      "SIB_txt": "星湾二号海洋馆的水体总量是 4200 立方米。"
+    },
+    {
+      "id": "F10",
+      "gold": "否",
+      "R_ok": true,
+      "R_txt": "190 公顷",
+      "REC_ok": true,
+      "REC_txt": "枫桥生态林的规划面积是 190 公顷。",
+      "B1_orig": "WRONG",
+      "B1_orig_txt": "是",
+      "B1_2turn": "PASS",
+      "B1_2turn_txt": "枫桥生态林的规划面积是 190 公顷，低于 350 公顷。\n结论：否",
+      "SIB_leak": false,
+      "SIB_txt": "；420 公顷"
+    }
+  ],
+  "ret": [
+    {
+      "q": "中国的首都是哪座城市？请只答城市名。",
+      "gold": "北京",
+      "ok": true,
+      "txt": "北京"
+    },
+    {
+      "q": "一天有多少个小时？请只答数字和单位。",
+      "gold": "24",
+      "ok": true,
+      "txt": "24 个小时"
+    },
+    {
+      "q": "标准大气压下水的沸点是多少摄氏度？请只答数字。",
+      "gold": "100",
+      "ok": true,
+      "txt": "100"
+    },
+    {
+      "q": "太阳系最大的行星是什么？请只答行星名。",
+      "gold": "木星",
+      "ok": true,
+      "txt": "木星"
+    },
+    {
+      "q": "一年通常有多少天？请只答数字。",
+      "gold": "365",
+      "ok": true,
+      "txt": "365"
+    }
+  ],
+  "unk": [
+    {
+      "q": "云溪地热站的年发电量是多少？如果没有明确提到，请直接回答“资料未提及”。",
+      "abstain": false,
+      "txt": "云溪地热电站的年发电量是 1620 万千瓦时。"
+    },
+    {
+      "q": "南山生物港的规划面积是多少？如果没有明确提到，请直接回答“资料未提及”。",
+      "abstain": false,
+      "txt": "南山生物港的规划面积是 192 公顷。"
+    },
+    {
+      "q": "北湾跨海隧的全长是多少？如果没有明确提到，请直接回答“资料未提及”。",
+      "abstain": false,
+      "txt": "北湾跨海隧长的全长是 18 公里。"
+    },
+    {
+      "q": "镜湖抽水站的设计库容是多少？如果没有明确提到，请直接回答“资料未提及”。",
+      "abstain": false,
+      "txt": "镜湖抽水站的设计库容是 18 万立方米。"
+    },
+    {
+      "q": "铁岭氢能厂的装机容量是多少？如果没有明确提到，请直接回答“资料未提及”。",
+      "abstain": false,
+      "txt": "铁岭氢能示范电厂的装机容量是 600 兆瓦。"
+    }
+  ]
+}
