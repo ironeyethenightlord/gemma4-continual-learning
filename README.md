@@ -125,3 +125,7 @@ env2 下的短答偏好 PREF 仍有回退。后续若重做，需要带显式拒
 
 License
 MIT License，见仓库中的 LICENSE 文件。
+<img width="2112" height="832" alt="fig6_s3_crud_and_ledger" src="https://github.com/user-attachments/assets/e7eef1d5-0127-4d87-9689-1a66cbc09b30" />
+<img width="2112" height="832" alt="fig8_s3_alias_and_2hop" src="https://github.com/user-attachments/assets/03f64653-fd49-4325-ab26-eb798aefd9a8" />
+<img width="2112" height="832" alt="fig7_s3_b1_bos_and_overfit" src="https://github.com/user-attachments/assets/47eef3c4-c176-49f4-bdbb-6949c7767d43" />
+<img width="2520" height="1020" alt="fig5_s2_cls_evolution" src="https://github.com/user-attachments/assets/32e9c61a-86f9-4f68-a5d4-06b7a1469bcb" />
