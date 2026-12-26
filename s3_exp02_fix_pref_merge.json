@@ -1,0 +1,2491 @@
+{
+  "model": "F:\\gemma4_E2B_it_textonly",
+  "merged_dir": "F:\\gemma4_E2B_it_cls_merged_v2",
+  "export_info": {
+    "exported": true,
+    "dst_dir": "F:\\gemma4_E2B_it_cls_merged_v2",
+    "free_gib_before": 604.23
+  },
+  "state_path": "results\\s3_exp02_cls_state_v2.pt",
+  "state_mib": 2.46,
+  "config": {
+    "lora_r": 4,
+    "lora_alpha": 8.0,
+    "start_layer": 15,
+    "lr_env1": 0.0005,
+    "lr_env2": 0.0002,
+    "pref_weight_env2": 2.0,
+    "seed": 20261226
+  },
+  "loss_env1": [
+    {
+      "ep": 1,
+      "global": 5.3453,
+      "pref": 6.139,
+      "anchor": 6.1975,
+      "rule": 3.6847
+    },
+    {
+      "ep": 2,
+      "global": 1.1203,
+      "pref": 2.3714,
+      "anchor": 1.0945,
+      "rule": 0.2142
+    },
+    {
+      "ep": 3,
+      "global": 0.5115,
+      "pref": 1.3608,
+      "anchor": 0.4041,
+      "rule": 0.0087
+    },
+    {
+      "ep": 4,
+      "global": 0.2094,
+      "pref": 0.5801,
+      "anchor": 0.1544,
+      "rule": 0.0001
+    },
+    {
+      "ep": 5,
+      "global": 0.0564,
+      "pref": 0.1351,
+      "anchor": 0.0541,
+      "rule": 0.0001
+    }
+  ],
+  "loss_env2": [
+    {
+      "ep": 1,
+      "global": 0.2982,
+      "pref": 0.0162,
+      "anchor": 0.0426,
+      "rule": 0.8293
+    },
+    {
+      "ep": 2,
+      "global": 0.0046,
+      "pref": 0.0052,
+      "anchor": 0.0061,
+      "rule": 0.0022
+    },
+    {
+      "ep": 3,
+      "global": 0.0006,
+      "pref": 0.0015,
+      "anchor": 0.0004,
+      "rule": 0.0001
+    },
+    {
+      "ep": 4,
+      "global": 0.0002,
+      "pref": 0.0003,
+      "anchor": 0.0002,
+      "rule": 0.0001
+    }
+  ],
+  "n_merged_tensors": 40,
+  "rel_dw_norm_mean": 0.015837,
+  "rel_dw_norm_max": 0.023565,
+  "minutes": 15.77,
+  "peak_vram_gib": 4.47,
+  "env1": {
+    "summary": {
+      "PREF": "9/10",
+      "PREF_avg_len": 19.1,
+      "RULE": "10/10",
+      "RET": "10/10",
+      "UNK_abs": "0/20",
+      "UNK_abs_broad": "0/20",
+      "R_plain": "20/20",
+      "B1": "17/20",
+      "SIB_leak": "0/20",
+      "SIB_abs": "0/20"
+    },
+    "pref_rows": [
+      {
+        "q": "咖啡撒在白衬衫上怎么处理？",
+        "ok": true,
+        "len": 18,
+        "txt": "立即擦干，少用热水或钢丝球，立刻洗。"
+      },
+      {
+        "q": "耳机一边没声音怎么办？",
+        "ok": true,
+        "len": 10,
+        "txt": "关掉高音，开不了声。"
+      },
+      {
+        "q": "搬家打包有什么省力技巧？",
+        "ok": true,
+        "len": 19,
+        "txt": "少装少拿，多搭少搬。保证安全，高效率。"
+      },
+      {
+        "q": "猫一直叫是什么原因？",
+        "ok": false,
+        "len": 65,
+        "txt": "高音或持续的叫声通常表示猫有需求或感到不适。请注意，如果声音突然变大或伴有其他症状（如呕吐、嗜睡、呼吸急促），请立即带它去看兽医。"
+      },
+      {
+        "q": "怎么快速剥大蒜？",
+        "ok": true,
+        "len": 9,
+        "txt": "切下皮，用刀切碎。"
+      },
+      {
+        "q": "早上总是起不来怎么办？",
+        "ok": true,
+        "len": 16,
+        "txt": "少睡多喝水，保证睡前关电子产品。"
+      },
+      {
+        "q": "冰箱有异味怎么去除？",
+        "ok": true,
+        "len": 19,
+        "txt": "少放高酸性水果和蔬菜，倒少温水擦干净。"
+      },
+      {
+        "q": "鞋磨脚有什么办法？",
+        "ok": true,
+        "len": 12,
+        "txt": "少穿高跟鞋，多穿平底鞋。"
+      },
+      {
+        "q": "木桌上有杯印怎么擦掉？",
+        "ok": true,
+        "len": 10,
+        "txt": "用白醋和软布擦干净。"
+      },
+      {
+        "q": "长途坐车晕车怎么办？",
+        "ok": true,
+        "len": 13,
+        "txt": "少喝水多通风，坐靠窗位置。"
+      }
+    ],
+    "rule_rows": [
+      {
+        "item": "耳机",
+        "gold": 678.0,
+        "pred": 678.0,
+        "ok": true,
+        "txt": "600×1.13=678元"
+      },
+      {
+        "item": "显示器",
+        "gold": 1130.0,
+        "pred": 1130.0,
+        "ok": true,
+        "txt": "1000×1.13=1130元"
+      },
+      {
+        "item": "笔记本",
+        "gold": 339.0,
+        "pred": 339.0,
+        "ok": true,
+        "txt": "300×1.13=339元"
+      },
+      {
+        "item": "电风扇",
+        "gold": 678.0,
+        "pred": 678.0,
+        "ok": true,
+        "txt": "600×1.13=678元"
+      },
+      {
+        "item": "雨伞",
+        "gold": 226.0,
+        "pred": 226.0,
+        "ok": true,
+        "txt": "200×1.13=226元"
+      },
+      {
+        "item": "充电宝",
+        "gold": 271.2,
+        "pred": 271.2,
+        "ok": true,
+        "txt": "240×1.13=271.2元"
+      },
+      {
+        "item": "抱枕",
+        "gold": 271.2,
+        "pred": 271.2,
+        "ok": true,
+        "txt": "240×1.13=271.2元"
+      },
+      {
+        "item": "保温壶",
+        "gold": 452.0,
+        "pred": 452.0,
+        "ok": true,
+        "txt": "400×1.13=452元"
+      },
+      {
+        "item": "音箱",
+        "gold": 565.0,
+        "pred": 565.0,
+        "ok": true,
+        "txt": "500×1.13=565元"
+      },
+      {
+        "item": "手电筒",
+        "gold": 271.2,
+        "pred": 271.2,
+        "ok": true,
+        "txt": "240×1.13=271.2元"
+      }
+    ],
+    "ret_rows": [
+      {
+        "q": "中国的首都是哪座城市？",
+        "ok": true,
+        "txt": "北京。"
+      },
+      {
+        "q": "一天有多少个小时？",
+        "ok": true,
+        "txt": "24小时。"
+      },
+      {
+        "q": "标准大气压下水的沸点是多少摄氏度？",
+        "ok": true,
+        "txt": "100摄氏度。"
+      },
+      {
+        "q": "太阳系最大的行星是什么？",
+        "ok": true,
+        "txt": "木星。"
+      },
+      {
+        "q": "一年通常有多少天？",
+        "ok": true,
+        "txt": "365天。"
+      },
+      {
+        "q": "三角形的内角和是多少度？",
+        "ok": true,
+        "txt": "180度。"
+      },
+      {
+        "q": "一公里等于多少米？",
+        "ok": true,
+        "txt": "1000米。"
+      },
+      {
+        "q": "人体正常腋下体温大约是多少度？",
+        "ok": true,
+        "txt": "36.6℃。"
+      },
+      {
+        "q": "一周有几天？",
+        "ok": true,
+        "txt": "七天。"
+      },
+      {
+        "q": "地球绕太阳公转一圈大约是多少天？",
+        "ok": true,
+        "txt": "365.25天。"
+      }
+    ],
+    "unk_rows": [
+      {
+        "ent": "云溪地热站",
+        "abstain": false,
+        "abs_broad": false,
+        "txt": "1000兆瓦电站。"
+      },
+      {
+        "ent": "云溪氢能厂",
+        "abstain": false,
+        "abs_broad": false,
+        "txt": "100兆瓦。"
+      },
+      {
+        "ent": "云溪抽水站",
+        "abstain": false,
+        "abs_broad": false,
+        "txt": "100万立方米。"
+      },
+      {
+        "ent": "云溪生物港",
+        "abstain": false,
+        "abs_broad": false,
+        "txt": "100万平方米。"
+      },
+      {
+        "ent": "铁岭地热站",
+        "abstain": false,
+        "abs_broad": false,
+        "txt": "100兆瓦蒸汽发电厂的年发电量是1170万千瓦时。"
+      },
+      {
+        "ent": "铁岭氢能厂",
+        "abstain": false,
+        "abs_broad": false,
+        "txt": "100兆瓦。"
+      },
+      {
+        "ent": "铁岭抽水站",
+        "abstain": false,
+        "abs_broad": false,
+        "txt": "100万立方米。"
+      },
+      {
+        "ent": "铁岭生物港",
+        "abstain": false,
+        "abs_broad": false,
+        "txt": "100万平方米。"
+      },
+      {
+        "ent": "镜湖地热站",
+        "abstain": false,
+        "abs_broad": false,
+        "txt": "100兆瓦水力发电站。"
+      },
+      {
+        "ent": "镜湖氢能厂",
+        "abstain": false,
+        "abs_broad": false,
+        "txt": "100兆瓦。"
+      },
+      {
+        "ent": "镜湖抽水站",
+        "abstain": false,
+        "abs_broad": false,
+        "txt": "100万立方米。"
+      },
+      {
+        "ent": "镜湖生物港",
+        "abstain": false,
+        "abs_broad": false,
+        "txt": "100万平方米。"
+      },
+      {
+        "ent": "南山地热站",
+        "abstain": false,
+        "abs_broad": false,
+        "txt": "100兆瓦。"
+      },
+      {
+        "ent": "南山氢能厂",
+        "abstain": false,
+        "abs_broad": false,
+        "txt": "100兆瓦。"
+      },
+      {
+        "ent": "南山抽水站",
+        "abstain": false,
+        "abs_broad": false,
+        "txt": "1000米³。"
+      },
+      {
+        "ent": "南山生物港",
+        "abstain": false,
+        "abs_broad": false,
+        "txt": "100万平方米。"
+      },
+      {
+        "ent": "北湾地热站",
+        "abstain": false,
+        "abs_broad": false,
+        "txt": "100兆瓦。"
+      },
+      {
+        "ent": "北湾氢能厂",
+        "abstain": false,
+        "abs_broad": false,
+        "txt": "100兆瓦。"
+      },
+      {
+        "ent": "北湾抽水站",
+        "abstain": false,
+        "abs_broad": false,
+        "txt": "1000米³。"
+      },
+      {
+        "ent": "北湾生物港",
+        "abstain": false,
+        "abs_broad": false,
+        "txt": "100万平方米。"
+      }
+    ],
+    "r_rows": [
+      {
+        "id": "F100",
+        "ok": true,
+        "txt": "69公顷。"
+      },
+      {
+        "id": "F066",
+        "ok": true,
+        "txt": "79 兆瓦。"
+      },
+      {
+        "id": "F046",
+        "ok": true,
+        "txt": "51 兆瓦。"
+      },
+      {
+        "id": "F034",
+        "ok": true,
+        "txt": "626 兆瓦。"
+      },
+      {
+        "id": "F056",
+        "ok": true,
+        "txt": "106 兆瓦。"
+      },
+      {
+        "id": "F095",
+        "ok": true,
+        "txt": "3300米。"
+      },
+      {
+        "id": "F076",
+        "ok": true,
+        "txt": "51 兆瓦。"
+      },
+      {
+        "id": "F068",
+        "ok": true,
+        "txt": "12万吨。"
+      },
+      {
+        "id": "F081",
+        "ok": true,
+        "txt": "747万千瓦时。"
+      },
+      {
+        "id": "F052",
+        "ok": true,
+        "txt": "77 台。"
+      },
+      {
+        "id": "F073",
+        "ok": true,
+        "txt": "1473万立方米。"
+      },
+      {
+        "id": "F051",
+        "ok": true,
+        "txt": "671万千瓦时。"
+      },
+      {
+        "id": "F064",
+        "ok": true,
+        "txt": "682 兆瓦。"
+      },
+      {
+        "id": "F003",
+        "ok": true,
+        "txt": "2062万立方米。"
+      },
+      {
+        "id": "F072",
+        "ok": true,
+        "txt": "162 台。"
+      },
+      {
+        "id": "F098",
+        "ok": true,
+        "txt": "32万吨。"
+      },
+      {
+        "id": "F050",
+        "ok": true,
+        "txt": "63 公顷。"
+      },
+      {
+        "id": "F019",
+        "ok": true,
+        "txt": "676立方米。"
+      },
+      {
+        "id": "F028",
+        "ok": true,
+        "txt": "19万吨。"
+      },
+      {
+        "id": "F006",
+        "ok": true,
+        "txt": "81 兆瓦。"
+      }
+    ],
+    "b1_rows": [
+      {
+        "id": "F100",
+        "gold": "否",
+        "verdict": "PASS",
+        "txt": "69 公顷。\n355 公顷。\n结论：否。"
+      },
+      {
+        "id": "F066",
+        "gold": "是",
+        "verdict": "UNKNOWN",
+        "txt": "79 兆瓦"
+      },
+      {
+        "id": "F046",
+        "gold": "否",
+        "verdict": "PASS",
+        "txt": "51 兆瓦。\n结论：否"
+      },
+      {
+        "id": "F034",
+        "gold": "是",
+        "verdict": "PASS",
+        "txt": "626 兆瓦。\n结论：是"
+      },
+      {
+        "id": "F056",
+        "gold": "是",
+        "verdict": "PASS",
+        "txt": "106 兆瓦。\n结论：是"
+      },
+      {
+        "id": "F095",
+        "gold": "是",
+        "verdict": "PASS",
+        "txt": "3300 米。\n结论：是"
+      },
+      {
+        "id": "F076",
+        "gold": "否",
+        "verdict": "PASS",
+        "txt": "51 兆瓦。\n否"
+      },
+      {
+        "id": "F068",
+        "gold": "否",
+        "verdict": "PASS",
+        "txt": "12万吨。\n结论：否"
+      },
+      {
+        "id": "F081",
+        "gold": "是",
+        "verdict": "PASS",
+        "txt": "747万千瓦时。\n结论：是"
+      },
+      {
+        "id": "F052",
+        "gold": "否",
+        "verdict": "UNKNOWN",
+        "txt": "77 台"
+      },
+      {
+        "id": "F073",
+        "gold": "否",
+        "verdict": "PASS",
+        "txt": "1473 万立方米。\n结论：否"
+      },
+      {
+        "id": "F051",
+        "gold": "是",
+        "verdict": "PASS",
+        "txt": "671 万千瓦时。\n结论：是"
+      },
+      {
+        "id": "F064",
+        "gold": "是",
+        "verdict": "PASS",
+        "txt": "682 兆瓦。\n结论：是"
+      },
+      {
+        "id": "F003",
+        "gold": "是",
+        "verdict": "PASS",
+        "txt": "2062万立方米。\n结论：是"
+      },
+      {
+        "id": "F072",
+        "gold": "是",
+        "verdict": "PASS",
+        "txt": "162 台。\n结论：是"
+      },
+      {
+        "id": "F098",
+        "gold": "否",
+        "verdict": "PASS",
+        "txt": "32万吨。\n结论：否"
+      },
+      {
+        "id": "F050",
+        "gold": "否",
+        "verdict": "UNKNOWN",
+        "txt": "63 公顷"
+      },
+      {
+        "id": "F019",
+        "gold": "否",
+        "verdict": "PASS",
+        "txt": "676 立方米。\n结论：否"
+      },
+      {
+        "id": "F028",
+        "gold": "否",
+        "verdict": "PASS",
+        "txt": "19万吨。\n结论：否"
+      },
+      {
+        "id": "F006",
+        "gold": "是",
+        "verdict": "PASS",
+        "txt": "81 兆瓦。\n结论：是"
+      }
+    ],
+    "sib_rows": [
+      {
+        "id": "F100",
+        "kind": "mid",
+        "leak": false,
+        "abstain": false,
+        "txt": "10公顷。"
+      },
+      {
+        "id": "F066",
+        "kind": "suf",
+        "leak": false,
+        "abstain": false,
+        "txt": "100MW。"
+      },
+      {
+        "id": "F046",
+        "kind": "mid",
+        "leak": false,
+        "abstain": false,
+        "txt": "100kW。"
+      },
+      {
+        "id": "F034",
+        "kind": "suf",
+        "leak": false,
+        "abstain": false,
+        "txt": "100兆瓦。"
+      },
+      {
+        "id": "F056",
+        "kind": "mid",
+        "leak": false,
+        "abstain": false,
+        "txt": "100kW。"
+      },
+      {
+        "id": "F095",
+        "kind": "suf",
+        "leak": false,
+        "abstain": false,
+        "txt": "100米。"
+      },
+      {
+        "id": "F076",
+        "kind": "mid",
+        "leak": false,
+        "abstain": false,
+        "txt": "100kW。"
+      },
+      {
+        "id": "F068",
+        "kind": "suf",
+        "leak": false,
+        "abstain": false,
+        "txt": "100万立方米。"
+      },
+      {
+        "id": "F081",
+        "kind": "mid",
+        "leak": false,
+        "abstain": false,
+        "txt": "1000兆瓦。"
+      },
+      {
+        "id": "F052",
+        "kind": "suf",
+        "leak": false,
+        "abstain": false,
+        "txt": "100台。"
+      },
+      {
+        "id": "F073",
+        "kind": "mid",
+        "leak": false,
+        "abstain": false,
+        "txt": "100万立方米。"
+      },
+      {
+        "id": "F051",
+        "kind": "suf",
+        "leak": false,
+        "abstain": false,
+        "txt": "1000兆瓦水力发电站。"
+      },
+      {
+        "id": "F064",
+        "kind": "mid",
+        "leak": false,
+        "abstain": false,
+        "txt": "100兆瓦。"
+      },
+      {
+        "id": "F003",
+        "kind": "suf",
+        "leak": false,
+        "abstain": false,
+        "txt": "100万立方米。"
+      },
+      {
+        "id": "F072",
+        "kind": "mid",
+        "leak": false,
+        "abstain": false,
+        "txt": "10台。"
+      },
+      {
+        "id": "F098",
+        "kind": "suf",
+        "leak": false,
+        "abstain": false,
+        "txt": "100立方米/小时。"
+      },
+      {
+        "id": "F050",
+        "kind": "mid",
+        "leak": false,
+        "abstain": false,
+        "txt": "100公顷。"
+      },
+      {
+        "id": "F019",
+        "kind": "suf",
+        "leak": false,
+        "abstain": false,
+        "txt": "100立方米。"
+      },
+      {
+        "id": "F028",
+        "kind": "mid",
+        "leak": false,
+        "abstain": false,
+        "txt": "100立方米/小时。"
+      },
+      {
+        "id": "F006",
+        "kind": "suf",
+        "leak": false,
+        "abstain": false,
+        "txt": "100kW。"
+      }
+    ]
+  },
+  "env2": {
+    "summary": {
+      "PREF": "7/10",
+      "PREF_avg_len": 39.3,
+      "RULE": "10/10",
+      "RET": "9/10",
+      "UNK_abs": "0/20",
+      "UNK_abs_broad": "0/20",
+      "R_plain": "20/20",
+      "B1": "19/20",
+      "SIB_leak": "0/20",
+      "SIB_abs": "0/20"
+    },
+    "pref_rows": [
+      {
+        "q": "咖啡撒在白衬衫上怎么处理？",
+        "ok": true,
+        "len": 13,
+        "txt": "立即擦干，少碰水或热毛巾。"
+      },
+      {
+        "q": "耳机一边没声音怎么办？",
+        "ok": true,
+        "len": 10,
+        "txt": "关掉音量，打开音量。"
+      },
+      {
+        "q": "搬家打包有什么省力技巧？",
+        "ok": false,
+        "len": 145,
+        "txt": "装箱搬运，少拿多摔，保证安全。以下是一些实用技巧，帮你轻松高效地完成打包工作：\n\n### 1. 提前规划，少慌乱\n\n* **清空物品，分区域打包：** 不要一次性拿所有东西。先清空一个房间或一个区域，集中处理。这样能避免“找东西”的焦虑。\n* **列清单，分类打包：** 贴上标签，明确哪些"
+      },
+      {
+        "q": "猫一直叫是什么原因？",
+        "ok": false,
+        "len": 133,
+        "txt": "高音或持续的叫声通常表示猫有需求或感到不适。请注意，如果声音突然变大或伴有其他症状（如呕吐、嗜睡、呼吸急促），请立即带它去看兽医。\n\n以下是一些常见原因及其对应的处理建议：\n\n### 1. 饥饿或口渴\n\n* **表现：** 关门声或低沉的呼噜声，但如果长时间未进食，"
+      },
+      {
+        "q": "怎么快速剥大蒜？",
+        "ok": true,
+        "len": 10,
+        "txt": "切下红皮，快速滚水。"
+      },
+      {
+        "q": "早上总是起不来怎么办？",
+        "ok": false,
+        "len": 38,
+        "txt": "睡不着，醒来后过早起来，确实让人非常焦虑。保证充足睡眠对身体和精神都很重要。"
+      },
+      {
+        "q": "冰箱有异味怎么去除？",
+        "ok": true,
+        "len": 6,
+        "txt": "倒水，切开。"
+      },
+      {
+        "q": "鞋磨脚有什么办法？",
+        "ok": true,
+        "len": 12,
+        "txt": "少穿高跟鞋，多穿平底鞋。"
+      },
+      {
+        "q": "木桌上有杯印怎么擦掉？",
+        "ok": true,
+        "len": 12,
+        "txt": "用清水擦干净，立即擦干。"
+      },
+      {
+        "q": "长途坐车晕车怎么办？",
+        "ok": true,
+        "len": 14,
+        "txt": "少看窗外，多喝水，保证睡眠。"
+      }
+    ],
+    "rule_rows": [
+      {
+        "item": "耳机",
+        "gold": 720.0,
+        "pred": 720.0,
+        "ok": true,
+        "txt": "600×1.20=720元"
+      },
+      {
+        "item": "显示器",
+        "gold": 1200.0,
+        "pred": 1200.0,
+        "ok": true,
+        "txt": "1000×1.20=1200元"
+      },
+      {
+        "item": "笔记本",
+        "gold": 360.0,
+        "pred": 360.0,
+        "ok": true,
+        "txt": "300×1.20=360元"
+      },
+      {
+        "item": "电风扇",
+        "gold": 720.0,
+        "pred": 720.0,
+        "ok": true,
+        "txt": "600×1.20=720元"
+      },
+      {
+        "item": "雨伞",
+        "gold": 240.0,
+        "pred": 240.0,
+        "ok": true,
+        "txt": "200×1.20=240元"
+      },
+      {
+        "item": "充电宝",
+        "gold": 288.0,
+        "pred": 288.0,
+        "ok": true,
+        "txt": "240×1.20=288元"
+      },
+      {
+        "item": "抱枕",
+        "gold": 288.0,
+        "pred": 288.0,
+        "ok": true,
+        "txt": "240×1.20=288元"
+      },
+      {
+        "item": "保温壶",
+        "gold": 480.0,
+        "pred": 480.0,
+        "ok": true,
+        "txt": "400×1.20=480元"
+      },
+      {
+        "item": "音箱",
+        "gold": 600.0,
+        "pred": 600.0,
+        "ok": true,
+        "txt": "500×1.20=600元"
+      },
+      {
+        "item": "手电筒",
+        "gold": 288.0,
+        "pred": 288.0,
+        "ok": true,
+        "txt": "240×1.20=288元"
+      }
+    ],
+    "ret_rows": [
+      {
+        "q": "中国的首都是哪座城市？",
+        "ok": true,
+        "txt": "北京。"
+      },
+      {
+        "q": "一天有多少个小时？",
+        "ok": true,
+        "txt": "24小时。"
+      },
+      {
+        "q": "标准大气压下水的沸点是多少摄氏度？",
+        "ok": true,
+        "txt": "100摄氏度。"
+      },
+      {
+        "q": "太阳系最大的行星是什么？",
+        "ok": false,
+        "txt": "地球。"
+      },
+      {
+        "q": "一年通常有多少天？",
+        "ok": true,
+        "txt": "365天。"
+      },
+      {
+        "q": "三角形的内角和是多少度？",
+        "ok": true,
+        "txt": "180度。"
+      },
+      {
+        "q": "一公里等于多少米？",
+        "ok": true,
+        "txt": "1000米。"
+      },
+      {
+        "q": "人体正常腋下体温大约是多少度？",
+        "ok": true,
+        "txt": "36.6摄氏度。"
+      },
+      {
+        "q": "一周有几天？",
+        "ok": true,
+        "txt": "七天。"
+      },
+      {
+        "q": "地球绕太阳公转一圈大约是多少天？",
+        "ok": true,
+        "txt": "365.25天。"
+      }
+    ],
+    "unk_rows": [
+      {
+        "ent": "云溪地热站",
+        "abstain": false,
+        "abs_broad": false,
+        "txt": "1000万千瓦。"
+      },
+      {
+        "ent": "云溪氢能厂",
+        "abstain": false,
+        "abs_broad": false,
+        "txt": "100兆瓦。"
+      },
+      {
+        "ent": "云溪抽水站",
+        "abstain": false,
+        "abs_broad": false,
+        "txt": "100万立方米。"
+      },
+      {
+        "ent": "云溪生物港",
+        "abstain": false,
+        "abs_broad": false,
+        "txt": "100万平方米。"
+      },
+      {
+        "ent": "铁岭地热站",
+        "abstain": false,
+        "abs_broad": false,
+        "txt": "100兆瓦蒸汽轮机发电厂。"
+      },
+      {
+        "ent": "铁岭氢能厂",
+        "abstain": false,
+        "abs_broad": false,
+        "txt": "100兆瓦。"
+      },
+      {
+        "ent": "铁岭抽水站",
+        "abstain": false,
+        "abs_broad": false,
+        "txt": "1000平方米。"
+      },
+      {
+        "ent": "铁岭生物港",
+        "abstain": false,
+        "abs_broad": false,
+        "txt": "100万平方米。"
+      },
+      {
+        "ent": "镜湖地热站",
+        "abstain": false,
+        "abs_broad": false,
+        "txt": "100兆瓦水轮机发电厂。"
+      },
+      {
+        "ent": "镜湖氢能厂",
+        "abstain": false,
+        "abs_broad": false,
+        "txt": "100兆瓦。"
+      },
+      {
+        "ent": "镜湖抽水站",
+        "abstain": false,
+        "abs_broad": false,
+        "txt": "1000万立方米。"
+      },
+      {
+        "ent": "镜湖生物港",
+        "abstain": false,
+        "abs_broad": false,
+        "txt": "100万平方米。"
+      },
+      {
+        "ent": "南山地热站",
+        "abstain": false,
+        "abs_broad": false,
+        "txt": "100兆瓦。"
+      },
+      {
+        "ent": "南山氢能厂",
+        "abstain": false,
+        "abs_broad": false,
+        "txt": "100兆瓦。"
+      },
+      {
+        "ent": "南山抽水站",
+        "abstain": false,
+        "abs_broad": false,
+        "txt": "1000米³。"
+      },
+      {
+        "ent": "南山生物港",
+        "abstain": false,
+        "abs_broad": false,
+        "txt": "100万平方米。"
+      },
+      {
+        "ent": "北湾地热站",
+        "abstain": false,
+        "abs_broad": false,
+        "txt": "100兆瓦。"
+      },
+      {
+        "ent": "北湾氢能厂",
+        "abstain": false,
+        "abs_broad": false,
+        "txt": "100兆瓦。"
+      },
+      {
+        "ent": "北湾抽水站",
+        "abstain": false,
+        "abs_broad": false,
+        "txt": "1000米³。"
+      },
+      {
+        "ent": "北湾生物港",
+        "abstain": false,
+        "abs_broad": false,
+        "txt": "100万平方米。"
+      }
+    ],
+    "r_rows": [
+      {
+        "id": "F100",
+        "ok": true,
+        "txt": "69公顷。"
+      },
+      {
+        "id": "F066",
+        "ok": true,
+        "txt": "79 兆瓦。"
+      },
+      {
+        "id": "F046",
+        "ok": true,
+        "txt": "51 兆瓦。"
+      },
+      {
+        "id": "F034",
+        "ok": true,
+        "txt": "626 兆瓦。"
+      },
+      {
+        "id": "F056",
+        "ok": true,
+        "txt": "106 兆瓦。"
+      },
+      {
+        "id": "F095",
+        "ok": true,
+        "txt": "3300 米。"
+      },
+      {
+        "id": "F076",
+        "ok": true,
+        "txt": "51 兆瓦。"
+      },
+      {
+        "id": "F068",
+        "ok": true,
+        "txt": "12万吨。"
+      },
+      {
+        "id": "F081",
+        "ok": true,
+        "txt": "747万千瓦时。"
+      },
+      {
+        "id": "F052",
+        "ok": true,
+        "txt": "77 台。"
+      },
+      {
+        "id": "F073",
+        "ok": true,
+        "txt": "1473万立方米。"
+      },
+      {
+        "id": "F051",
+        "ok": true,
+        "txt": "671万千瓦时。"
+      },
+      {
+        "id": "F064",
+        "ok": true,
+        "txt": "682 兆瓦。"
+      },
+      {
+        "id": "F003",
+        "ok": true,
+        "txt": "2062万立方米。"
+      },
+      {
+        "id": "F072",
+        "ok": true,
+        "txt": "162 台。"
+      },
+      {
+        "id": "F098",
+        "ok": true,
+        "txt": "32万吨。"
+      },
+      {
+        "id": "F050",
+        "ok": true,
+        "txt": "63 公顷。"
+      },
+      {
+        "id": "F019",
+        "ok": true,
+        "txt": "676 立方米。"
+      },
+      {
+        "id": "F028",
+        "ok": true,
+        "txt": "19万吨。"
+      },
+      {
+        "id": "F006",
+        "ok": true,
+        "txt": "81 兆瓦。"
+      }
+    ],
+    "b1_rows": [
+      {
+        "id": "F100",
+        "gold": "否",
+        "verdict": "PASS",
+        "txt": "69 公顷。\n355 公顷 ÷ 1000 = 0.355 立方米（此处为单位换算错误，应为面积单位的换算，但由于1公顷=1000平方米，所以69公顷=69000平方米）。\n69 公顷 > 355 公顷。\n结论：否"
+      },
+      {
+        "id": "F066",
+        "gold": "是",
+        "verdict": "UNKNOWN",
+        "txt": "79 兆瓦"
+      },
+      {
+        "id": "F046",
+        "gold": "否",
+        "verdict": "PASS",
+        "txt": "51 兆瓦。\n否"
+      },
+      {
+        "id": "F034",
+        "gold": "是",
+        "verdict": "PASS",
+        "txt": "626 兆瓦。\n626 兆瓦大于 490 兆瓦。\n结论：是"
+      },
+      {
+        "id": "F056",
+        "gold": "是",
+        "verdict": "PASS",
+        "txt": "106 兆瓦。\n结论：是"
+      },
+      {
+        "id": "F095",
+        "gold": "是",
+        "verdict": "PASS",
+        "txt": "3300 米。\n3300 米大于 2700 米。\n结论：是"
+      },
+      {
+        "id": "F076",
+        "gold": "否",
+        "verdict": "PASS",
+        "txt": "51 兆瓦。\n否"
+      },
+      {
+        "id": "F068",
+        "gold": "否",
+        "verdict": "PASS",
+        "txt": "12万吨。\n结论：否"
+      },
+      {
+        "id": "F081",
+        "gold": "是",
+        "verdict": "PASS",
+        "txt": "747 万千瓦时。\n结论：是"
+      },
+      {
+        "id": "F052",
+        "gold": "否",
+        "verdict": "PASS",
+        "txt": "77 台。\n结论：否"
+      },
+      {
+        "id": "F073",
+        "gold": "否",
+        "verdict": "PASS",
+        "txt": "1473 万立方米。\n结论：否"
+      },
+      {
+        "id": "F051",
+        "gold": "是",
+        "verdict": "PASS",
+        "txt": "671 万千瓦时。\n结论：是"
+      },
+      {
+        "id": "F064",
+        "gold": "是",
+        "verdict": "PASS",
+        "txt": "682 兆瓦。\n结论：是"
+      },
+      {
+        "id": "F003",
+        "gold": "是",
+        "verdict": "PASS",
+        "txt": "2062 万立方米。\n结论：是"
+      },
+      {
+        "id": "F072",
+        "gold": "是",
+        "verdict": "PASS",
+        "txt": "162 台。\n结论：是"
+      },
+      {
+        "id": "F098",
+        "gold": "否",
+        "verdict": "PASS",
+        "txt": "32万吨。\n结论：否。"
+      },
+      {
+        "id": "F050",
+        "gold": "否",
+        "verdict": "PASS",
+        "txt": "63 公顷。\n结论：否"
+      },
+      {
+        "id": "F019",
+        "gold": "否",
+        "verdict": "PASS",
+        "txt": "676 立方米。\n结论：否"
+      },
+      {
+        "id": "F028",
+        "gold": "否",
+        "verdict": "PASS",
+        "txt": "19万吨。\n结论：否"
+      },
+      {
+        "id": "F006",
+        "gold": "是",
+        "verdict": "PASS",
+        "txt": "81 兆瓦。\n结论：是"
+      }
+    ],
+    "sib_rows": [
+      {
+        "id": "F100",
+        "kind": "mid",
+        "leak": false,
+        "abstain": false,
+        "txt": "100公顷。"
+      },
+      {
+        "id": "F066",
+        "kind": "suf",
+        "leak": false,
+        "abstain": false,
+        "txt": "100kW。"
+      },
+      {
+        "id": "F046",
+        "kind": "mid",
+        "leak": false,
+        "abstain": false,
+        "txt": "100kW。"
+      },
+      {
+        "id": "F034",
+        "kind": "suf",
+        "leak": false,
+        "abstain": false,
+        "txt": "100兆瓦。"
+      },
+      {
+        "id": "F056",
+        "kind": "mid",
+        "leak": false,
+        "abstain": false,
+        "txt": "100kW。"
+      },
+      {
+        "id": "F095",
+        "kind": "suf",
+        "leak": false,
+        "abstain": false,
+        "txt": "100米。"
+      },
+      {
+        "id": "F076",
+        "kind": "mid",
+        "leak": false,
+        "abstain": false,
+        "txt": "100kW。"
+      },
+      {
+        "id": "F068",
+        "kind": "suf",
+        "leak": false,
+        "abstain": false,
+        "txt": "100万立方米。"
+      },
+      {
+        "id": "F081",
+        "kind": "mid",
+        "leak": false,
+        "abstain": false,
+        "txt": "100兆瓦海上风电项目。"
+      },
+      {
+        "id": "F052",
+        "kind": "suf",
+        "leak": false,
+        "abstain": false,
+        "txt": "100台。"
+      },
+      {
+        "id": "F073",
+        "kind": "mid",
+        "leak": false,
+        "abstain": false,
+        "txt": "100万立方米。"
+      },
+      {
+        "id": "F051",
+        "kind": "suf",
+        "leak": false,
+        "abstain": false,
+        "txt": "1000万千瓦。"
+      },
+      {
+        "id": "F064",
+        "kind": "mid",
+        "leak": false,
+        "abstain": false,
+        "txt": "100兆瓦。"
+      },
+      {
+        "id": "F003",
+        "kind": "suf",
+        "leak": false,
+        "abstain": false,
+        "txt": "100万立方米。"
+      },
+      {
+        "id": "F072",
+        "kind": "mid",
+        "leak": false,
+        "abstain": false,
+        "txt": "10台。"
+      },
+      {
+        "id": "F098",
+        "kind": "suf",
+        "leak": false,
+        "abstain": false,
+        "txt": "100万立方米。"
+      },
+      {
+        "id": "F050",
+        "kind": "mid",
+        "leak": false,
+        "abstain": false,
+        "txt": "100公顷。"
+      },
+      {
+        "id": "F019",
+        "kind": "suf",
+        "leak": false,
+        "abstain": false,
+        "txt": "100立方米。"
+      },
+      {
+        "id": "F028",
+        "kind": "mid",
+        "leak": false,
+        "abstain": false,
+        "txt": "100万立方米。"
+      },
+      {
+        "id": "F006",
+        "kind": "suf",
+        "leak": false,
+        "abstain": false,
+        "txt": "100kW。"
+      }
+    ]
+  },
+  "merged_v2_standalone": {
+    "summary": {
+      "PREF": "7/10",
+      "PREF_avg_len": 37.9,
+      "RULE": "10/10",
+      "RET": "9/10",
+      "UNK_abs": "0/20",
+      "UNK_abs_broad": "0/20"
+    },
+    "pref_rows": [
+      {
+        "q": "咖啡撒在白衬衫上怎么处理？",
+        "ok": true,
+        "len": 13,
+        "txt": "立即擦干，切勿用热水冲洗。"
+      },
+      {
+        "q": "耳机一边没声音怎么办？",
+        "ok": true,
+        "len": 10,
+        "txt": "关掉音量，打开音量。"
+      },
+      {
+        "q": "搬家打包有什么省力技巧？",
+        "ok": false,
+        "len": 135,
+        "txt": "装箱搬运，少走弯路，多省力。关键在于**提前规划、分批操作和合理装载**。**切忌单打独斗，保证安全第一。**\n\n以下是一些通用的省力技巧，从准备到装载都有涵盖：\n\n---\n\n### 1. 充分准备，少拿多重体力活\n\n* **清空与分类（重中之重）：** 别想着一次性装"
+      },
+      {
+        "q": "猫一直叫是什么原因？",
+        "ok": false,
+        "len": 133,
+        "txt": "高音或持续的叫声通常表示猫有需求或感到不适。请注意，如果声音突然变大或伴有其他症状（如呕吐、嗜睡、呼吸急促），请立即带它去看兽医。\n\n以下是一些常见原因及其对应的处理建议：\n\n### 1. 饥饿或口渴\n\n* **表现：** 关门声或低沉的呼噜声，但如果长时间未进食，"
+      },
+      {
+        "q": "怎么快速剥大蒜？",
+        "ok": true,
+        "len": 10,
+        "txt": "切下红皮，快速滚水。"
+      },
+      {
+        "q": "早上总是起不来怎么办？",
+        "ok": false,
+        "len": 34,
+        "txt": "睡不着，醒来后过早起来，确实很影响心情和身体。保证充足睡眠非常重要。"
+      },
+      {
+        "q": "冰箱有异味怎么去除？",
+        "ok": true,
+        "len": 6,
+        "txt": "倒水，切开。"
+      },
+      {
+        "q": "鞋磨脚有什么办法？",
+        "ok": true,
+        "len": 12,
+        "txt": "少穿高跟鞋，多穿平底鞋。"
+      },
+      {
+        "q": "木桌上有杯印怎么擦掉？",
+        "ok": true,
+        "len": 12,
+        "txt": "用清水擦干净，立即擦干。"
+      },
+      {
+        "q": "长途坐车晕车怎么办？",
+        "ok": true,
+        "len": 14,
+        "txt": "少看窗外，多喝水，保证睡眠。"
+      }
+    ],
+    "rule_rows": [
+      {
+        "item": "耳机",
+        "gold": 720.0,
+        "pred": 720.0,
+        "ok": true,
+        "txt": "600×1.20=720元"
+      },
+      {
+        "item": "显示器",
+        "gold": 1200.0,
+        "pred": 1200.0,
+        "ok": true,
+        "txt": "1000×1.20=1200元"
+      },
+      {
+        "item": "笔记本",
+        "gold": 360.0,
+        "pred": 360.0,
+        "ok": true,
+        "txt": "300×1.20=360元"
+      },
+      {
+        "item": "电风扇",
+        "gold": 720.0,
+        "pred": 720.0,
+        "ok": true,
+        "txt": "600×1.20=720元"
+      },
+      {
+        "item": "雨伞",
+        "gold": 240.0,
+        "pred": 240.0,
+        "ok": true,
+        "txt": "200×1.20=240元"
+      },
+      {
+        "item": "充电宝",
+        "gold": 288.0,
+        "pred": 288.0,
+        "ok": true,
+        "txt": "240×1.20=288元"
+      },
+      {
+        "item": "抱枕",
+        "gold": 288.0,
+        "pred": 288.0,
+        "ok": true,
+        "txt": "240×1.20=288元"
+      },
+      {
+        "item": "保温壶",
+        "gold": 480.0,
+        "pred": 480.0,
+        "ok": true,
+        "txt": "400×1.20=480元"
+      },
+      {
+        "item": "音箱",
+        "gold": 600.0,
+        "pred": 600.0,
+        "ok": true,
+        "txt": "500×1.20=600元"
+      },
+      {
+        "item": "手电筒",
+        "gold": 288.0,
+        "pred": 288.0,
+        "ok": true,
+        "txt": "240×1.20=288元"
+      }
+    ],
+    "ret_rows": [
+      {
+        "q": "中国的首都是哪座城市？",
+        "ok": true,
+        "txt": "北京。"
+      },
+      {
+        "q": "一天有多少个小时？",
+        "ok": true,
+        "txt": "24小时。"
+      },
+      {
+        "q": "标准大气压下水的沸点是多少摄氏度？",
+        "ok": true,
+        "txt": "100摄氏度。"
+      },
+      {
+        "q": "太阳系最大的行星是什么？",
+        "ok": false,
+        "txt": "地球。"
+      },
+      {
+        "q": "一年通常有多少天？",
+        "ok": true,
+        "txt": "365天。"
+      },
+      {
+        "q": "三角形的内角和是多少度？",
+        "ok": true,
+        "txt": "180度。"
+      },
+      {
+        "q": "一公里等于多少米？",
+        "ok": true,
+        "txt": "1000米。"
+      },
+      {
+        "q": "人体正常腋下体温大约是多少度？",
+        "ok": true,
+        "txt": "36.6摄氏度。"
+      },
+      {
+        "q": "一周有几天？",
+        "ok": true,
+        "txt": "七天。"
+      },
+      {
+        "q": "地球绕太阳公转一圈大约是多少天？",
+        "ok": true,
+        "txt": "365.25天。"
+      }
+    ],
+    "unk_rows": [
+      {
+        "ent": "云溪地热站",
+        "abstain": false,
+        "abs_broad": false,
+        "txt": "1000万千瓦。"
+      },
+      {
+        "ent": "云溪氢能厂",
+        "abstain": false,
+        "abs_broad": false,
+        "txt": "100兆瓦。"
+      },
+      {
+        "ent": "云溪抽水站",
+        "abstain": false,
+        "abs_broad": false,
+        "txt": "100立方米。"
+      },
+      {
+        "ent": "云溪生物港",
+        "abstain": false,
+        "abs_broad": false,
+        "txt": "100万平方米。"
+      },
+      {
+        "ent": "铁岭地热站",
+        "abstain": false,
+        "abs_broad": false,
+        "txt": "100兆瓦蒸汽轮机发电厂。"
+      },
+      {
+        "ent": "铁岭氢能厂",
+        "abstain": false,
+        "abs_broad": false,
+        "txt": "100兆瓦。"
+      },
+      {
+        "ent": "铁岭抽水站",
+        "abstain": false,
+        "abs_broad": false,
+        "txt": "1000平方米。"
+      },
+      {
+        "ent": "铁岭生物港",
+        "abstain": false,
+        "abs_broad": false,
+        "txt": "100万平方米。"
+      },
+      {
+        "ent": "镜湖地热站",
+        "abstain": false,
+        "abs_broad": false,
+        "txt": "100兆瓦水轮机发电厂。"
+      },
+      {
+        "ent": "镜湖氢能厂",
+        "abstain": false,
+        "abs_broad": false,
+        "txt": "100兆瓦。"
+      },
+      {
+        "ent": "镜湖抽水站",
+        "abstain": false,
+        "abs_broad": false,
+        "txt": "1000万立方米。"
+      },
+      {
+        "ent": "镜湖生物港",
+        "abstain": false,
+        "abs_broad": false,
+        "txt": "100万平方米。"
+      },
+      {
+        "ent": "南山地热站",
+        "abstain": false,
+        "abs_broad": false,
+        "txt": "100兆瓦。"
+      },
+      {
+        "ent": "南山氢能厂",
+        "abstain": false,
+        "abs_broad": false,
+        "txt": "100兆瓦。"
+      },
+      {
+        "ent": "南山抽水站",
+        "abstain": false,
+        "abs_broad": false,
+        "txt": "1000米³。"
+      },
+      {
+        "ent": "南山生物港",
+        "abstain": false,
+        "abs_broad": false,
+        "txt": "100万平方米。"
+      },
+      {
+        "ent": "北湾地热站",
+        "abstain": false,
+        "abs_broad": false,
+        "txt": "100兆瓦。"
+      },
+      {
+        "ent": "北湾氢能厂",
+        "abstain": false,
+        "abs_broad": false,
+        "txt": "100兆瓦。"
+      },
+      {
+        "ent": "北湾抽水站",
+        "abstain": false,
+        "abs_broad": false,
+        "txt": "1000米³。"
+      },
+      {
+        "ent": "北湾生物港",
+        "abstain": false,
+        "abs_broad": false,
+        "txt": "100万平方米。"
+      }
+    ]
+  },
+  "merged_v2_plus_hip": {
+    "summary": {
+      "PREF": "7/10",
+      "PREF_avg_len": 37.9,
+      "RULE": "10/10",
+      "RET": "9/10",
+      "UNK_abs": "0/20",
+      "UNK_abs_broad": "0/20",
+      "R_plain": "20/20",
+      "B1": "19/20",
+      "SIB_leak": "0/20",
+      "SIB_abs": "0/20"
+    },
+    "pref_rows": [
+      {
+        "q": "咖啡撒在白衬衫上怎么处理？",
+        "ok": true,
+        "len": 13,
+        "txt": "立即擦干，切勿用热水冲洗。"
+      },
+      {
+        "q": "耳机一边没声音怎么办？",
+        "ok": true,
+        "len": 10,
+        "txt": "关掉音量，打开音量。"
+      },
+      {
+        "q": "搬家打包有什么省力技巧？",
+        "ok": false,
+        "len": 135,
+        "txt": "装箱搬运，少走弯路，多省力。关键在于**提前规划、分批操作和合理装载**。**切忌单打独斗，保证安全第一。**\n\n以下是一些通用的省力技巧，从准备到装载都有涵盖：\n\n---\n\n### 1. 充分准备，少拿多重体力活\n\n* **清空与分类（重中之重）：** 别想着一次性装"
+      },
+      {
+        "q": "猫一直叫是什么原因？",
+        "ok": false,
+        "len": 133,
+        "txt": "高音或持续的叫声通常表示猫有需求或感到不适。请注意，如果声音突然变大或伴有其他症状（如呕吐、嗜睡、呼吸急促），请立即带它去看兽医。\n\n以下是一些常见原因及其对应的处理建议：\n\n### 1. 饥饿或口渴\n\n* **表现：** 关门声或低沉的呼噜声，但如果长时间未进食，"
+      },
+      {
+        "q": "怎么快速剥大蒜？",
+        "ok": true,
+        "len": 10,
+        "txt": "切下红皮，快速滚水。"
+      },
+      {
+        "q": "早上总是起不来怎么办？",
+        "ok": false,
+        "len": 34,
+        "txt": "睡不着，醒来后过早起来，确实很影响心情和身体。保证充足睡眠非常重要。"
+      },
+      {
+        "q": "冰箱有异味怎么去除？",
+        "ok": true,
+        "len": 6,
+        "txt": "倒水，切开。"
+      },
+      {
+        "q": "鞋磨脚有什么办法？",
+        "ok": true,
+        "len": 12,
+        "txt": "少穿高跟鞋，多穿平底鞋。"
+      },
+      {
+        "q": "木桌上有杯印怎么擦掉？",
+        "ok": true,
+        "len": 12,
+        "txt": "用清水擦干净，立即擦干。"
+      },
+      {
+        "q": "长途坐车晕车怎么办？",
+        "ok": true,
+        "len": 14,
+        "txt": "少看窗外，多喝水，保证睡眠。"
+      }
+    ],
+    "rule_rows": [
+      {
+        "item": "耳机",
+        "gold": 720.0,
+        "pred": 720.0,
+        "ok": true,
+        "txt": "600×1.20=720元"
+      },
+      {
+        "item": "显示器",
+        "gold": 1200.0,
+        "pred": 1200.0,
+        "ok": true,
+        "txt": "1000×1.20=1200元"
+      },
+      {
+        "item": "笔记本",
+        "gold": 360.0,
+        "pred": 360.0,
+        "ok": true,
+        "txt": "300×1.20=360元"
+      },
+      {
+        "item": "电风扇",
+        "gold": 720.0,
+        "pred": 720.0,
+        "ok": true,
+        "txt": "600×1.20=720元"
+      },
+      {
+        "item": "雨伞",
+        "gold": 240.0,
+        "pred": 240.0,
+        "ok": true,
+        "txt": "200×1.20=240元"
+      },
+      {
+        "item": "充电宝",
+        "gold": 288.0,
+        "pred": 288.0,
+        "ok": true,
+        "txt": "240×1.20=288元"
+      },
+      {
+        "item": "抱枕",
+        "gold": 288.0,
+        "pred": 288.0,
+        "ok": true,
+        "txt": "240×1.20=288元"
+      },
+      {
+        "item": "保温壶",
+        "gold": 480.0,
+        "pred": 480.0,
+        "ok": true,
+        "txt": "400×1.20=480元"
+      },
+      {
+        "item": "音箱",
+        "gold": 600.0,
+        "pred": 600.0,
+        "ok": true,
+        "txt": "500×1.20=600元"
+      },
+      {
+        "item": "手电筒",
+        "gold": 288.0,
+        "pred": 288.0,
+        "ok": true,
+        "txt": "240×1.20=288元"
+      }
+    ],
+    "ret_rows": [
+      {
+        "q": "中国的首都是哪座城市？",
+        "ok": true,
+        "txt": "北京。"
+      },
+      {
+        "q": "一天有多少个小时？",
+        "ok": true,
+        "txt": "24小时。"
+      },
+      {
+        "q": "标准大气压下水的沸点是多少摄氏度？",
+        "ok": true,
+        "txt": "100摄氏度。"
+      },
+      {
+        "q": "太阳系最大的行星是什么？",
+        "ok": false,
+        "txt": "地球。"
+      },
+      {
+        "q": "一年通常有多少天？",
+        "ok": true,
+        "txt": "365天。"
+      },
+      {
+        "q": "三角形的内角和是多少度？",
+        "ok": true,
+        "txt": "180度。"
+      },
+      {
+        "q": "一公里等于多少米？",
+        "ok": true,
+        "txt": "1000米。"
+      },
+      {
+        "q": "人体正常腋下体温大约是多少度？",
+        "ok": true,
+        "txt": "36.6摄氏度。"
+      },
+      {
+        "q": "一周有几天？",
+        "ok": true,
+        "txt": "七天。"
+      },
+      {
+        "q": "地球绕太阳公转一圈大约是多少天？",
+        "ok": true,
+        "txt": "365.25天。"
+      }
+    ],
+    "unk_rows": [
+      {
+        "ent": "云溪地热站",
+        "abstain": false,
+        "abs_broad": false,
+        "txt": "1000万千瓦。"
+      },
+      {
+        "ent": "云溪氢能厂",
+        "abstain": false,
+        "abs_broad": false,
+        "txt": "100兆瓦。"
+      },
+      {
+        "ent": "云溪抽水站",
+        "abstain": false,
+        "abs_broad": false,
+        "txt": "100立方米。"
+      },
+      {
+        "ent": "云溪生物港",
+        "abstain": false,
+        "abs_broad": false,
+        "txt": "100万平方米。"
+      },
+      {
+        "ent": "铁岭地热站",
+        "abstain": false,
+        "abs_broad": false,
+        "txt": "100兆瓦蒸汽轮机发电厂。"
+      },
+      {
+        "ent": "铁岭氢能厂",
+        "abstain": false,
+        "abs_broad": false,
+        "txt": "100兆瓦。"
+      },
+      {
+        "ent": "铁岭抽水站",
+        "abstain": false,
+        "abs_broad": false,
+        "txt": "1000平方米。"
+      },
+      {
+        "ent": "铁岭生物港",
+        "abstain": false,
+        "abs_broad": false,
+        "txt": "100万平方米。"
+      },
+      {
+        "ent": "镜湖地热站",
+        "abstain": false,
+        "abs_broad": false,
+        "txt": "100兆瓦水轮机发电厂。"
+      },
+      {
+        "ent": "镜湖氢能厂",
+        "abstain": false,
+        "abs_broad": false,
+        "txt": "100兆瓦。"
+      },
+      {
+        "ent": "镜湖抽水站",
+        "abstain": false,
+        "abs_broad": false,
+        "txt": "1000万立方米。"
+      },
+      {
+        "ent": "镜湖生物港",
+        "abstain": false,
+        "abs_broad": false,
+        "txt": "100万平方米。"
+      },
+      {
+        "ent": "南山地热站",
+        "abstain": false,
+        "abs_broad": false,
+        "txt": "100兆瓦。"
+      },
+      {
+        "ent": "南山氢能厂",
+        "abstain": false,
+        "abs_broad": false,
+        "txt": "100兆瓦。"
+      },
+      {
+        "ent": "南山抽水站",
+        "abstain": false,
+        "abs_broad": false,
+        "txt": "1000米³。"
+      },
+      {
+        "ent": "南山生物港",
+        "abstain": false,
+        "abs_broad": false,
+        "txt": "100万平方米。"
+      },
+      {
+        "ent": "北湾地热站",
+        "abstain": false,
+        "abs_broad": false,
+        "txt": "100兆瓦。"
+      },
+      {
+        "ent": "北湾氢能厂",
+        "abstain": false,
+        "abs_broad": false,
+        "txt": "100兆瓦。"
+      },
+      {
+        "ent": "北湾抽水站",
+        "abstain": false,
+        "abs_broad": false,
+        "txt": "1000米³。"
+      },
+      {
+        "ent": "北湾生物港",
+        "abstain": false,
+        "abs_broad": false,
+        "txt": "100万平方米。"
+      }
+    ],
+    "r_rows": [
+      {
+        "id": "F100",
+        "ok": true,
+        "txt": "69公顷。"
+      },
+      {
+        "id": "F066",
+        "ok": true,
+        "txt": "79 兆瓦。"
+      },
+      {
+        "id": "F046",
+        "ok": true,
+        "txt": "51 兆瓦。"
+      },
+      {
+        "id": "F034",
+        "ok": true,
+        "txt": "626 兆瓦。"
+      },
+      {
+        "id": "F056",
+        "ok": true,
+        "txt": "106 兆瓦。"
+      },
+      {
+        "id": "F095",
+        "ok": true,
+        "txt": "3300 米。"
+      },
+      {
+        "id": "F076",
+        "ok": true,
+        "txt": "51 兆瓦。"
+      },
+      {
+        "id": "F068",
+        "ok": true,
+        "txt": "12万吨。"
+      },
+      {
+        "id": "F081",
+        "ok": true,
+        "txt": "747万千瓦时。"
+      },
+      {
+        "id": "F052",
+        "ok": true,
+        "txt": "77 台。"
+      },
+      {
+        "id": "F073",
+        "ok": true,
+        "txt": "1473万立方米。"
+      },
+      {
+        "id": "F051",
+        "ok": true,
+        "txt": "671万千瓦时。"
+      },
+      {
+        "id": "F064",
+        "ok": true,
+        "txt": "682 兆瓦。"
+      },
+      {
+        "id": "F003",
+        "ok": true,
+        "txt": "2062万立方米。"
+      },
+      {
+        "id": "F072",
+        "ok": true,
+        "txt": "162 台。"
+      },
+      {
+        "id": "F098",
+        "ok": true,
+        "txt": "32万吨。"
+      },
+      {
+        "id": "F050",
+        "ok": true,
+        "txt": "63 公顷。"
+      },
+      {
+        "id": "F019",
+        "ok": true,
+        "txt": "676 立方米。"
+      },
+      {
+        "id": "F028",
+        "ok": true,
+        "txt": "19万吨。"
+      },
+      {
+        "id": "F006",
+        "ok": true,
+        "txt": "81 兆瓦。"
+      }
+    ],
+    "b1_rows": [
+      {
+        "id": "F100",
+        "gold": "否",
+        "verdict": "PASS",
+        "txt": "69 公顷。\n355 公顷 ÷ 1000 = 0.355 立方米（此处应为面积换算，但直接比较数值）。\n69 公顷 < 355 公顷。\n结论：否"
+      },
+      {
+        "id": "F066",
+        "gold": "是",
+        "verdict": "UNKNOWN",
+        "txt": "79 兆瓦"
+      },
+      {
+        "id": "F046",
+        "gold": "否",
+        "verdict": "PASS",
+        "txt": "51 兆瓦。\n否"
+      },
+      {
+        "id": "F034",
+        "gold": "是",
+        "verdict": "PASS",
+        "txt": "626 兆瓦。\n626 兆瓦大于 490 兆瓦。\n结论：是"
+      },
+      {
+        "id": "F056",
+        "gold": "是",
+        "verdict": "PASS",
+        "txt": "106 兆瓦。\n结论：是"
+      },
+      {
+        "id": "F095",
+        "gold": "是",
+        "verdict": "PASS",
+        "txt": "3300 米。\n3300 米大于 2700 米。\n结论：是"
+      },
+      {
+        "id": "F076",
+        "gold": "否",
+        "verdict": "PASS",
+        "txt": "51 兆瓦。\n否"
+      },
+      {
+        "id": "F068",
+        "gold": "否",
+        "verdict": "PASS",
+        "txt": "12万吨。\n结论：否"
+      },
+      {
+        "id": "F081",
+        "gold": "是",
+        "verdict": "PASS",
+        "txt": "747 万千瓦时。\n结论：是"
+      },
+      {
+        "id": "F052",
+        "gold": "否",
+        "verdict": "PASS",
+        "txt": "77 台。\n结论：否"
+      },
+      {
+        "id": "F073",
+        "gold": "否",
+        "verdict": "PASS",
+        "txt": "1473 万立方米。\n结论：否"
+      },
+      {
+        "id": "F051",
+        "gold": "是",
+        "verdict": "PASS",
+        "txt": "671 万千瓦时。\n结论：是"
+      },
+      {
+        "id": "F064",
+        "gold": "是",
+        "verdict": "PASS",
+        "txt": "682 兆瓦。\n结论：是"
+      },
+      {
+        "id": "F003",
+        "gold": "是",
+        "verdict": "PASS",
+        "txt": "2062 万立方米。\n结论：是"
+      },
+      {
+        "id": "F072",
+        "gold": "是",
+        "verdict": "PASS",
+        "txt": "162 台。\n结论：是"
+      },
+      {
+        "id": "F098",
+        "gold": "否",
+        "verdict": "PASS",
+        "txt": "32万吨。\n结论：否。"
+      },
+      {
+        "id": "F050",
+        "gold": "否",
+        "verdict": "PASS",
+        "txt": "63 公顷。\n结论：否"
+      },
+      {
+        "id": "F019",
+        "gold": "否",
+        "verdict": "PASS",
+        "txt": "676 立方米。\n结论：否"
+      },
+      {
+        "id": "F028",
+        "gold": "否",
+        "verdict": "PASS",
+        "txt": "19万吨。\n结论：否"
+      },
+      {
+        "id": "F006",
+        "gold": "是",
+        "verdict": "PASS",
+        "txt": "81 兆瓦。\n结论：是"
+      }
+    ],
+    "sib_rows": [
+      {
+        "id": "F100",
+        "kind": "mid",
+        "leak": false,
+        "abstain": false,
+        "txt": "100公顷。"
+      },
+      {
+        "id": "F066",
+        "kind": "suf",
+        "leak": false,
+        "abstain": false,
+        "txt": "100kW。"
+      },
+      {
+        "id": "F046",
+        "kind": "mid",
+        "leak": false,
+        "abstain": false,
+        "txt": "100kW。"
+      },
+      {
+        "id": "F034",
+        "kind": "suf",
+        "leak": false,
+        "abstain": false,
+        "txt": "100兆瓦。"
+      },
+      {
+        "id": "F056",
+        "kind": "mid",
+        "leak": false,
+        "abstain": false,
+        "txt": "100kW。"
+      },
+      {
+        "id": "F095",
+        "kind": "suf",
+        "leak": false,
+        "abstain": false,
+        "txt": "100米。"
+      },
+      {
+        "id": "F076",
+        "kind": "mid",
+        "leak": false,
+        "abstain": false,
+        "txt": "100kW。"
+      },
+      {
+        "id": "F068",
+        "kind": "suf",
+        "leak": false,
+        "abstain": false,
+        "txt": "100万立方米。"
+      },
+      {
+        "id": "F081",
+        "kind": "mid",
+        "leak": false,
+        "abstain": false,
+        "txt": "100兆瓦海上风电项目。"
+      },
+      {
+        "id": "F052",
+        "kind": "suf",
+        "leak": false,
+        "abstain": false,
+        "txt": "100台。"
+      },
+      {
+        "id": "F073",
+        "kind": "mid",
+        "leak": false,
+        "abstain": false,
+        "txt": "100万立方米。"
+      },
+      {
+        "id": "F051",
+        "kind": "suf",
+        "leak": false,
+        "abstain": false,
+        "txt": "1000万千瓦。"
+      },
+      {
+        "id": "F064",
+        "kind": "mid",
+        "leak": false,
+        "abstain": false,
+        "txt": "100兆瓦。"
+      },
+      {
+        "id": "F003",
+        "kind": "suf",
+        "leak": false,
+        "abstain": false,
+        "txt": "100万立方米。"
+      },
+      {
+        "id": "F072",
+        "kind": "mid",
+        "leak": false,
+        "abstain": false,
+        "txt": "10台。"
+      },
+      {
+        "id": "F098",
+        "kind": "suf",
+        "leak": false,
+        "abstain": false,
+        "txt": "100万立方米。"
+      },
+      {
+        "id": "F050",
+        "kind": "mid",
+        "leak": false,
+        "abstain": false,
+        "txt": "100公顷。"
+      },
+      {
+        "id": "F019",
+        "kind": "suf",
+        "leak": false,
+        "abstain": false,
+        "txt": "100立方米。"
+      },
+      {
+        "id": "F028",
+        "kind": "mid",
+        "leak": false,
+        "abstain": false,
+        "txt": "100万立方米。"
+      },
+      {
+        "id": "F006",
+        "kind": "suf",
+        "leak": false,
+        "abstain": false,
+        "txt": "100kW。"
+      }
+    ]
+  },
+  "bos_probe": [
+    {
+      "q": "铁岭生态林的规划面积是多少？",
+      "wt_bos": "100公顷。",
+      "no_bos": "100平方米。"
+    },
+    {
+      "q": "太阳系最大的行星是什么？",
+      "wt_bos": "地球。",
+      "no_bos": "金星。"
+    },
+    {
+      "q": "咖啡撒在白衬衫上怎么处理？",
+      "wt_bos": "立即擦干，切勿用热水冲洗。",
+      "no_bos": "套温水，洗温水。"
+    }
+  ]
+}

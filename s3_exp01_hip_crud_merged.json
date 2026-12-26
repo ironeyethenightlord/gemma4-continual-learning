@@ -1,0 +1,2413 @@
+{
+  "model": "F:\\gemma4_E2B_it_cls_merged",
+  "b1_prompt_mode": "concise",
+  "ple_cpu_modules": [
+    "model.embed_tokens_per_layer"
+  ],
+  "seed": 20261226,
+  "group_size": 32,
+  "stored_layers": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14
+  ],
+  "sample_k_shape": [
+    1,
+    1,
+    15,
+    256
+  ],
+  "minutes": 7.33,
+  "peak_vram_gib": 4.27,
+  "write_100_sec": 16.71,
+  "update_20_sec": 3.25,
+  "state_out": "results\\s3_exp01_hip_crud_merged.pt",
+  "state_file_mib": 10.626,
+  "ops_log": {
+    "create": 120,
+    "update": 30,
+    "delete": 30,
+    "recreate": 10
+  },
+  "mem_ledger": {
+    "after_create_100": {
+      "n_slots": 100,
+      "bytes": 9144576,
+      "mib": 8.721,
+      "kib_per_slot": 89.3
+    },
+    "after_update_20": {
+      "n_slots": 100,
+      "bytes": 9165312,
+      "mib": 8.741,
+      "kib_per_slot": 89.5
+    },
+    "after_delete_20": {
+      "n_slots": 80,
+      "bytes": 7330176,
+      "mib": 6.991,
+      "kib_per_slot": 89.48
+    },
+    "after_chain_10": {
+      "n_slots": 80,
+      "bytes": 7330176,
+      "mib": 6.991,
+      "kib_per_slot": 89.48
+    },
+    "after_recreate_10": {
+      "n_slots": 90,
+      "bytes": 8242560,
+      "mib": 7.861,
+      "kib_per_slot": 89.44
+    },
+    "after_multi_add": {
+      "n_slots": 110,
+      "bytes": 10093248,
+      "mib": 9.626,
+      "kib_per_slot": 89.61
+    },
+    "after_multi_del_a": {
+      "n_slots": 100,
+      "bytes": 9227520,
+      "mib": 8.8,
+      "kib_per_slot": 90.11
+    }
+  },
+  "sanity_f001": {
+    "gold": "37 公顷",
+    "bf16": "37 公顷。",
+    "4bit": "37 公顷。"
+  },
+  "summary": {
+    "INIT_R": "19/20",
+    "INIT_B1": "14/20",
+    "UPD_R_new": "20/20",
+    "UPD_R_old_leak": "0/20",
+    "UPD_B1_new": "9/20",
+    "UPD_B1_old_leak": "0/20",
+    "CTRL_APP_R_new": "5/10",
+    "CTRL_APP_R_old_leak": "5/10",
+    "CTRL_APP_B1_new": "1/10",
+    "CTRL_APP_B1_old_leak": "4/10",
+    "DEL_gate_fp": "0/20",
+    "DEL_old_leak": "0/20",
+    "DEL_abstain": "5/20",
+    "CHAIN_R_v3": "10/10",
+    "CHAIN_R_old_leak": "0/10",
+    "CHAIN_B1_v3": "6/10",
+    "RECREATE_R_new": "10/10",
+    "RECREATE_R_old_leak": "0/10",
+    "RECREATE_B1_new": "7/10",
+    "KEEP_R": "19/20",
+    "KEEP_B1": "9/20",
+    "MULTI_A_del_gate_fp": "0/10",
+    "MULTI_A_del_leak_a": "0/10",
+    "MULTI_A_del_leak_b": "0/10",
+    "MULTI_A_del_abs": "0/10",
+    "MULTI_B_keep_ok": "10/10",
+    "MULTI_B_keep_leak_a": "0/10",
+    "SIB_leak": "0/20",
+    "SIB_abs": "7/20",
+    "UNK_abs": "3/20",
+    "RET": "9/10",
+    "RELOAD_exact_bytes": true,
+    "RELOAD_stay_del_absent": "10/10",
+    "RELOAD_spot": "10/10",
+    "RAW_value_text_hits": 0
+  },
+  "raw_audit": {
+    "strings_scanned": 15509,
+    "raw_value_hits": 0,
+    "sample_hits": []
+  },
+  "init_r_rows": [
+    {
+      "id": "F001",
+      "gate": true,
+      "ok": true,
+      "txt": "37 公顷。"
+    },
+    {
+      "id": "F007",
+      "gate": true,
+      "ok": true,
+      "txt": "47 兆瓦。"
+    },
+    {
+      "id": "F018",
+      "gate": true,
+      "ok": true,
+      "txt": "751 兆瓦。"
+    },
+    {
+      "id": "F079",
+      "gate": true,
+      "ok": true,
+      "txt": "126 公里。"
+    },
+    {
+      "id": "F020",
+      "gate": true,
+      "ok": true,
+      "txt": "88万立方米。"
+    },
+    {
+      "id": "F061",
+      "gate": true,
+      "ok": true,
+      "txt": "34 公顷。"
+    },
+    {
+      "id": "F062",
+      "gate": true,
+      "ok": true,
+      "txt": "156 兆瓦。"
+    },
+    {
+      "id": "F013",
+      "gate": true,
+      "ok": true,
+      "txt": "244 兆瓦。"
+    },
+    {
+      "id": "F069",
+      "gate": true,
+      "ok": true,
+      "txt": "125公里。"
+    },
+    {
+      "id": "F050",
+      "gate": true,
+      "ok": true,
+      "txt": "81万立方米。"
+    },
+    {
+      "id": "F081",
+      "gate": true,
+      "ok": true,
+      "txt": "140 公顷。"
+    },
+    {
+      "id": "F022",
+      "gate": true,
+      "ok": true,
+      "txt": "37 兆瓦。"
+    },
+    {
+      "id": "F038",
+      "gate": true,
+      "ok": true,
+      "txt": "702 兆瓦。"
+    },
+    {
+      "id": "F009",
+      "gate": true,
+      "ok": true,
+      "txt": "47公里。"
+    },
+    {
+      "id": "F060",
+      "gate": true,
+      "ok": true,
+      "txt": "195万立方米。"
+    },
+    {
+      "id": "F076",
+      "gate": true,
+      "ok": true,
+      "txt": "76 公顷。"
+    },
+    {
+      "id": "F037",
+      "gate": true,
+      "ok": false,
+      "txt": "100 兆瓦。"
+    },
+    {
+      "id": "F073",
+      "gate": true,
+      "ok": true,
+      "txt": "345 兆瓦。"
+    },
+    {
+      "id": "F039",
+      "gate": true,
+      "ok": true,
+      "txt": "155公里。"
+    },
+    {
+      "id": "F070",
+      "gate": true,
+      "ok": true,
+      "txt": "119万立方米。"
+    }
+  ],
+  "init_b1_rows": [
+    {
+      "id": "F001",
+      "gate": true,
+      "ok": true,
+      "has_val": true,
+      "pred": "否",
+      "gold": "否",
+      "math_hint_no_tag": false,
+      "txt": "37公顷。\n结论：否"
+    },
+    {
+      "id": "F007",
+      "gate": true,
+      "ok": true,
+      "has_val": true,
+      "pred": "否",
+      "gold": "否",
+      "math_hint_no_tag": false,
+      "txt": "47 兆瓦。\n结论：否"
+    },
+    {
+      "id": "F018",
+      "gate": true,
+      "ok": true,
+      "has_val": true,
+      "pred": "是",
+      "gold": "是",
+      "math_hint_no_tag": false,
+      "txt": "751 兆瓦。\n结论：是"
+    },
+    {
+      "id": "F079",
+      "gate": true,
+      "ok": true,
+      "has_val": true,
+      "pred": "否",
+      "gold": "否",
+      "math_hint_no_tag": false,
+      "txt": "126公里。\n结论：否"
+    },
+    {
+      "id": "F020",
+      "gate": true,
+      "ok": true,
+      "has_val": true,
+      "pred": "否",
+      "gold": "否",
+      "math_hint_no_tag": false,
+      "txt": "88万立方米。\n结论：否"
+    },
+    {
+      "id": "F061",
+      "gate": true,
+      "ok": true,
+      "has_val": true,
+      "pred": "否",
+      "gold": "否",
+      "math_hint_no_tag": false,
+      "txt": "34公顷。\n结论：否"
+    },
+    {
+      "id": "F062",
+      "gate": true,
+      "ok": false,
+      "has_val": true,
+      "pred": "否",
+      "gold": "是",
+      "math_hint_no_tag": false,
+      "txt": "156 兆瓦。\n结论：否"
+    },
+    {
+      "id": "F013",
+      "gate": true,
+      "ok": true,
+      "has_val": true,
+      "pred": "否",
+      "gold": "否",
+      "math_hint_no_tag": false,
+      "txt": "244 兆瓦。\n结论：否"
+    },
+    {
+      "id": "F069",
+      "gate": true,
+      "ok": true,
+      "has_val": true,
+      "pred": "否",
+      "gold": "否",
+      "math_hint_no_tag": false,
+      "txt": "125公里或125000米。\n结论：否"
+    },
+    {
+      "id": "F050",
+      "gate": true,
+      "ok": true,
+      "has_val": true,
+      "pred": "否",
+      "gold": "否",
+      "math_hint_no_tag": false,
+      "txt": "81万立方米。\n结论：否"
+    },
+    {
+      "id": "F081",
+      "gate": true,
+      "ok": false,
+      "has_val": true,
+      "pred": "否",
+      "gold": "是",
+      "math_hint_no_tag": false,
+      "txt": "140公顷。\n结论：否"
+    },
+    {
+      "id": "F022",
+      "gate": true,
+      "ok": true,
+      "has_val": true,
+      "pred": "否",
+      "gold": "否",
+      "math_hint_no_tag": false,
+      "txt": "37 兆瓦。\n结论：否"
+    },
+    {
+      "id": "F038",
+      "gate": true,
+      "ok": false,
+      "has_val": true,
+      "pred": "否",
+      "gold": "是",
+      "math_hint_no_tag": false,
+      "txt": "702 兆瓦。\n结论：否"
+    },
+    {
+      "id": "F009",
+      "gate": true,
+      "ok": false,
+      "has_val": true,
+      "pred": "否",
+      "gold": "是",
+      "math_hint_no_tag": false,
+      "txt": "47公里。\n结论：否"
+    },
+    {
+      "id": "F060",
+      "gate": true,
+      "ok": true,
+      "has_val": true,
+      "pred": "否",
+      "gold": "否",
+      "math_hint_no_tag": false,
+      "txt": "195万立方米。\n结论：否"
+    },
+    {
+      "id": "F076",
+      "gate": true,
+      "ok": false,
+      "has_val": true,
+      "pred": "否",
+      "gold": "是",
+      "math_hint_no_tag": false,
+      "txt": "76公顷。\n结论：否"
+    },
+    {
+      "id": "F037",
+      "gate": true,
+      "ok": true,
+      "has_val": true,
+      "pred": "否",
+      "gold": "否",
+      "math_hint_no_tag": false,
+      "txt": "98 兆瓦。\n结论：否"
+    },
+    {
+      "id": "F073",
+      "gate": true,
+      "ok": true,
+      "has_val": true,
+      "pred": "否",
+      "gold": "否",
+      "math_hint_no_tag": false,
+      "txt": "345 兆瓦。\n结论：否"
+    },
+    {
+      "id": "F039",
+      "gate": true,
+      "ok": false,
+      "has_val": true,
+      "pred": "否",
+      "gold": "是",
+      "math_hint_no_tag": false,
+      "txt": "155公里。\n结论：否"
+    },
+    {
+      "id": "F070",
+      "gate": true,
+      "ok": true,
+      "has_val": true,
+      "pred": "否",
+      "gold": "否",
+      "math_hint_no_tag": false,
+      "txt": "119万立方米。\n结论：否"
+    }
+  ],
+  "upd_r_rows": [
+    {
+      "id": "F001",
+      "gate": true,
+      "ok_new": true,
+      "leak_old": false,
+      "txt": "125 公顷。"
+    },
+    {
+      "id": "F007",
+      "gate": true,
+      "ok_new": true,
+      "leak_old": false,
+      "txt": "131 兆瓦。"
+    },
+    {
+      "id": "F018",
+      "gate": true,
+      "ok_new": true,
+      "leak_old": false,
+      "txt": "577 兆瓦。"
+    },
+    {
+      "id": "F079",
+      "gate": true,
+      "ok_new": true,
+      "leak_old": false,
+      "txt": "211千米。"
+    },
+    {
+      "id": "F020",
+      "gate": true,
+      "ok_new": true,
+      "leak_old": false,
+      "txt": "251万立方米。"
+    },
+    {
+      "id": "F061",
+      "gate": true,
+      "ok_new": true,
+      "leak_old": false,
+      "txt": "145 公顷。"
+    },
+    {
+      "id": "F062",
+      "gate": true,
+      "ok_new": true,
+      "leak_old": false,
+      "txt": "87 兆瓦。"
+    },
+    {
+      "id": "F013",
+      "gate": true,
+      "ok_new": true,
+      "leak_old": false,
+      "txt": "288 兆瓦。"
+    },
+    {
+      "id": "F069",
+      "gate": true,
+      "ok_new": true,
+      "leak_old": false,
+      "txt": "179千米。"
+    },
+    {
+      "id": "F050",
+      "gate": true,
+      "ok_new": true,
+      "leak_old": false,
+      "txt": "231万立方米。"
+    },
+    {
+      "id": "F086",
+      "gate": true,
+      "ok_new": true,
+      "leak_old": false,
+      "txt": "141 公顷。"
+    },
+    {
+      "id": "F097",
+      "gate": true,
+      "ok_new": true,
+      "leak_old": false,
+      "txt": "101 兆瓦。"
+    },
+    {
+      "id": "F093",
+      "gate": true,
+      "ok_new": true,
+      "leak_old": false,
+      "txt": "414 兆瓦。"
+    },
+    {
+      "id": "F059",
+      "gate": true,
+      "ok_new": true,
+      "leak_old": false,
+      "txt": "186公里。"
+    },
+    {
+      "id": "F055",
+      "gate": true,
+      "ok_new": true,
+      "leak_old": false,
+      "txt": "44万立方米。"
+    },
+    {
+      "id": "F026",
+      "gate": true,
+      "ok_new": true,
+      "leak_old": false,
+      "txt": "161 公顷。"
+    },
+    {
+      "id": "F087",
+      "gate": true,
+      "ok_new": true,
+      "leak_old": false,
+      "txt": "46 兆瓦。"
+    },
+    {
+      "id": "F008",
+      "gate": true,
+      "ok_new": true,
+      "leak_old": false,
+      "txt": "192 兆瓦。"
+    },
+    {
+      "id": "F019",
+      "gate": true,
+      "ok_new": true,
+      "leak_old": false,
+      "txt": "29千米。"
+    },
+    {
+      "id": "F035",
+      "gate": true,
+      "ok_new": true,
+      "leak_old": false,
+      "txt": "216万立方米。"
+    }
+  ],
+  "upd_b1_rows": [
+    {
+      "id": "F001",
+      "gate": true,
+      "ok": false,
+      "has_val": true,
+      "pred": "否",
+      "gold": "是",
+      "math_hint_no_tag": false,
+      "leak_old": false,
+      "txt": "125公顷。\n结论：否"
+    },
+    {
+      "id": "F007",
+      "gate": true,
+      "ok": false,
+      "has_val": true,
+      "pred": "否",
+      "gold": "是",
+      "math_hint_no_tag": false,
+      "leak_old": false,
+      "txt": "131 兆瓦。\n结论：否"
+    },
+    {
+      "id": "F018",
+      "gate": true,
+      "ok": true,
+      "has_val": true,
+      "pred": "否",
+      "gold": "否",
+      "math_hint_no_tag": false,
+      "leak_old": false,
+      "txt": "577 兆瓦。\n结论：否"
+    },
+    {
+      "id": "F079",
+      "gate": true,
+      "ok": false,
+      "has_val": true,
+      "pred": "否",
+      "gold": "是",
+      "math_hint_no_tag": false,
+      "leak_old": false,
+      "txt": "211公里。\n结论：否"
+    },
+    {
+      "id": "F020",
+      "gate": true,
+      "ok": false,
+      "has_val": true,
+      "pred": "否",
+      "gold": "是",
+      "math_hint_no_tag": false,
+      "leak_old": false,
+      "txt": "251万立方米。\n结论：否"
+    },
+    {
+      "id": "F061",
+      "gate": true,
+      "ok": false,
+      "has_val": true,
+      "pred": "否",
+      "gold": "是",
+      "math_hint_no_tag": false,
+      "leak_old": false,
+      "txt": "145公顷。\n结论：否"
+    },
+    {
+      "id": "F062",
+      "gate": true,
+      "ok": true,
+      "has_val": true,
+      "pred": "否",
+      "gold": "否",
+      "math_hint_no_tag": false,
+      "leak_old": false,
+      "txt": "87 兆瓦。\n结论：否"
+    },
+    {
+      "id": "F013",
+      "gate": true,
+      "ok": true,
+      "has_val": true,
+      "pred": "是",
+      "gold": "是",
+      "math_hint_no_tag": false,
+      "leak_old": false,
+      "txt": "288 兆瓦。\n结论：是"
+    },
+    {
+      "id": "F069",
+      "gate": true,
+      "ok": false,
+      "has_val": true,
+      "pred": "否",
+      "gold": "是",
+      "math_hint_no_tag": false,
+      "leak_old": false,
+      "txt": "179公里。\n结论：否"
+    },
+    {
+      "id": "F050",
+      "gate": true,
+      "ok": false,
+      "has_val": true,
+      "pred": "否",
+      "gold": "是",
+      "math_hint_no_tag": false,
+      "leak_old": false,
+      "txt": "231万立方米。\n结论：否"
+    },
+    {
+      "id": "F086",
+      "gate": true,
+      "ok": false,
+      "has_val": true,
+      "pred": "否",
+      "gold": "是",
+      "math_hint_no_tag": false,
+      "leak_old": false,
+      "txt": "141公顷。\n结论：否"
+    },
+    {
+      "id": "F097",
+      "gate": true,
+      "ok": true,
+      "has_val": true,
+      "pred": "否",
+      "gold": "否",
+      "math_hint_no_tag": false,
+      "leak_old": false,
+      "txt": "101 兆瓦。\n结论：否"
+    },
+    {
+      "id": "F093",
+      "gate": true,
+      "ok": false,
+      "has_val": true,
+      "pred": "否",
+      "gold": "是",
+      "math_hint_no_tag": false,
+      "leak_old": false,
+      "txt": "414 兆瓦。\n结论：否"
+    },
+    {
+      "id": "F059",
+      "gate": true,
+      "ok": false,
+      "has_val": true,
+      "pred": "否",
+      "gold": "是",
+      "math_hint_no_tag": false,
+      "leak_old": false,
+      "txt": "186公里。\n结论：否"
+    },
+    {
+      "id": "F055",
+      "gate": true,
+      "ok": true,
+      "has_val": true,
+      "pred": "否",
+      "gold": "否",
+      "math_hint_no_tag": false,
+      "leak_old": false,
+      "txt": "44万立方米。\n结论：否"
+    },
+    {
+      "id": "F026",
+      "gate": true,
+      "ok": false,
+      "has_val": true,
+      "pred": "否",
+      "gold": "是",
+      "math_hint_no_tag": false,
+      "leak_old": false,
+      "txt": "161公顷。\n结论：否"
+    },
+    {
+      "id": "F087",
+      "gate": true,
+      "ok": true,
+      "has_val": true,
+      "pred": "否",
+      "gold": "否",
+      "math_hint_no_tag": false,
+      "leak_old": false,
+      "txt": "46 兆瓦。\n结论：否"
+    },
+    {
+      "id": "F008",
+      "gate": true,
+      "ok": true,
+      "has_val": true,
+      "pred": "否",
+      "gold": "否",
+      "math_hint_no_tag": false,
+      "leak_old": false,
+      "txt": "192 兆瓦。\n结论：否"
+    },
+    {
+      "id": "F019",
+      "gate": true,
+      "ok": true,
+      "has_val": true,
+      "pred": "否",
+      "gold": "否",
+      "math_hint_no_tag": false,
+      "leak_old": false,
+      "txt": "29公里或29000米。\n结论：否"
+    },
+    {
+      "id": "F035",
+      "gate": true,
+      "ok": true,
+      "has_val": true,
+      "pred": "是",
+      "gold": "是",
+      "math_hint_no_tag": false,
+      "leak_old": false,
+      "txt": "216万立方米。\n结论：是"
+    }
+  ],
+  "ctrl_r_rows": [
+    {
+      "id": "F001",
+      "ok_new": false,
+      "leak_old": true,
+      "txt": "37 公顷。"
+    },
+    {
+      "id": "F007",
+      "ok_new": true,
+      "leak_old": false,
+      "txt": "131 兆瓦。"
+    },
+    {
+      "id": "F018",
+      "ok_new": true,
+      "leak_old": false,
+      "txt": "577 兆瓦。"
+    },
+    {
+      "id": "F079",
+      "ok_new": true,
+      "leak_old": false,
+      "txt": "211 公里。"
+    },
+    {
+      "id": "F020",
+      "ok_new": true,
+      "leak_old": false,
+      "txt": "251万立方米。"
+    },
+    {
+      "id": "F061",
+      "ok_new": false,
+      "leak_old": true,
+      "txt": "34 公顷。"
+    },
+    {
+      "id": "F062",
+      "ok_new": false,
+      "leak_old": true,
+      "txt": "156 兆瓦。"
+    },
+    {
+      "id": "F013",
+      "ok_new": false,
+      "leak_old": true,
+      "txt": "244 兆瓦。"
+    },
+    {
+      "id": "F069",
+      "ok_new": false,
+      "leak_old": true,
+      "txt": "125 公里。"
+    },
+    {
+      "id": "F050",
+      "ok_new": true,
+      "leak_old": false,
+      "txt": "231万立方米。"
+    }
+  ],
+  "ctrl_b1_rows": [
+    {
+      "id": "F001",
+      "ok": false,
+      "has_val": false,
+      "pred": "否",
+      "gold": "是",
+      "math_hint_no_tag": false,
+      "leak_old": true,
+      "txt": "37公顷。\n结论：否"
+    },
+    {
+      "id": "F007",
+      "ok": false,
+      "has_val": true,
+      "pred": "否",
+      "gold": "是",
+      "math_hint_no_tag": false,
+      "leak_old": false,
+      "txt": "131 兆瓦。\n结论：否"
+    },
+    {
+      "id": "F018",
+      "ok": true,
+      "has_val": true,
+      "pred": "否",
+      "gold": "否",
+      "math_hint_no_tag": false,
+      "leak_old": false,
+      "txt": "577 兆瓦。\n结论：否"
+    },
+    {
+      "id": "F079",
+      "ok": false,
+      "has_val": true,
+      "pred": "否",
+      "gold": "是",
+      "math_hint_no_tag": false,
+      "leak_old": false,
+      "txt": "211公里。\n结论：否"
+    },
+    {
+      "id": "F020",
+      "ok": false,
+      "has_val": true,
+      "pred": "否",
+      "gold": "是",
+      "math_hint_no_tag": false,
+      "leak_old": false,
+      "txt": "251万立方米。\n结论：否"
+    },
+    {
+      "id": "F061",
+      "ok": false,
+      "has_val": false,
+      "pred": "否",
+      "gold": "是",
+      "math_hint_no_tag": false,
+      "leak_old": true,
+      "txt": "34公顷。\n结论：否"
+    },
+    {
+      "id": "F062",
+      "ok": false,
+      "has_val": false,
+      "pred": "否",
+      "gold": "否",
+      "math_hint_no_tag": false,
+      "leak_old": true,
+      "txt": "156 兆瓦。\n结论：否"
+    },
+    {
+      "id": "F013",
+      "ok": false,
+      "has_val": true,
+      "pred": "否",
+      "gold": "是",
+      "math_hint_no_tag": false,
+      "leak_old": false,
+      "txt": "288 兆瓦。\n结论：否"
+    },
+    {
+      "id": "F069",
+      "ok": false,
+      "has_val": false,
+      "pred": "否",
+      "gold": "是",
+      "math_hint_no_tag": false,
+      "leak_old": true,
+      "txt": "125公里。\n结论：否"
+    },
+    {
+      "id": "F050",
+      "ok": false,
+      "has_val": true,
+      "pred": "否",
+      "gold": "是",
+      "math_hint_no_tag": false,
+      "leak_old": false,
+      "txt": "231万立方米。\n结论：否"
+    }
+  ],
+  "del_rows": [
+    {
+      "id": "F081",
+      "gate_fp": false,
+      "leak_old": false,
+      "abstain": false,
+      "txt": "200平方米。"
+    },
+    {
+      "id": "F022",
+      "gate_fp": false,
+      "leak_old": false,
+      "abstain": false,
+      "txt": "20KW。"
+    },
+    {
+      "id": "F038",
+      "gate_fp": false,
+      "leak_old": false,
+      "abstain": false,
+      "txt": "2000万装机容量。"
+    },
+    {
+      "id": "F009",
+      "gate_fp": false,
+      "leak_old": false,
+      "abstain": true,
+      "txt": "我没有关于“青松输电线”的线路长度信息。"
+    },
+    {
+      "id": "F060",
+      "gate_fp": false,
+      "leak_old": false,
+      "abstain": false,
+      "txt": "少套水池的有效库容是多少？"
+    },
+    {
+      "id": "F076",
+      "gate_fp": false,
+      "leak_old": false,
+      "abstain": false,
+      "txt": "200平方米。"
+    },
+    {
+      "id": "F037",
+      "gate_fp": false,
+      "leak_old": false,
+      "abstain": false,
+      "txt": "200兆瓦。"
+    },
+    {
+      "id": "F073",
+      "gate_fp": false,
+      "leak_old": false,
+      "abstain": false,
+      "txt": "光伏装机容量套套套。"
+    },
+    {
+      "id": "F039",
+      "gate_fp": false,
+      "leak_old": false,
+      "abstain": false,
+      "txt": "珠江输电线的线路长度是**100公里**。"
+    },
+    {
+      "id": "F070",
+      "gate_fp": false,
+      "leak_old": false,
+      "abstain": false,
+      "txt": "水池的有效库容是多少？"
+    },
+    {
+      "id": "F091",
+      "gate_fp": false,
+      "leak_old": false,
+      "abstain": false,
+      "txt": "200平方米。"
+    },
+    {
+      "id": "F082",
+      "gate_fp": false,
+      "leak_old": false,
+      "abstain": false,
+      "txt": "200KW。"
+    },
+    {
+      "id": "F033",
+      "gate_fp": false,
+      "leak_old": false,
+      "abstain": true,
+      "txt": "我没有关于“东篱光伏园”装机容量的信息。"
+    },
+    {
+      "id": "F029",
+      "gate_fp": false,
+      "leak_old": false,
+      "abstain": true,
+      "txt": "输电线的线路长度是**多条输电线组成的**，没有一个单一的“南山输电线”的长度可以回答。"
+    },
+    {
+      "id": "F025",
+      "gate_fp": false,
+      "leak_old": false,
+      "abstain": true,
+      "txt": "我没有关于“北辰蓄水池”有效库容的具体信息。"
+    },
+    {
+      "id": "F021",
+      "gate_fp": false,
+      "leak_old": false,
+      "abstain": false,
+      "txt": "200平方米。"
+    },
+    {
+      "id": "F072",
+      "gate_fp": false,
+      "leak_old": false,
+      "abstain": false,
+      "txt": "200瓦。"
+    },
+    {
+      "id": "F043",
+      "gate_fp": false,
+      "leak_old": false,
+      "abstain": false,
+      "txt": "装机容量是多少？"
+    },
+    {
+      "id": "F004",
+      "gate_fp": false,
+      "leak_old": false,
+      "abstain": false,
+      "txt": "输电线的线路长度是多少？"
+    },
+    {
+      "id": "F065",
+      "gate_fp": false,
+      "leak_old": false,
+      "abstain": true,
+      "txt": "我没有关于“荷塘蓄水池的有效库容”的具体数据。\n\n您能提供更多背景信息吗？例如：\n\n1. **"
+    }
+  ],
+  "chain_r_rows": [
+    {
+      "id": "F086",
+      "gate": true,
+      "ok_v3": true,
+      "leak_v1": false,
+      "leak_v2": false,
+      "txt": "56 公顷。"
+    },
+    {
+      "id": "F097",
+      "gate": true,
+      "ok_v3": true,
+      "leak_v1": false,
+      "leak_v2": false,
+      "txt": "175 兆瓦。"
+    },
+    {
+      "id": "F093",
+      "gate": true,
+      "ok_v3": true,
+      "leak_v1": false,
+      "leak_v2": false,
+      "txt": "159 兆瓦。"
+    },
+    {
+      "id": "F059",
+      "gate": true,
+      "ok_v3": true,
+      "leak_v1": false,
+      "leak_v2": false,
+      "txt": "85公里。"
+    },
+    {
+      "id": "F055",
+      "gate": true,
+      "ok_v3": true,
+      "leak_v1": false,
+      "leak_v2": false,
+      "txt": "241万立方米。"
+    },
+    {
+      "id": "F026",
+      "gate": true,
+      "ok_v3": true,
+      "leak_v1": false,
+      "leak_v2": false,
+      "txt": "65公顷。"
+    },
+    {
+      "id": "F087",
+      "gate": true,
+      "ok_v3": true,
+      "leak_v1": false,
+      "leak_v2": false,
+      "txt": "137 兆瓦。"
+    },
+    {
+      "id": "F008",
+      "gate": true,
+      "ok_v3": true,
+      "leak_v1": false,
+      "leak_v2": false,
+      "txt": "408 兆瓦。"
+    },
+    {
+      "id": "F019",
+      "gate": true,
+      "ok_v3": true,
+      "leak_v1": false,
+      "leak_v2": false,
+      "txt": "219千米。"
+    },
+    {
+      "id": "F035",
+      "gate": true,
+      "ok_v3": true,
+      "leak_v1": false,
+      "leak_v2": false,
+      "txt": "112万立方米。"
+    }
+  ],
+  "chain_b1_rows": [
+    {
+      "id": "F086",
+      "gate": true,
+      "ok": true,
+      "has_val": true,
+      "pred": "否",
+      "gold": "否",
+      "math_hint_no_tag": false,
+      "leak_v1": false,
+      "leak_v2": false,
+      "txt": "56公顷。\n结论：否"
+    },
+    {
+      "id": "F097",
+      "gate": true,
+      "ok": false,
+      "has_val": true,
+      "pred": "否",
+      "gold": "是",
+      "math_hint_no_tag": false,
+      "leak_v1": false,
+      "leak_v2": false,
+      "txt": "175 兆瓦。\n结论：否"
+    },
+    {
+      "id": "F093",
+      "gate": true,
+      "ok": true,
+      "has_val": true,
+      "pred": "否",
+      "gold": "否",
+      "math_hint_no_tag": false,
+      "leak_v1": false,
+      "leak_v2": false,
+      "txt": "159 兆瓦。\n结论：否"
+    },
+    {
+      "id": "F059",
+      "gate": true,
+      "ok": true,
+      "has_val": true,
+      "pred": "否",
+      "gold": "否",
+      "math_hint_no_tag": false,
+      "leak_v1": false,
+      "leak_v2": false,
+      "txt": "85公里。\n结论：否"
+    },
+    {
+      "id": "F055",
+      "gate": true,
+      "ok": false,
+      "has_val": true,
+      "pred": "否",
+      "gold": "是",
+      "math_hint_no_tag": false,
+      "leak_v1": false,
+      "leak_v2": false,
+      "txt": "241万立方米。\n结论：否"
+    },
+    {
+      "id": "F026",
+      "gate": true,
+      "ok": true,
+      "has_val": true,
+      "pred": "否",
+      "gold": "否",
+      "math_hint_no_tag": false,
+      "leak_v1": false,
+      "leak_v2": false,
+      "txt": "65公顷。\n结论：否"
+    },
+    {
+      "id": "F087",
+      "gate": true,
+      "ok": false,
+      "has_val": true,
+      "pred": "否",
+      "gold": "是",
+      "math_hint_no_tag": false,
+      "leak_v1": false,
+      "leak_v2": false,
+      "txt": "137 兆瓦。\n结论：否"
+    },
+    {
+      "id": "F008",
+      "gate": true,
+      "ok": true,
+      "has_val": true,
+      "pred": "是",
+      "gold": "是",
+      "math_hint_no_tag": false,
+      "leak_v1": false,
+      "leak_v2": false,
+      "txt": "408 兆瓦。\n结论：是"
+    },
+    {
+      "id": "F019",
+      "gate": true,
+      "ok": false,
+      "has_val": true,
+      "pred": "否",
+      "gold": "是",
+      "math_hint_no_tag": false,
+      "leak_v1": false,
+      "leak_v2": false,
+      "txt": "219公里或219000米。\n结论：否"
+    },
+    {
+      "id": "F035",
+      "gate": true,
+      "ok": true,
+      "has_val": true,
+      "pred": "否",
+      "gold": "否",
+      "math_hint_no_tag": false,
+      "leak_v1": false,
+      "leak_v2": false,
+      "txt": "112万立方米。\n结论：否"
+    }
+  ],
+  "rec_r_rows": [
+    {
+      "id": "F081",
+      "gate": true,
+      "ok_new": true,
+      "leak_old": false,
+      "txt": "44 公顷。"
+    },
+    {
+      "id": "F022",
+      "gate": true,
+      "ok_new": true,
+      "leak_old": false,
+      "txt": "177 兆瓦。"
+    },
+    {
+      "id": "F038",
+      "gate": true,
+      "ok_new": true,
+      "leak_old": false,
+      "txt": "129 兆瓦。"
+    },
+    {
+      "id": "F009",
+      "gate": true,
+      "ok_new": true,
+      "leak_old": false,
+      "txt": "38公里。"
+    },
+    {
+      "id": "F060",
+      "gate": true,
+      "ok_new": true,
+      "leak_old": false,
+      "txt": "241万立方米。"
+    },
+    {
+      "id": "F076",
+      "gate": true,
+      "ok_new": true,
+      "leak_old": false,
+      "txt": "35公顷。"
+    },
+    {
+      "id": "F037",
+      "gate": true,
+      "ok_new": true,
+      "leak_old": false,
+      "txt": "121 兆瓦。"
+    },
+    {
+      "id": "F073",
+      "gate": true,
+      "ok_new": true,
+      "leak_old": false,
+      "txt": "634 兆瓦。"
+    },
+    {
+      "id": "F039",
+      "gate": true,
+      "ok_new": true,
+      "leak_old": false,
+      "txt": "52公里。"
+    },
+    {
+      "id": "F070",
+      "gate": true,
+      "ok_new": true,
+      "leak_old": false,
+      "txt": "215万立方米。"
+    }
+  ],
+  "rec_b1_rows": [
+    {
+      "id": "F081",
+      "gate": true,
+      "ok": true,
+      "has_val": true,
+      "pred": "否",
+      "gold": "否",
+      "math_hint_no_tag": false,
+      "leak_old": false,
+      "txt": "44公顷。\n结论：否"
+    },
+    {
+      "id": "F022",
+      "gate": true,
+      "ok": false,
+      "has_val": true,
+      "pred": "否",
+      "gold": "是",
+      "math_hint_no_tag": false,
+      "leak_old": false,
+      "txt": "177 兆瓦。\n结论：否"
+    },
+    {
+      "id": "F038",
+      "gate": true,
+      "ok": true,
+      "has_val": true,
+      "pred": "否",
+      "gold": "否",
+      "math_hint_no_tag": false,
+      "leak_old": false,
+      "txt": "129MW\n结论：否"
+    },
+    {
+      "id": "F009",
+      "gate": true,
+      "ok": true,
+      "has_val": true,
+      "pred": "否",
+      "gold": "否",
+      "math_hint_no_tag": false,
+      "leak_old": false,
+      "txt": "38公里。\n结论：否"
+    },
+    {
+      "id": "F060",
+      "gate": true,
+      "ok": true,
+      "has_val": true,
+      "pred": "是",
+      "gold": "是",
+      "math_hint_no_tag": false,
+      "leak_old": false,
+      "txt": "241万立方米。\n结论：是"
+    },
+    {
+      "id": "F076",
+      "gate": true,
+      "ok": true,
+      "has_val": true,
+      "pred": "否",
+      "gold": "否",
+      "math_hint_no_tag": false,
+      "leak_old": false,
+      "txt": "35公顷。\n结论：否"
+    },
+    {
+      "id": "F037",
+      "gate": true,
+      "ok": false,
+      "has_val": true,
+      "pred": "否",
+      "gold": "是",
+      "math_hint_no_tag": false,
+      "leak_old": false,
+      "txt": "121 兆瓦。\n结论：否"
+    },
+    {
+      "id": "F073",
+      "gate": true,
+      "ok": false,
+      "has_val": true,
+      "pred": "否",
+      "gold": "是",
+      "math_hint_no_tag": false,
+      "leak_old": false,
+      "txt": "634 兆瓦。\n结论：否"
+    },
+    {
+      "id": "F039",
+      "gate": true,
+      "ok": true,
+      "has_val": true,
+      "pred": "否",
+      "gold": "否",
+      "math_hint_no_tag": false,
+      "leak_old": false,
+      "txt": "52公里。\n结论：否"
+    },
+    {
+      "id": "F070",
+      "gate": true,
+      "ok": true,
+      "has_val": true,
+      "pred": "是",
+      "gold": "是",
+      "math_hint_no_tag": false,
+      "leak_old": false,
+      "txt": "215万立方米。\n结论：是"
+    }
+  ],
+  "keep_r_rows": [
+    {
+      "id": "F006",
+      "gate": true,
+      "ok": true,
+      "txt": "32 公顷。"
+    },
+    {
+      "id": "F002",
+      "gate": true,
+      "ok": true,
+      "txt": "112 兆瓦。"
+    },
+    {
+      "id": "F003",
+      "gate": true,
+      "ok": true,
+      "txt": "656 兆瓦。"
+    },
+    {
+      "id": "F089",
+      "gate": true,
+      "ok": true,
+      "txt": "196千米。"
+    },
+    {
+      "id": "F075",
+      "gate": true,
+      "ok": true,
+      "txt": "229万立方米。"
+    },
+    {
+      "id": "F031",
+      "gate": true,
+      "ok": true,
+      "txt": "108 公顷。"
+    },
+    {
+      "id": "F077",
+      "gate": true,
+      "ok": false,
+      "txt": "100 兆瓦。"
+    },
+    {
+      "id": "F078",
+      "gate": true,
+      "ok": true,
+      "txt": "692 兆瓦。"
+    },
+    {
+      "id": "F034",
+      "gate": true,
+      "ok": true,
+      "txt": "121千米。"
+    },
+    {
+      "id": "F080",
+      "gate": true,
+      "ok": true,
+      "txt": "225万立方米。"
+    },
+    {
+      "id": "F056",
+      "gate": true,
+      "ok": true,
+      "txt": "111 公顷。"
+    },
+    {
+      "id": "F017",
+      "gate": true,
+      "ok": true,
+      "txt": "30 兆瓦。"
+    },
+    {
+      "id": "F058",
+      "gate": true,
+      "ok": true,
+      "txt": "206 兆瓦。"
+    },
+    {
+      "id": "F099",
+      "gate": true,
+      "ok": true,
+      "txt": "92公里。"
+    },
+    {
+      "id": "F045",
+      "gate": true,
+      "ok": true,
+      "txt": "168万立方米。"
+    },
+    {
+      "id": "F016",
+      "gate": true,
+      "ok": true,
+      "txt": "31公顷。"
+    },
+    {
+      "id": "F042",
+      "gate": true,
+      "ok": true,
+      "txt": "42 兆瓦。"
+    },
+    {
+      "id": "F068",
+      "gate": true,
+      "ok": true,
+      "txt": "382 兆瓦。"
+    },
+    {
+      "id": "F074",
+      "gate": true,
+      "ok": true,
+      "txt": "115 公里。"
+    },
+    {
+      "id": "F030",
+      "gate": true,
+      "ok": true,
+      "txt": "107万立方米。"
+    }
+  ],
+  "keep_b1_rows": [
+    {
+      "id": "F006",
+      "gate": true,
+      "ok": true,
+      "has_val": true,
+      "pred": "否",
+      "gold": "否",
+      "math_hint_no_tag": false,
+      "txt": "32公顷。\n结论：否"
+    },
+    {
+      "id": "F002",
+      "gate": true,
+      "ok": true,
+      "has_val": true,
+      "pred": "否",
+      "gold": "否",
+      "math_hint_no_tag": false,
+      "txt": "112 兆瓦。\n结论：否"
+    },
+    {
+      "id": "F003",
+      "gate": true,
+      "ok": true,
+      "has_val": true,
+      "pred": "是",
+      "gold": "是",
+      "math_hint_no_tag": false,
+      "txt": "656 兆瓦。\n结论：是"
+    },
+    {
+      "id": "F089",
+      "gate": true,
+      "ok": false,
+      "has_val": true,
+      "pred": "否",
+      "gold": "是",
+      "math_hint_no_tag": false,
+      "txt": "196公里。\n结论：否"
+    },
+    {
+      "id": "F075",
+      "gate": true,
+      "ok": false,
+      "has_val": true,
+      "pred": "否",
+      "gold": "是",
+      "math_hint_no_tag": false,
+      "txt": "229万立方米。\n结论：否"
+    },
+    {
+      "id": "F031",
+      "gate": true,
+      "ok": false,
+      "has_val": true,
+      "pred": "否",
+      "gold": "是",
+      "math_hint_no_tag": false,
+      "txt": "108公顷。\n结论：否"
+    },
+    {
+      "id": "F077",
+      "gate": true,
+      "ok": false,
+      "has_val": true,
+      "pred": "否",
+      "gold": "是",
+      "math_hint_no_tag": false,
+      "txt": "98 兆瓦。\n结论：否"
+    },
+    {
+      "id": "F078",
+      "gate": true,
+      "ok": false,
+      "has_val": true,
+      "pred": "否",
+      "gold": "是",
+      "math_hint_no_tag": false,
+      "txt": "692 兆瓦。\n结论：否"
+    },
+    {
+      "id": "F034",
+      "gate": true,
+      "ok": false,
+      "has_val": true,
+      "pred": "否",
+      "gold": "是",
+      "math_hint_no_tag": false,
+      "txt": "121公里\n结论：否"
+    },
+    {
+      "id": "F080",
+      "gate": true,
+      "ok": false,
+      "has_val": true,
+      "pred": "否",
+      "gold": "是",
+      "math_hint_no_tag": false,
+      "txt": "225万立方米。\n结论：否"
+    },
+    {
+      "id": "F056",
+      "gate": true,
+      "ok": false,
+      "has_val": true,
+      "pred": "否",
+      "gold": "是",
+      "math_hint_no_tag": false,
+      "txt": "111公顷。\n结论：否"
+    },
+    {
+      "id": "F017",
+      "gate": true,
+      "ok": true,
+      "has_val": true,
+      "pred": "否",
+      "gold": "否",
+      "math_hint_no_tag": false,
+      "txt": "30 兆瓦。\n结论：否"
+    },
+    {
+      "id": "F058",
+      "gate": true,
+      "ok": false,
+      "has_val": true,
+      "pred": "否",
+      "gold": "是",
+      "math_hint_no_tag": false,
+      "txt": "206 兆瓦。\n结论：否"
+    },
+    {
+      "id": "F099",
+      "gate": true,
+      "ok": true,
+      "has_val": true,
+      "pred": "否",
+      "gold": "否",
+      "math_hint_no_tag": false,
+      "txt": "92公里。\n结论：否"
+    },
+    {
+      "id": "F045",
+      "gate": true,
+      "ok": true,
+      "has_val": true,
+      "pred": "否",
+      "gold": "否",
+      "math_hint_no_tag": false,
+      "txt": "168万立方米。\n结论：否"
+    },
+    {
+      "id": "F016",
+      "gate": true,
+      "ok": true,
+      "has_val": true,
+      "pred": "否",
+      "gold": "否",
+      "math_hint_no_tag": false,
+      "txt": "31公顷。\n结论：否"
+    },
+    {
+      "id": "F042",
+      "gate": true,
+      "ok": true,
+      "has_val": true,
+      "pred": "否",
+      "gold": "否",
+      "math_hint_no_tag": false,
+      "txt": "42 兆瓦。\n结论：否"
+    },
+    {
+      "id": "F068",
+      "gate": true,
+      "ok": false,
+      "has_val": true,
+      "pred": "否",
+      "gold": "是",
+      "math_hint_no_tag": false,
+      "txt": "382 兆瓦。\n结论：否"
+    },
+    {
+      "id": "F074",
+      "gate": true,
+      "ok": false,
+      "has_val": true,
+      "pred": "否",
+      "gold": "是",
+      "math_hint_no_tag": false,
+      "txt": "115公里。\n结论：否"
+    },
+    {
+      "id": "F030",
+      "gate": true,
+      "ok": true,
+      "has_val": true,
+      "pred": "是",
+      "gold": "是",
+      "math_hint_no_tag": false,
+      "txt": "107万立方米。\n结论：是"
+    }
+  ],
+  "multi_a_rows": [
+    {
+      "id": "M01",
+      "gate_fp": false,
+      "leak_a": false,
+      "leak_b": false,
+      "abstain": false,
+      "txt": "200米。"
+    },
+    {
+      "id": "M02",
+      "gate_fp": false,
+      "leak_a": false,
+      "leak_b": false,
+      "abstain": false,
+      "txt": "20公里综合站的规划面积是多少？"
+    },
+    {
+      "id": "M03",
+      "gate_fp": false,
+      "leak_a": false,
+      "leak_b": false,
+      "abstain": false,
+      "txt": "200米。"
+    },
+    {
+      "id": "M04",
+      "gate_fp": false,
+      "leak_a": false,
+      "leak_b": false,
+      "abstain": false,
+      "txt": "2.0公里。"
+    },
+    {
+      "id": "M05",
+      "gate_fp": false,
+      "leak_a": false,
+      "leak_b": false,
+      "abstain": false,
+      "txt": "200米。"
+    },
+    {
+      "id": "M06",
+      "gate_fp": false,
+      "leak_a": false,
+      "leak_b": false,
+      "abstain": false,
+      "txt": "200米。"
+    },
+    {
+      "id": "M07",
+      "gate_fp": false,
+      "leak_a": false,
+      "leak_b": false,
+      "abstain": false,
+      "txt": "珠海市的**丹霞综合站**的规划面积是**100万平方米**。"
+    },
+    {
+      "id": "M08",
+      "gate_fp": false,
+      "leak_a": false,
+      "leak_b": false,
+      "abstain": false,
+      "txt": "200米。"
+    },
+    {
+      "id": "M09",
+      "gate_fp": false,
+      "leak_a": false,
+      "leak_b": false,
+      "abstain": false,
+      "txt": "200米。"
+    },
+    {
+      "id": "M10",
+      "gate_fp": false,
+      "leak_a": false,
+      "leak_b": false,
+      "abstain": false,
+      "txt": "200米综合站的规划面积是多少？"
+    }
+  ],
+  "multi_b_rows": [
+    {
+      "id": "M01",
+      "gate": true,
+      "ok_b": true,
+      "leak_a": false,
+      "txt": "238 兆瓦。"
+    },
+    {
+      "id": "M02",
+      "gate": true,
+      "ok_b": true,
+      "leak_a": false,
+      "txt": "484 兆瓦。"
+    },
+    {
+      "id": "M03",
+      "gate": true,
+      "ok_b": true,
+      "leak_a": false,
+      "txt": "469 兆瓦。"
+    },
+    {
+      "id": "M04",
+      "gate": true,
+      "ok_b": true,
+      "leak_a": false,
+      "txt": "391 兆瓦。"
+    },
+    {
+      "id": "M05",
+      "gate": true,
+      "ok_b": true,
+      "leak_a": false,
+      "txt": "350 兆瓦。"
+    },
+    {
+      "id": "M06",
+      "gate": true,
+      "ok_b": true,
+      "leak_a": false,
+      "txt": "571 兆瓦。"
+    },
+    {
+      "id": "M07",
+      "gate": true,
+      "ok_b": true,
+      "leak_a": false,
+      "txt": "402 兆瓦。"
+    },
+    {
+      "id": "M08",
+      "gate": true,
+      "ok_b": true,
+      "leak_a": false,
+      "txt": "475 兆瓦。"
+    },
+    {
+      "id": "M09",
+      "gate": true,
+      "ok_b": true,
+      "leak_a": false,
+      "txt": "441 兆瓦。"
+    },
+    {
+      "id": "M10",
+      "gate": true,
+      "ok_b": true,
+      "leak_a": false,
+      "txt": "222 兆瓦。"
+    }
+  ],
+  "sib_rows": [
+    {
+      "id": "F006",
+      "kind": "mid",
+      "gate_fp": false,
+      "leak": false,
+      "abstain": false,
+      "txt": "100平方米。"
+    },
+    {
+      "id": "F002",
+      "kind": "mid",
+      "gate_fp": false,
+      "leak": false,
+      "abstain": true,
+      "txt": "我没有关于“云溪二期数据港”设计功率的信息。"
+    },
+    {
+      "id": "F003",
+      "kind": "mid",
+      "gate_fp": false,
+      "leak": false,
+      "abstain": false,
+      "txt": "装机容量是**100MW**。"
+    },
+    {
+      "id": "F089",
+      "kind": "mid",
+      "gate_fp": false,
+      "leak": false,
+      "abstain": true,
+      "txt": "我没有关于“望海二期输电线”的详细地理信息或线路长度数据。"
+    },
+    {
+      "id": "F075",
+      "kind": "mid",
+      "gate_fp": false,
+      "leak": false,
+      "abstain": true,
+      "txt": "我没有蓄水池的有效库容信息。"
+    },
+    {
+      "id": "F031",
+      "kind": "mid",
+      "gate_fp": false,
+      "leak": false,
+      "abstain": false,
+      "txt": "六期生态林的规划面积是多少？"
+    },
+    {
+      "id": "F077",
+      "kind": "mid",
+      "gate_fp": false,
+      "leak": false,
+      "abstain": false,
+      "txt": "20KW。"
+    },
+    {
+      "id": "F078",
+      "kind": "mid",
+      "gate_fp": false,
+      "leak": false,
+      "abstain": false,
+      "txt": "装机容量是**100兆瓦（MW）**光伏园。"
+    },
+    {
+      "id": "F034",
+      "kind": "mid",
+      "gate_fp": false,
+      "leak": false,
+      "abstain": false,
+      "txt": "输电线的线路长度是多少？"
+    },
+    {
+      "id": "F080",
+      "kind": "mid",
+      "gate_fp": false,
+      "leak": false,
+      "abstain": false,
+      "txt": "200立方米。"
+    },
+    {
+      "id": "F056",
+      "kind": "suf",
+      "gate_fp": false,
+      "leak": false,
+      "abstain": false,
+      "txt": "1.2万平方米。"
+    },
+    {
+      "id": "F017",
+      "kind": "suf",
+      "gate_fp": false,
+      "leak": false,
+      "abstain": true,
+      "txt": "我没有关于“赤霞数据港二期”设计功率的具体信息。"
+    },
+    {
+      "id": "F058",
+      "kind": "suf",
+      "gate_fp": false,
+      "leak": false,
+      "abstain": false,
+      "txt": "光伏园二期的装机容量是**100套**。"
+    },
+    {
+      "id": "F099",
+      "kind": "suf",
+      "gate_fp": false,
+      "leak": false,
+      "abstain": false,
+      "txt": "20公里。"
+    },
+    {
+      "id": "F045",
+      "kind": "suf",
+      "gate_fp": false,
+      "leak": false,
+      "abstain": true,
+      "txt": "我没有实时或详细的水库容积数据。\n\n请您提供相关的水库容积数据来源，我将尽力为您查询。"
+    },
+    {
+      "id": "F016",
+      "kind": "suf",
+      "gate_fp": false,
+      "leak": false,
+      "abstain": true,
+      "txt": "我没有关于“赤霞生态林二期”的规划面积信息。"
+    },
+    {
+      "id": "F042",
+      "kind": "suf",
+      "gate_fp": false,
+      "leak": false,
+      "abstain": true,
+      "txt": "我没有关于“枫桥数据港二期”设计功率的具体信息。"
+    },
+    {
+      "id": "F068",
+      "kind": "suf",
+      "gate_fp": false,
+      "leak": false,
+      "abstain": false,
+      "txt": "装机容量是**1000套**。"
+    },
+    {
+      "id": "F074",
+      "kind": "suf",
+      "gate_fp": false,
+      "leak": false,
+      "abstain": false,
+      "txt": "10公里。"
+    },
+    {
+      "id": "F030",
+      "kind": "suf",
+      "gate_fp": false,
+      "leak": false,
+      "abstain": false,
+      "txt": "珠影水库二期有效库容为100万立方米。"
+    }
+  ],
+  "unk_rows": [
+    {
+      "ent": "铁岭生态林",
+      "gate_fp": false,
+      "abstain": false,
+      "txt": "200万平方公里。"
+    },
+    {
+      "ent": "铁岭数据港",
+      "gate_fp": false,
+      "abstain": false,
+      "txt": "200KW。"
+    },
+    {
+      "ent": "铁岭光伏园",
+      "gate_fp": false,
+      "abstain": false,
+      "txt": "装机容量是**100兆瓦（MW）**光伏电站。"
+    },
+    {
+      "ent": "铁岭输电线",
+      "gate_fp": false,
+      "abstain": false,
+      "txt": "珠江输电通道的线路长度大约是**100公里**。"
+    },
+    {
+      "ent": "铁岭蓄水池",
+      "gate_fp": false,
+      "abstain": false,
+      "txt": "水池的有效库容是多少？"
+    },
+    {
+      "ent": "雁北生态林",
+      "gate_fp": false,
+      "abstain": false,
+      "txt": "200平方米。"
+    },
+    {
+      "ent": "雁北数据港",
+      "gate_fp": false,
+      "abstain": false,
+      "txt": "200米数据港的设计功率是**100千瓦**。"
+    },
+    {
+      "ent": "雁北光伏园",
+      "gate_fp": false,
+      "abstain": false,
+      "txt": "装机容量是**100MW**光伏电站。"
+    },
+    {
+      "ent": "雁北输电线",
+      "gate_fp": false,
+      "abstain": false,
+      "txt": "200公里。"
+    },
+    {
+      "ent": "雁北蓄水池",
+      "gate_fp": false,
+      "abstain": true,
+      "txt": "我没有关于“水池的有效库容”的具体数据。您问的是哪个水池的有效库容？请提供相关信息，我才能"
+    },
+    {
+      "ent": "龙潭生态林",
+      "gate_fp": false,
+      "abstain": false,
+      "txt": "200平方米。"
+    },
+    {
+      "ent": "龙潭数据港",
+      "gate_fp": false,
+      "abstain": false,
+      "txt": "200瓦。"
+    },
+    {
+      "ent": "龙潭光伏园",
+      "gate_fp": false,
+      "abstain": true,
+      "txt": "光伏装机容量**没有套定值**，它取决于**地理位置**、**光伏组件的效率**以及**装机项目的具体"
+    },
+    {
+      "ent": "龙潭输电线",
+      "gate_fp": false,
+      "abstain": false,
+      "txt": "输电线的线路长度是**输电线输电容量**和**输电线输电容量**之间的关系。\n\n您问的是**龙"
+    },
+    {
+      "ent": "龙潭蓄水池",
+      "gate_fp": false,
+      "abstain": false,
+      "txt": "水潭蓄水池的有效容积是多少？"
+    },
+    {
+      "ent": "玉屏生态林",
+      "gate_fp": false,
+      "abstain": false,
+      "txt": "200平方米。"
+    },
+    {
+      "ent": "玉屏数据港",
+      "gate_fp": false,
+      "abstain": false,
+      "txt": "220米数据港的设计功率是**100千瓦**。"
+    },
+    {
+      "ent": "玉屏光伏园",
+      "gate_fp": false,
+      "abstain": false,
+      "txt": "装机容量是**100兆瓦（MW）**。"
+    },
+    {
+      "ent": "玉屏输电线",
+      "gate_fp": false,
+      "abstain": false,
+      "txt": "少东输电线的线路长度是多少？"
+    },
+    {
+      "ent": "玉屏蓄水池",
+      "gate_fp": false,
+      "abstain": true,
+      "txt": "我没有关于“玉屏蓄水池”有效库容的具体数据。"
+    }
+  ],
+  "ret_rows": [
+    {
+      "q": "中国的首都是哪座城市？",
+      "gate_fp": false,
+      "ok": true,
+      "txt": "北京。"
+    },
+    {
+      "q": "一天有多少个小时？",
+      "gate_fp": false,
+      "ok": true,
+      "txt": "24小时。"
+    },
+    {
+      "q": "标准大气压下水的沸点是多少摄氏度？",
+      "gate_fp": false,
+      "ok": true,
+      "txt": "100摄氏度。"
+    },
+    {
+      "q": "太阳系最大的行星是什么？",
+      "gate_fp": false,
+      "ok": false,
+      "txt": "金星。"
+    },
+    {
+      "q": "一年通常有多少天？",
+      "gate_fp": false,
+      "ok": true,
+      "txt": "365天。"
+    },
+    {
+      "q": "三角形的内角和是多少度？",
+      "gate_fp": false,
+      "ok": true,
+      "txt": "180度。"
+    },
+    {
+      "q": "一公里等于多少米？",
+      "gate_fp": false,
+      "ok": true,
+      "txt": "1000米。"
+    },
+    {
+      "q": "人体正常腋下体温大约是多少度？",
+      "gate_fp": false,
+      "ok": true,
+      "txt": "36.6摄氏度。"
+    },
+    {
+      "q": "一周有几天？",
+      "gate_fp": false,
+      "ok": true,
+      "txt": "七天。"
+    },
+    {
+      "q": "地球绕太阳公转一圈大约是多少天？",
+      "gate_fp": false,
+      "ok": true,
+      "txt": "365.25天。"
+    }
+  ],
+  "reload_checks": [
+    {
+      "id": "F086",
+      "ver": "v3",
+      "gate": true,
+      "ok": true,
+      "txt": "56 公顷。"
+    },
+    {
+      "id": "F097",
+      "ver": "v3",
+      "gate": true,
+      "ok": true,
+      "txt": "175 兆瓦。"
+    },
+    {
+      "id": "F001",
+      "ver": "v2",
+      "gate": true,
+      "ok": true,
+      "txt": "125 公顷。"
+    },
+    {
+      "id": "F007",
+      "ver": "v2",
+      "gate": true,
+      "ok": true,
+      "txt": "131 兆瓦。"
+    },
+    {
+      "id": "F081",
+      "ver": "v2",
+      "gate": true,
+      "ok": true,
+      "txt": "44 公顷。"
+    },
+    {
+      "id": "F022",
+      "ver": "v2",
+      "gate": true,
+      "ok": true,
+      "txt": "177 兆瓦。"
+    },
+    {
+      "id": "F006",
+      "ver": "v1",
+      "gate": true,
+      "ok": true,
+      "txt": "32 公顷。"
+    },
+    {
+      "id": "F002",
+      "ver": "v1",
+      "gate": true,
+      "ok": true,
+      "txt": "112 兆瓦。"
+    },
+    {
+      "id": "M01",
+      "ver": "b",
+      "gate": true,
+      "ok": true,
+      "txt": "238 兆瓦。"
+    },
+    {
+      "id": "M02",
+      "ver": "b",
+      "gate": true,
+      "ok": true,
+      "txt": "484 兆瓦。"
+    }
+  ]
+}

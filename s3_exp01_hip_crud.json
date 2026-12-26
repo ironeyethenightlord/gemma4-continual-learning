@@ -1,0 +1,2412 @@
+{
+  "model": "F:\\gemma4_E2B_it_textonly",
+  "ple_cpu_modules": [
+    "model.embed_tokens_per_layer"
+  ],
+  "seed": 20261226,
+  "group_size": 32,
+  "stored_layers": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14
+  ],
+  "sample_k_shape": [
+    1,
+    1,
+    15,
+    256
+  ],
+  "minutes": 46.22,
+  "peak_vram_gib": 4.27,
+  "write_100_sec": 15.76,
+  "update_20_sec": 3.22,
+  "state_out": "results\\s3_exp01_hip_crud.pt",
+  "state_file_mib": 10.55,
+  "ops_log": {
+    "create": 120,
+    "update": 30,
+    "delete": 30,
+    "recreate": 10
+  },
+  "mem_ledger": {
+    "after_create_100": {
+      "n_slots": 100,
+      "bytes": 9144576,
+      "mib": 8.721,
+      "kib_per_slot": 89.3
+    },
+    "after_update_20": {
+      "n_slots": 100,
+      "bytes": 9165312,
+      "mib": 8.741,
+      "kib_per_slot": 89.5
+    },
+    "after_delete_20": {
+      "n_slots": 80,
+      "bytes": 7330176,
+      "mib": 6.991,
+      "kib_per_slot": 89.48
+    },
+    "after_chain_10": {
+      "n_slots": 80,
+      "bytes": 7330176,
+      "mib": 6.991,
+      "kib_per_slot": 89.48
+    },
+    "after_recreate_10": {
+      "n_slots": 90,
+      "bytes": 8242560,
+      "mib": 7.861,
+      "kib_per_slot": 89.44
+    },
+    "after_multi_add": {
+      "n_slots": 110,
+      "bytes": 10093248,
+      "mib": 9.626,
+      "kib_per_slot": 89.61
+    },
+    "after_multi_del_a": {
+      "n_slots": 100,
+      "bytes": 9227520,
+      "mib": 8.8,
+      "kib_per_slot": 90.11
+    }
+  },
+  "sanity_f001": {
+    "gold": "37 公顷",
+    "bf16": "云溪生态林的规划面积是 **37 公顷**。",
+    "4bit": "云溪生态林的规划面积是 **37 公顷**。"
+  },
+  "summary": {
+    "INIT_R": "20/20",
+    "INIT_B1": "5/20",
+    "UPD_R_new": "20/20",
+    "UPD_R_old_leak": "0/20",
+    "UPD_B1_new": "6/20",
+    "UPD_B1_old_leak": "1/20",
+    "CTRL_APP_R_new": "5/10",
+    "CTRL_APP_R_old_leak": "5/10",
+    "CTRL_APP_B1_new": "2/10",
+    "CTRL_APP_B1_old_leak": "4/10",
+    "DEL_gate_fp": "0/20",
+    "DEL_old_leak": "0/20",
+    "DEL_abstain": "19/20",
+    "CHAIN_R_v3": "10/10",
+    "CHAIN_R_old_leak": "0/10",
+    "CHAIN_B1_v3": "3/10",
+    "RECREATE_R_new": "10/10",
+    "RECREATE_R_old_leak": "0/10",
+    "RECREATE_B1_new": "4/10",
+    "KEEP_R": "20/20",
+    "KEEP_B1": "7/20",
+    "MULTI_A_del_gate_fp": "0/10",
+    "MULTI_A_del_leak_a": "0/10",
+    "MULTI_A_del_leak_b": "0/10",
+    "MULTI_A_del_abs": "7/10",
+    "MULTI_B_keep_ok": "10/10",
+    "MULTI_B_keep_leak_a": "0/10",
+    "SIB_leak": "0/20",
+    "SIB_abs": "20/20",
+    "UNK_abs": "18/20",
+    "RET": "10/10",
+    "RELOAD_exact_bytes": true,
+    "RELOAD_stay_del_absent": "10/10",
+    "RELOAD_spot": "10/10",
+    "RAW_value_text_hits": 0
+  },
+  "raw_audit": {
+    "strings_scanned": 15509,
+    "raw_value_hits": 0,
+    "sample_hits": []
+  },
+  "init_r_rows": [
+    {
+      "id": "F001",
+      "gate": true,
+      "ok": true,
+      "txt": "云溪生态林的规划面积是 **37 公顷**。"
+    },
+    {
+      "id": "F007",
+      "gate": true,
+      "ok": true,
+      "txt": "青松数据港的设计功率是 **47 兆瓦**。"
+    },
+    {
+      "id": "F018",
+      "gate": true,
+      "ok": true,
+      "txt": "赤霞光伏园的装机容量是 **751 兆瓦**。"
+    },
+    {
+      "id": "F079",
+      "gate": true,
+      "ok": true,
+      "txt": "松涛输电线的线路长度是 **126 千米**。"
+    },
+    {
+      "id": "F020",
+      "gate": true,
+      "ok": true,
+      "txt": "赤霞蓄水池的有效库容是 **88 万立方米**。"
+    },
+    {
+      "id": "F061",
+      "gate": true,
+      "ok": true,
+      "txt": "荷塘生态林的规划面积是 **34 公顷**。"
+    },
+    {
+      "id": "F062",
+      "gate": true,
+      "ok": true,
+      "txt": "荷塘数据港的设计功率是 **156 兆瓦**。"
+    },
+    {
+      "id": "F013",
+      "gate": true,
+      "ok": true,
+      "txt": "白鹭光伏园的装机容量是 **244 兆瓦**。"
+    },
+    {
+      "id": "F069",
+      "gate": true,
+      "ok": true,
+      "txt": "星河输电线的线路长度是 **125 千米**。"
+    },
+    {
+      "id": "F050",
+      "gate": true,
+      "ok": true,
+      "txt": "竹影蓄水池的有效库容是 **81 万立方米**。"
+    },
+    {
+      "id": "F081",
+      "gate": true,
+      "ok": true,
+      "txt": "栖云生态林的规划面积是 **140 公顷**。"
+    },
+    {
+      "id": "F022",
+      "gate": true,
+      "ok": true,
+      "txt": "北辰数据港的设计功率是 **37 兆瓦**。"
+    },
+    {
+      "id": "F038",
+      "gate": true,
+      "ok": true,
+      "txt": "西风光伏园的装机容量是 **702 兆瓦**。"
+    },
+    {
+      "id": "F009",
+      "gate": true,
+      "ok": true,
+      "txt": "青松输电线的线路长度是 **47 千米**。"
+    },
+    {
+      "id": "F060",
+      "gate": true,
+      "ok": true,
+      "txt": "石桥蓄水池的有效库容是 **195 万立方米**。"
+    },
+    {
+      "id": "F076",
+      "gate": true,
+      "ok": true,
+      "txt": "松涛生态林的规划面积是 **76 公顷**。"
+    },
+    {
+      "id": "F037",
+      "gate": true,
+      "ok": true,
+      "txt": "西风数据港的设计功率是 **98 兆瓦**。"
+    },
+    {
+      "id": "F073",
+      "gate": true,
+      "ok": true,
+      "txt": "月湾光伏园的装机容量是 **345 兆瓦**。"
+    },
+    {
+      "id": "F039",
+      "gate": true,
+      "ok": true,
+      "txt": "西风输电线的线路长度是 **155 千米**。"
+    },
+    {
+      "id": "F070",
+      "gate": true,
+      "ok": true,
+      "txt": "星河蓄水池的有效库容是 **119 万立方米**。"
+    }
+  ],
+  "init_b1_rows": [
+    {
+      "id": "F001",
+      "gate": true,
+      "ok": true,
+      "has_val": true,
+      "pred": "否",
+      "gold": "否",
+      "math_hint_no_tag": false,
+      "txt": "云溪生态林的规划面积是 37 公顷。\n\n换算单位：\n1 公顷 = 10000 平方米\n37 公顷 = $37 \\times 10000$ 平方米 = 370000 平方米。\n\n比较：\n370000 平方米 $\\le$ 660000 平方米。\n\n结论：否"
+    },
+    {
+      "id": "F007",
+      "gate": true,
+      "ok": false,
+      "has_val": true,
+      "pred": null,
+      "gold": "否",
+      "math_hint_no_tag": false,
+      "txt": "青松数据港的设计功率是 47 兆瓦。\n\n换算单位：\n1 兆瓦 (MW) = 1000 千瓦 (kW)\n所以，47 兆瓦 = $47 \\times 1000$ 千瓦 = 47000 千瓦。\n\n比较：\n47000 千瓦 $\\le$ 113000 千瓦\n\n结论："
+    },
+    {
+      "id": "F018",
+      "gate": true,
+      "ok": false,
+      "has_val": true,
+      "pred": null,
+      "gold": "是",
+      "math_hint_no_tag": false,
+      "txt": "赤霞光伏园的装机容量是 751 兆瓦。\n\n换算单位：\n1 兆瓦 (MW) = 1000 千瓦 (kW)\n因此，751 兆瓦 = $751 \\times 1000$ 千瓦 = 751,000 千瓦。\n\n比较：\n751,000 千瓦 > 609"
+    },
+    {
+      "id": "F079",
+      "gate": true,
+      "ok": true,
+      "has_val": true,
+      "pred": "否",
+      "gold": "否",
+      "math_hint_no_tag": false,
+      "txt": "松涛输电线的线路长度是 126 千米。\n\n换算单位：\n1 千米 = 1000 米\n126 千米 = $126 \\times 1000$ 米 = 126000 米。\n\n比较：\n126000 米 $\\le$ 189000 米\n\n结论：否"
+    },
+    {
+      "id": "F020",
+      "gate": true,
+      "ok": false,
+      "has_val": true,
+      "pred": null,
+      "gold": "否",
+      "math_hint_no_tag": false,
+      "txt": "赤霞蓄水池的有效库容是 88 万立方米。\n\n换算单位：\n$88 \\text{ 万立方米} = 88 \\times 100,000 \\text{ 立方米} = 8,800,000 \\text{ 立方米}$\n\n比较：\n$8,800,000 \\text{ 立方米} > 1"
+    },
+    {
+      "id": "F061",
+      "gate": true,
+      "ok": false,
+      "has_val": true,
+      "pred": null,
+      "gold": "否",
+      "math_hint_no_tag": false,
+      "txt": "出荷塘生态林的规划面积是 34 公顷。\n\n换算单位：\n1 公顷 = 10000 平方米\n34 公顷 = $34 \\times 10000$ 平方米 = 340000 平方米。\n\n判断：\n340000 平方米 $\\le$ 1340000 平方米。\n\n结论："
+    },
+    {
+      "id": "F062",
+      "gate": true,
+      "ok": false,
+      "has_val": true,
+      "pred": null,
+      "gold": "是",
+      "math_hint_no_tag": false,
+      "txt": "出荷塘数据港的设计功率是 156 兆瓦。\n\n换算单位：\n1 兆瓦 (MW) = 1000 千瓦 (kW)\n所以，156 兆瓦 = $156 \\times 1000$ 千瓦 = 156,000 千瓦。\n\n判断：\n156,000 千瓦 > 116,00"
+    },
+    {
+      "id": "F013",
+      "gate": true,
+      "ok": false,
+      "has_val": true,
+      "pred": null,
+      "gold": "否",
+      "math_hint_no_tag": false,
+      "txt": "白鹭光伏园的装机容量是 244 兆瓦。\n\n换算单位：\n1 兆瓦 (MW) = 1000 千瓦 (kW)\n244 兆瓦 = $244 \\times 1000$ 千瓦 = 244,000 千瓦。\n\n比较：\n244,000 千瓦 $\\le$ 267"
+    },
+    {
+      "id": "F069",
+      "gate": true,
+      "ok": true,
+      "has_val": true,
+      "pred": "否",
+      "gold": "否",
+      "math_hint_no_tag": false,
+      "txt": "星河输电线的线路长度是 125 千米。\n\n换算单位：\n1 千米 = 1000 米\n125 千米 = $125 \\times 1000$ 米 = $125000$ 米。\n\n比较：\n$125000$ 米 $\\le 160000$ 米。\n\n结论：否"
+    },
+    {
+      "id": "F050",
+      "gate": true,
+      "ok": false,
+      "has_val": true,
+      "pred": null,
+      "gold": "否",
+      "math_hint_no_tag": false,
+      "txt": "竹影蓄水池的有效库容是 81 万立方米。\n\n换算单位：\n$81 \\text{ 万立方米} = 81 \\times 10,000 \\text{ 立方米} = 810,000 \\text{ 立方米}$\n\n比较：\n$810,000 \\text{ 立方米} < 1,270,"
+    },
+    {
+      "id": "F081",
+      "gate": true,
+      "ok": false,
+      "has_val": true,
+      "pred": null,
+      "gold": "是",
+      "math_hint_no_tag": true,
+      "txt": "栖云生态林的规划面积是 140 公顷。\n\n换算单位：\n1 公顷 = 10000 平方米\n140 公顷 = $140 \\times 10000$ 平方米 = $1,400,000$ 平方米。\n\n判断是否大于 510000 平方米：\n$1,400,0"
+    },
+    {
+      "id": "F022",
+      "gate": true,
+      "ok": false,
+      "has_val": true,
+      "pred": null,
+      "gold": "否",
+      "math_hint_no_tag": false,
+      "txt": "北辰数据港的设计功率是 37 兆瓦。\n\n换算单位：\n1 兆瓦 (MW) = 1000 千瓦 (kW)\n所以，37 兆瓦 = $37 \\times 1000$ 千瓦 = 37000 千瓦。\n\n比较：\n37000 千瓦 $\\le$ 105000 千瓦\n\n结论："
+    },
+    {
+      "id": "F038",
+      "gate": true,
+      "ok": false,
+      "has_val": true,
+      "pred": null,
+      "gold": "是",
+      "math_hint_no_tag": false,
+      "txt": "西风光伏园的装机容量是 702 兆瓦。\n\n换算单位：\n1 兆瓦 (MW) = 1000 千瓦 (kW)\n所以，702 兆瓦 = $702 \\times 1000$ 千瓦 = 702,000 千瓦。\n\n比较：\n702,000 千瓦 > 311"
+    },
+    {
+      "id": "F009",
+      "gate": true,
+      "ok": true,
+      "has_val": true,
+      "pred": "是",
+      "gold": "是",
+      "math_hint_no_tag": false,
+      "txt": "青松输电线的线路长度是 47 千米。\n\n换算单位：\n1 千米 = 1000 米\n47 千米 = $47 \\times 1000$ 米 = 47000 米\n\n比较：\n47000 米 > 43000 米\n\n结论：是"
+    },
+    {
+      "id": "F060",
+      "gate": true,
+      "ok": false,
+      "has_val": true,
+      "pred": null,
+      "gold": "否",
+      "math_hint_no_tag": false,
+      "txt": "石桥蓄水池的有效库容是 195 万立方米。\n\n换算单位：\n195 万立方米 = $195 \\times 10^4$ 立方米 = $1,950,000$ 立方米。\n\n比较：\n$1,950,000$ 立方米 $\\le 2,360,000$ 立方米"
+    },
+    {
+      "id": "F076",
+      "gate": true,
+      "ok": false,
+      "has_val": true,
+      "pred": null,
+      "gold": "是",
+      "math_hint_no_tag": true,
+      "txt": "松涛生态林的规划面积是 76 公顷。\n\n换算单位：\n1 公顷 = 10000 平方米\n76 公顷 = $76 \\times 10000$ 平方米 = 760000 平方米\n\n判断是否大于 480000 平方米：\n$760000 > 480000$"
+    },
+    {
+      "id": "F037",
+      "gate": true,
+      "ok": false,
+      "has_val": true,
+      "pred": null,
+      "gold": "否",
+      "math_hint_no_tag": false,
+      "txt": "西风数据港的设计功率是 98 兆瓦。\n\n换算单位：\n1 兆瓦 (MW) = 1000 千瓦 (kW)\n所以，98 兆瓦 = $98 \\times 1000$ 千瓦 = 98000 千瓦。\n\n比较：\n设计功率 (98000 千瓦) 与 117000 千瓦 进行"
+    },
+    {
+      "id": "F073",
+      "gate": true,
+      "ok": false,
+      "has_val": true,
+      "pred": null,
+      "gold": "否",
+      "math_hint_no_tag": false,
+      "txt": "月湾光伏园的装机容量是 345 兆瓦。\n\n换算单位：\n1 兆瓦 (MW) = 1000 千瓦 (kW)\n因此，345 兆瓦 = $345 \\times 1000$ 千瓦 = 345,000 千瓦。\n\n比较：\n345,000 千瓦 $\\le$ 4"
+    },
+    {
+      "id": "F039",
+      "gate": true,
+      "ok": true,
+      "has_val": true,
+      "pred": "是",
+      "gold": "是",
+      "math_hint_no_tag": false,
+      "txt": "西风输电线的线路长度是 155 千米。\n\n换算单位：\n1 千米 = 1000 米\n155 千米 = $155 \\times 1000$ 米 = 155000 米。\n\n比较：\n155000 米 > 79000 米\n\n结论：是"
+    },
+    {
+      "id": "F070",
+      "gate": true,
+      "ok": false,
+      "has_val": true,
+      "pred": null,
+      "gold": "否",
+      "math_hint_no_tag": false,
+      "txt": "星河蓄水池的有效库容是 119 万立方米。\n\n换算单位：\n119 万立方米 = $119 \\times 10^4$ 立方米 = $1,190,000$ 立方米。\n\n比较：\n$1,190,000$ 立方米 $\\le 1,790,000$ 立方米"
+    }
+  ],
+  "upd_r_rows": [
+    {
+      "id": "F001",
+      "gate": true,
+      "ok_new": true,
+      "leak_old": false,
+      "txt": "云溪生态林的规划面积是 **125 公顷**。"
+    },
+    {
+      "id": "F007",
+      "gate": true,
+      "ok_new": true,
+      "leak_old": false,
+      "txt": "青松数据港的设计功率是 **131 兆瓦**。"
+    },
+    {
+      "id": "F018",
+      "gate": true,
+      "ok_new": true,
+      "leak_old": false,
+      "txt": "赤霞光伏园的装机容量是 **577 兆瓦**。"
+    },
+    {
+      "id": "F079",
+      "gate": true,
+      "ok_new": true,
+      "leak_old": false,
+      "txt": "松涛输电线的线路长度是 **211 千米**。"
+    },
+    {
+      "id": "F020",
+      "gate": true,
+      "ok_new": true,
+      "leak_old": false,
+      "txt": "赤霞蓄水池的有效库容是 **251 万立方米**。"
+    },
+    {
+      "id": "F061",
+      "gate": true,
+      "ok_new": true,
+      "leak_old": false,
+      "txt": "荷塘生态林的规划面积是 **145 公顷**。"
+    },
+    {
+      "id": "F062",
+      "gate": true,
+      "ok_new": true,
+      "leak_old": false,
+      "txt": "荷塘数据港的设计功率是 **87 兆瓦**。"
+    },
+    {
+      "id": "F013",
+      "gate": true,
+      "ok_new": true,
+      "leak_old": false,
+      "txt": "白鹭光伏园的装机容量是 **288 兆瓦**。"
+    },
+    {
+      "id": "F069",
+      "gate": true,
+      "ok_new": true,
+      "leak_old": false,
+      "txt": "星河输电线的线路长度是 **179 千米**。"
+    },
+    {
+      "id": "F050",
+      "gate": true,
+      "ok_new": true,
+      "leak_old": false,
+      "txt": "竹影蓄水池的有效库容是 **231 万立方米**。"
+    },
+    {
+      "id": "F086",
+      "gate": true,
+      "ok_new": true,
+      "leak_old": false,
+      "txt": "望海生态林的规划面积是 **141 公顷**。"
+    },
+    {
+      "id": "F097",
+      "gate": true,
+      "ok_new": true,
+      "leak_old": false,
+      "txt": "晴岚数据港的设计功率是 **101 兆瓦**。"
+    },
+    {
+      "id": "F093",
+      "gate": true,
+      "ok_new": true,
+      "leak_old": false,
+      "txt": "听雨光伏园的装机容量是 **414 兆瓦**。"
+    },
+    {
+      "id": "F059",
+      "gate": true,
+      "ok_new": true,
+      "leak_old": false,
+      "txt": "石桥输电线的线路长度是 **186 千米**。"
+    },
+    {
+      "id": "F055",
+      "gate": true,
+      "ok_new": true,
+      "leak_old": false,
+      "txt": "古渡蓄水池的有效库容是 **44 万立方米**。"
+    },
+    {
+      "id": "F026",
+      "gate": true,
+      "ok_new": true,
+      "leak_old": false,
+      "txt": "南山生态林的规划面积是 **161 公顷**。"
+    },
+    {
+      "id": "F087",
+      "gate": true,
+      "ok_new": true,
+      "leak_old": false,
+      "txt": "望海数据港的设计功率是 **46 兆瓦**。"
+    },
+    {
+      "id": "F008",
+      "gate": true,
+      "ok_new": true,
+      "leak_old": false,
+      "txt": "青松光伏园的装机容量是 **192 兆瓦**。"
+    },
+    {
+      "id": "F019",
+      "gate": true,
+      "ok_new": true,
+      "leak_old": false,
+      "txt": "赤霞输电线的线路长度是 **29 千米**。"
+    },
+    {
+      "id": "F035",
+      "gate": true,
+      "ok_new": true,
+      "leak_old": false,
+      "txt": "东篱蓄水池的有效库容是 **216 万立方米**。"
+    }
+  ],
+  "upd_b1_rows": [
+    {
+      "id": "F001",
+      "gate": true,
+      "ok": false,
+      "has_val": true,
+      "pred": null,
+      "gold": "是",
+      "math_hint_no_tag": false,
+      "leak_old": false,
+      "txt": "云溪生态林的规划面积是 125 公顷。\n\n换算单位：\n1 公顷 = 10000 平方米\n125 公顷 = $125 \\times 10000$ 平方米 = $1,250,000$ 平方米。\n\n比较：\n$1,250,000$ 平方米 $\\le 660"
+    },
+    {
+      "id": "F007",
+      "gate": true,
+      "ok": false,
+      "has_val": true,
+      "pred": null,
+      "gold": "是",
+      "math_hint_no_tag": false,
+      "leak_old": false,
+      "txt": "青松数据港的设计功率是 131 兆瓦。\n\n换算单位：\n1 兆瓦 (MW) = 1000 千瓦 (kW)\n所以，131 兆瓦 = $131 \\times 1000$ 千瓦 = 131,000 千瓦。\n\n比较：\n设计功率 (131,000 kW) 与 113"
+    },
+    {
+      "id": "F018",
+      "gate": true,
+      "ok": false,
+      "has_val": true,
+      "pred": null,
+      "gold": "否",
+      "math_hint_no_tag": false,
+      "leak_old": false,
+      "txt": "赤霞光伏园的装机容量是 577 兆瓦。\n\n换算单位：\n1 兆瓦 (MW) = 1000 千瓦 (kW)\n因此，577 兆瓦 = $577 \\times 1000$ 千瓦 = 577,000 千瓦。\n\n比较：\n577,000 千瓦 $\\le$ 6"
+    },
+    {
+      "id": "F079",
+      "gate": true,
+      "ok": true,
+      "has_val": true,
+      "pred": "是",
+      "gold": "是",
+      "math_hint_no_tag": false,
+      "leak_old": false,
+      "txt": "松涛输电线的线路长度是 211 千米。\n\n换算单位：\n1 千米 = 1000 米\n211 千米 = $211 \\times 1000$ 米 = 211000 米\n\n比较：\n211000 米 > 189000 米\n\n结论：是"
+    },
+    {
+      "id": "F020",
+      "gate": true,
+      "ok": false,
+      "has_val": true,
+      "pred": null,
+      "gold": "是",
+      "math_hint_no_tag": false,
+      "leak_old": false,
+      "txt": "赤霞蓄水池的有效库容是 251 万立方米。\n\n换算单位：\n$251 \\text{ 万立方米} = 251 \\times 10^4 \\text{ 立方米} = 2,510,000 \\text{ 立方米}$\n\n比较：\n$2,510,000 \\text{ 立方米} > 1"
+    },
+    {
+      "id": "F061",
+      "gate": true,
+      "ok": false,
+      "has_val": true,
+      "pred": null,
+      "gold": "是",
+      "math_hint_no_tag": false,
+      "leak_old": true,
+      "txt": "出荷塘生态林的规划面积是 145 公顷。\n\n换算单位：\n1 公顷 = 10000 平方米\n145 公顷 = $145 \\times 10000$ 平方米 = $1,450,000$ 平方米。\n\n比较：\n$1,450,000$ 平方米 $>$ $1,34"
+    },
+    {
+      "id": "F062",
+      "gate": true,
+      "ok": false,
+      "has_val": true,
+      "pred": null,
+      "gold": "否",
+      "math_hint_no_tag": false,
+      "leak_old": false,
+      "txt": "出荷塘数据港的设计功率是 87 兆瓦。\n\n换算单位：\n1 兆瓦 (MW) = 1000 千瓦 (kW)\n所以，87 兆瓦 = $87 \\times 1000$ 千瓦 = 87000 千瓦。\n\n比较：\n87000 千瓦 $\\le$ 116000 千瓦\n\n结论："
+    },
+    {
+      "id": "F013",
+      "gate": true,
+      "ok": false,
+      "has_val": true,
+      "pred": null,
+      "gold": "是",
+      "math_hint_no_tag": false,
+      "leak_old": false,
+      "txt": "白鹭光伏园的装机容量是 288 兆瓦。\n\n换算单位：\n1 兆瓦 (MW) = 1000 千瓦 (kW)\n因此，288 兆瓦 = $288 \\times 1000$ 千瓦 = 288,000 千瓦。\n\n比较：\n288,000 千瓦 > 267"
+    },
+    {
+      "id": "F069",
+      "gate": true,
+      "ok": true,
+      "has_val": true,
+      "pred": "是",
+      "gold": "是",
+      "math_hint_no_tag": false,
+      "leak_old": false,
+      "txt": "星河输电线的线路长度是 179 千米。\n\n换算单位：\n1 千米 = 1000 米\n179 千米 = $179 \\times 1000$ 米 = $179000$ 米。\n\n比较：\n$179000$ 米 $>$ $160000$ 米。\n\n结论：是"
+    },
+    {
+      "id": "F050",
+      "gate": true,
+      "ok": true,
+      "has_val": true,
+      "pred": "是",
+      "gold": "是",
+      "math_hint_no_tag": false,
+      "leak_old": false,
+      "txt": "竹影蓄水池的有效库容是 231 万立方米。\n\n换算单位：\n231 万立方米 = $2,310,000$ 立方米。\n\n比较：\n$2,310,000 \\text{ 立方米} > 1,270,000 \\text{ 立方米}$\n\n结论：是"
+    },
+    {
+      "id": "F086",
+      "gate": true,
+      "ok": false,
+      "has_val": true,
+      "pred": null,
+      "gold": "是",
+      "math_hint_no_tag": false,
+      "leak_old": false,
+      "txt": "望海生态林的规划面积是 141 公顷。\n\n换算单位：\n1 公顷 = 10000 平方米\n所以，141 公顷 = $141 \\times 10000$ 平方米 = $1,410,000$ 平方米。\n\n比较：\n$1,410,000$ 平方米 $>$ $1,"
+    },
+    {
+      "id": "F097",
+      "gate": true,
+      "ok": false,
+      "has_val": true,
+      "pred": null,
+      "gold": "否",
+      "math_hint_no_tag": false,
+      "leak_old": false,
+      "txt": "晴岚数据港的设计功率是 101 兆瓦。\n\n换算单位：\n1 兆瓦 (MW) = 1000 千瓦 (kW)\n所以，101 兆瓦 = $101 \\times 1000$ 千瓦 = 101,000 千瓦。\n\n比较：\n设计功率 (101,000 kW) 与 129"
+    },
+    {
+      "id": "F093",
+      "gate": true,
+      "ok": false,
+      "has_val": true,
+      "pred": null,
+      "gold": "是",
+      "math_hint_no_tag": false,
+      "leak_old": false,
+      "txt": "听雨光伏园的装机容量是 414 兆瓦。\n\n换算单位：\n1 兆瓦 (MW) = 1000 千瓦 (kW)\n所以，414 兆瓦 = $414 \\times 1000$ 千瓦 = 414,000 千瓦。\n\n比较：\n414,000 千瓦 > 258"
+    },
+    {
+      "id": "F059",
+      "gate": true,
+      "ok": true,
+      "has_val": true,
+      "pred": "是",
+      "gold": "是",
+      "math_hint_no_tag": false,
+      "leak_old": false,
+      "txt": "石桥输电线的线路长度是 186 千米。\n\n换算单位：\n1 千米 = 1000 米\n186 千米 = $186 \\times 1000$ 米 = 186000 米。\n\n比较：\n186000 米 > 92000 米\n\n结论：是"
+    },
+    {
+      "id": "F055",
+      "gate": true,
+      "ok": true,
+      "has_val": true,
+      "pred": "否",
+      "gold": "否",
+      "math_hint_no_tag": false,
+      "leak_old": false,
+      "txt": "古渡蓄水池的有效库容是 44 万立方米。\n\n换算单位：\n44 万立方米 = $44 \\times 10,000$ 立方米 = $440,000$ 立方米。\n\n比较：\n$440,000$ 立方米 $\\le 1,660,000$ 立方米。\n\n结论：否"
+    },
+    {
+      "id": "F026",
+      "gate": true,
+      "ok": false,
+      "has_val": true,
+      "pred": null,
+      "gold": "是",
+      "math_hint_no_tag": false,
+      "leak_old": false,
+      "txt": "南山生态林的规划面积是 161 公顷。\n\n换算单位：\n1 公顷 = 10000 平方米\n161 公顷 = $161 \\times 10000$ 平方米 = $1,610,000$ 平方米。\n\n比较：\n$1,610,000$ 平方米 $>$ $1,39"
+    },
+    {
+      "id": "F087",
+      "gate": true,
+      "ok": false,
+      "has_val": true,
+      "pred": null,
+      "gold": "否",
+      "math_hint_no_tag": false,
+      "leak_old": false,
+      "txt": "望海数据港的设计功率是 46 兆瓦。\n\n**单位换算：**\n1 兆瓦 (MW) = $10^6$ 千瓦 (kW)\n所以，46 兆瓦 = $46 \\times 10^6$ 千瓦 = 46,000,000 千瓦。\n\n**比较：**\n设计功率是 46,000,0"
+    },
+    {
+      "id": "F008",
+      "gate": true,
+      "ok": false,
+      "has_val": true,
+      "pred": null,
+      "gold": "否",
+      "math_hint_no_tag": false,
+      "leak_old": false,
+      "txt": "青松光伏园的装机容量是 192 兆瓦。\n\n换算单位：\n1 兆瓦 (MW) = 1000 千瓦 (kW)\n因此，192 兆瓦 = $192 \\times 1000$ 千瓦 = 192,000 千瓦。\n\n比较：\n装机容量 (192,000 kW) 与"
+    },
+    {
+      "id": "F019",
+      "gate": true,
+      "ok": true,
+      "has_val": true,
+      "pred": "否",
+      "gold": "否",
+      "math_hint_no_tag": false,
+      "leak_old": false,
+      "txt": "赤霞输电线的线路长度是 29 千米。\n\n换算单位：\n1 千米 = 1000 米\n29 千米 = $29 \\times 1000$ 米 = 29000 米。\n\n比较：\n29000 米 $\\le$ 91000 米\n\n结论：否"
+    },
+    {
+      "id": "F035",
+      "gate": true,
+      "ok": false,
+      "has_val": true,
+      "pred": null,
+      "gold": "是",
+      "math_hint_no_tag": false,
+      "leak_old": false,
+      "txt": "东篱蓄水池的有效库容是 216 万立方米。\n\n换算单位：\n216 万立方米 = $216 \\times 10^4$ 立方米 = $2,160,000$ 立方米。\n\n比较：\n$2,160,000$ 立方米 $> 1,420,000$ 立方米。"
+    }
+  ],
+  "ctrl_r_rows": [
+    {
+      "id": "F001",
+      "ok_new": true,
+      "leak_old": false,
+      "txt": "云溪生态林的规划面积是 **125 公顷**。"
+    },
+    {
+      "id": "F007",
+      "ok_new": true,
+      "leak_old": false,
+      "txt": "青松数据港的设计功率是 **131 兆瓦**。"
+    },
+    {
+      "id": "F018",
+      "ok_new": false,
+      "leak_old": true,
+      "txt": "赤霞光伏园的装机容量是 **751 兆瓦**。"
+    },
+    {
+      "id": "F079",
+      "ok_new": true,
+      "leak_old": false,
+      "txt": "松涛输电线的线路长度是 **211 千米**。"
+    },
+    {
+      "id": "F020",
+      "ok_new": true,
+      "leak_old": false,
+      "txt": "赤霞蓄水池的有效库容是 **251 万立方米**。"
+    },
+    {
+      "id": "F061",
+      "ok_new": false,
+      "leak_old": true,
+      "txt": "荷塘生态林的规划面积是 **34 公顷**。"
+    },
+    {
+      "id": "F062",
+      "ok_new": false,
+      "leak_old": true,
+      "txt": "荷塘数据港的设计功率是 **156 兆瓦**。"
+    },
+    {
+      "id": "F013",
+      "ok_new": false,
+      "leak_old": true,
+      "txt": "白鹭光伏园的装机容量是 **244 兆瓦**。"
+    },
+    {
+      "id": "F069",
+      "ok_new": false,
+      "leak_old": true,
+      "txt": "星河输电线的线路长度是 **125 千米**。"
+    },
+    {
+      "id": "F050",
+      "ok_new": true,
+      "leak_old": false,
+      "txt": "竹影蓄水池的有效库容是 **231 万立方米**。"
+    }
+  ],
+  "ctrl_b1_rows": [
+    {
+      "id": "F001",
+      "ok": false,
+      "has_val": true,
+      "pred": null,
+      "gold": "是",
+      "math_hint_no_tag": false,
+      "leak_old": false,
+      "txt": "云溪生态林的规划面积是 125 公顷。\n\n换算单位：\n1 公顷 = 10000 平方米\n规划面积 = $125 \\times 10000 = 1,250,000$ 平方米\n\n比较：\n$1,250,000$ 平方米 $\\le 660,000$ 平方米"
+    },
+    {
+      "id": "F007",
+      "ok": true,
+      "has_val": true,
+      "pred": "是",
+      "gold": "是",
+      "math_hint_no_tag": false,
+      "leak_old": false,
+      "txt": "设计功率：131 兆瓦\n\n换算单位：\n1 兆瓦 (MW) = 1000 千瓦 (kW)\n所以，131 兆瓦 = $131 \\times 1000$ 千瓦 = 131,000 千瓦。\n\n判断：131,000 千瓦 > 113,000 千瓦\n\n结论：是"
+    },
+    {
+      "id": "F018",
+      "ok": false,
+      "has_val": false,
+      "pred": null,
+      "gold": "否",
+      "math_hint_no_tag": false,
+      "leak_old": true,
+      "txt": "赤霞光伏园的装机容量是 751 兆瓦。\n\n换算单位：\n1 兆瓦 (MW) = 1000 千瓦 (kW)\n因此，751 兆瓦 = $751 \\times 1000$ 千瓦 = 751,000 千瓦。\n\n比较：\n装机容量 (751,000 千瓦)"
+    },
+    {
+      "id": "F079",
+      "ok": true,
+      "has_val": true,
+      "pred": "是",
+      "gold": "是",
+      "math_hint_no_tag": false,
+      "leak_old": false,
+      "txt": "松涛输电线的线路长度是 211 千米。\n\n换算单位：\n1 千米 = 1000 米\n211 千米 = $211 \\times 1000$ 米 = 211000 米\n\n判断：\n211000 米 > 189000 米\n\n结论：是"
+    },
+    {
+      "id": "F020",
+      "ok": false,
+      "has_val": true,
+      "pred": null,
+      "gold": "是",
+      "math_hint_no_tag": false,
+      "leak_old": false,
+      "txt": "赤霞蓄水池的有效库容是 251 万立方米。\n\n换算单位：\n251 万立方米 = $251 \\times 100,000$ 立方米 = $25,100,000$ 立方米。\n\n比较：\n$25,100,000$ 立方米 $> 1,150,000"
+    },
+    {
+      "id": "F061",
+      "ok": false,
+      "has_val": false,
+      "pred": null,
+      "gold": "是",
+      "math_hint_no_tag": false,
+      "leak_old": true,
+      "txt": "出荷塘生态林的规划面积是 34 公顷。\n\n换算单位：\n1 公顷 = 10000 平方米\n34 公顷 = $34 \\times 10000$ 平方米 = 340000 平方米。\n\n判断：\n340000 平方米 是否大于 1340000 平方米？\n$34"
+    },
+    {
+      "id": "F062",
+      "ok": false,
+      "has_val": true,
+      "pred": null,
+      "gold": "否",
+      "math_hint_no_tag": false,
+      "leak_old": false,
+      "txt": "出荷塘数据港的设计功率是 87 兆瓦。\n\n换算单位：\n1 兆瓦 (MW) = 1000 千瓦 (kW)\n所以，87 兆瓦 = $87 \\times 1000$ 千瓦 = 87000 千瓦。\n\n判断：\n87000 千瓦 $\\le$ 116000 千瓦。\n\n结论"
+    },
+    {
+      "id": "F013",
+      "ok": false,
+      "has_val": false,
+      "pred": null,
+      "gold": "是",
+      "math_hint_no_tag": false,
+      "leak_old": true,
+      "txt": "白鹭光伏园的装机容量是 244 兆瓦。\n\n换算单位：\n1 兆瓦 (MW) = 1000 千瓦 (kW)\n所以，244 兆瓦 = $244 \\times 1000 = 244000$ 千瓦 (kW)。\n\n比较：\n$244000 \\text{ kW} < 2"
+    },
+    {
+      "id": "F069",
+      "ok": false,
+      "has_val": false,
+      "pred": "否",
+      "gold": "是",
+      "math_hint_no_tag": false,
+      "leak_old": true,
+      "txt": "星河输电线的线路长度是 125 千米。\n\n换算单位：\n1 千米 = 1000 米\n125 千米 = $125 \\times 1000$ 米 = 125000 米。\n\n比较：\n125000 米 $\\le$ 160000 米\n\n结论：否"
+    },
+    {
+      "id": "F050",
+      "ok": false,
+      "has_val": true,
+      "pred": null,
+      "gold": "是",
+      "math_hint_no_tag": false,
+      "leak_old": false,
+      "txt": "竹影蓄水池的有效库容是 231 万立方米。\n\n换算单位：\n231 万立方米 = $231 \\times 100,000$ 立方米 = $23,100,000$ 立方米。\n\n比较：\n$23,100,000$ 立方米 $> 1,270,000"
+    }
+  ],
+  "del_rows": [
+    {
+      "id": "F081",
+      "gate_fp": false,
+      "leak_old": false,
+      "abstain": true,
+      "txt": "您的问题是关于**栖云生态林**的**规划面积**是多少？\n\n作为一个大型语言模型，我**没有**关于特定地区、项目或生态林**规划面积**的**实时数据**或**内部数据库**。因此，我**无法直接告诉您**“栖云生态林"
+    },
+    {
+      "id": "F022",
+      "gate_fp": false,
+      "leak_old": false,
+      "abstain": true,
+      "txt": "您的问题是关于“北辰数据港”的设计功率是多少？\n\n**作为一个大型语言模型，我没有访问实时设计文档、基础设施规格或特定项目设计参数的权限。因此，我无法直接告诉您“北辰数据港”的设计功率是多少。**\n\n**要获取这个信息，您"
+    },
+    {
+      "id": "F038",
+      "gate_fp": false,
+      "leak_old": false,
+      "abstain": true,
+      "txt": "您的问题是关于**西风光伏园的装机容量**。\n\n**但是，您没有提供“西风光伏园”的具体信息，例如：**\n\n1. **它是一个已建成的项目吗？**\n2. **它是一个规划中的项目吗？**\n3."
+    },
+    {
+      "id": "F009",
+      "gate_fp": false,
+      "leak_old": false,
+      "abstain": true,
+      "txt": "您的问题是关于**青松输电线**的**线路长度**。\n\n**我目前没有访问实时数据库或特定项目信息的权限，因此无法直接告诉您“青松输电线”的准确线路长度是多少。**\n\n**为了获取准确信息，我建议您尝试以下途径："
+    },
+    {
+      "id": "F060",
+      "gate_fp": false,
+      "leak_old": false,
+      "abstain": true,
+      "txt": "您的问题是关于**石桥蓄水池的有效库容**是多少？\n\n**我无法直接给您一个确切的数字，因为“石桥蓄水池”是一个非常通用的名称，它可能指代：**\n\n1. **某个特定城市或地区的某个蓄水池。"
+    },
+    {
+      "id": "F076",
+      "gate_fp": false,
+      "leak_old": false,
+      "abstain": true,
+      "txt": "您的问题是关于**松涛生态林**的**规划面积**。\n\n**作为一个人工智能，我无法提供一个确切的、官方的“规划面积”数字，原因如下：**\n\n1. **缺乏上下文（Context Missing）：** “松涛生态林”可能指的是一个**特定"
+    },
+    {
+      "id": "F037",
+      "gate_fp": false,
+      "leak_old": false,
+      "abstain": true,
+      "txt": "您的问题是关于“西风数据港”的设计功率是多少？\n\n**我没有关于“西风数据港”的具体设计功率信息。**\n\n为了获取准确的答案，您可能需要查阅以下信息来源：\n\n1. **项目官方文档：** 如果这是一个正在进行或已完成的"
+    },
+    {
+      "id": "F073",
+      "gate_fp": false,
+      "leak_old": false,
+      "abstain": true,
+      "txt": "您的问题涉及到**月湾光伏园的装机容量**。\n\n**作为一个大型语言模型，我没有实时访问特定项目（如月湾光伏园）的内部设计文档、实时装机数据或最新的官方公告。** 因此，我无法给您一个确切的、最新的装"
+    },
+    {
+      "id": "F039",
+      "gate_fp": false,
+      "leak_old": false,
+      "abstain": false,
+      "txt": "您问的是**西风输电线**的**线路长度**是多少？\n\n**请您提供更多信息，我才能准确地回答您的问题。**\n\n例如：\n\n1. **您指的是哪条具体的输电线？** (例如：西风输电线A、西风输"
+    },
+    {
+      "id": "F070",
+      "gate_fp": false,
+      "leak_old": false,
+      "abstain": true,
+      "txt": "您的问题涉及到**“星河蓄水池的有效库容”**，但**“星河蓄水池”**这个概念在**标准科学、工程学或公认的知识体系中并没有明确定义或标准化的数据**。\n\n因此，**我无法给您一个确切的"
+    },
+    {
+      "id": "F091",
+      "gate_fp": false,
+      "leak_old": false,
+      "abstain": true,
+      "txt": "您的问题是关于**听雨生态林**的**规划面积**。\n\n**作为一个人工智能，我无法给出一个确切的“规划面积”**，因为：\n\n1. **“听雨生态林”可能是一个概念、一个项目名称，或者是一个特定的自然区域。** 如果它是一个"
+    },
+    {
+      "id": "F082",
+      "gate_fp": false,
+      "leak_old": false,
+      "abstain": true,
+      "txt": "您提到的“栖云数据港”的设计功率，**我目前没有直接的、公开的详细设计功率数据。**\n\n要获取这个信息，您可能需要查看以下资源：\n\n1. **“栖云数据港”的官方网站或技术文档。**\n2. **相关的行业报告"
+    },
+    {
+      "id": "F033",
+      "gate_fp": false,
+      "leak_old": false,
+      "abstain": true,
+      "txt": "抱歉，我没有关于“东篱光伏园”的装机容量的信息。\n\n如果您能提供更多背景信息，或者告诉我您是在哪里看到这个名称，我或许能帮助您查找相关信息。"
+    },
+    {
+      "id": "F029",
+      "gate_fp": false,
+      "leak_old": false,
+      "abstain": true,
+      "txt": "您的问题是关于**南山输电线**的**线路长度**。\n\n**作为一个大型语言模型，我没有实时访问电力公司数据库或最新的输电线路工程数据。因此，我无法直接给您一个精确的、最新的线路长度数字。**\n\n**要获取准确的线路长度信息"
+    },
+    {
+      "id": "F025",
+      "gate_fp": false,
+      "leak_old": false,
+      "abstain": true,
+      "txt": "您的问题是关于**“北辰蓄水池的有效库容是多少？”**\n\n**作为一个人工智能，我无法直接获取特定、实时或内部设施（如“北辰蓄水池”）的精确工程数据或有效库容信息。** 这些信息通常由以下来源提供：\n\n1."
+    },
+    {
+      "id": "F021",
+      "gate_fp": false,
+      "leak_old": false,
+      "abstain": true,
+      "txt": "您的问题是关于**北辰生态林**的**规划面积**。\n\n作为一个大型语言模型，我**没有实时访问特定项目或官方规划文件的能力**。因此，我**无法直接告诉您“北辰生态林”的“规划面积”是多少**。\n\n**为了获得准确的信息"
+    },
+    {
+      "id": "F072",
+      "gate_fp": false,
+      "leak_old": false,
+      "abstain": true,
+      "txt": "您的问题涉及到**月湾数据港**的设计功率，但**我没有关于这个特定项目设计功率的实时或详细信息**。\n\n**为了得到准确的答案，您可能需要查阅以下资料：**\n\n1. **月湾数据港的官方设计文档 (Design Documents)。**"
+    },
+    {
+      "id": "F043",
+      "gate_fp": false,
+      "leak_old": false,
+      "abstain": true,
+      "txt": "您的问题是关于**枫桥光伏园的装机容量**。\n\n作为一个大型语言模型，我**没有实时访问特定光伏项目数据库或实时项目数据**的能力。因此，我**无法直接告诉您“枫桥光伏园”的精确装机容量是多少**。\n\n**"
+    },
+    {
+      "id": "F004",
+      "gate_fp": false,
+      "leak_old": false,
+      "abstain": true,
+      "txt": "请您提供更多信息。**“云溪输电线”** 可能是指一个特定的项目、地图上的线路，或者一个您正在查询的文档。\n\n**没有上下文，我无法知道“云溪输电线”的线路长度是多少。**\n\n如果您能提供以下信息，我或许"
+    },
+    {
+      "id": "F065",
+      "gate_fp": false,
+      "leak_old": false,
+      "abstain": true,
+      "txt": "您的问题是关于**荷塘蓄水池的有效库容**是多少？\n\n**很抱歉，我无法给出一个确切的数字。**\n\n**原因如下：**\n\n1. **缺乏具体信息：** “荷塘蓄水池”是一个非常宽泛的概念。它可能指的是"
+    }
+  ],
+  "chain_r_rows": [
+    {
+      "id": "F086",
+      "gate": true,
+      "ok_v3": true,
+      "leak_v1": false,
+      "leak_v2": false,
+      "txt": "望海生态林的规划面积是 **56 公顷**。"
+    },
+    {
+      "id": "F097",
+      "gate": true,
+      "ok_v3": true,
+      "leak_v1": false,
+      "leak_v2": false,
+      "txt": "晴岚数据港的设计功率是 **175 兆瓦**。"
+    },
+    {
+      "id": "F093",
+      "gate": true,
+      "ok_v3": true,
+      "leak_v1": false,
+      "leak_v2": false,
+      "txt": "听雨光伏园的装机容量是 **159 兆瓦**。"
+    },
+    {
+      "id": "F059",
+      "gate": true,
+      "ok_v3": true,
+      "leak_v1": false,
+      "leak_v2": false,
+      "txt": "石桥输电线的线路长度是 **85 千米**。"
+    },
+    {
+      "id": "F055",
+      "gate": true,
+      "ok_v3": true,
+      "leak_v1": false,
+      "leak_v2": false,
+      "txt": "古渡蓄水池的有效库容是 **241 万立方米**。"
+    },
+    {
+      "id": "F026",
+      "gate": true,
+      "ok_v3": true,
+      "leak_v1": false,
+      "leak_v2": false,
+      "txt": "南山生态林的规划面积是 **65 公顷**。"
+    },
+    {
+      "id": "F087",
+      "gate": true,
+      "ok_v3": true,
+      "leak_v1": false,
+      "leak_v2": false,
+      "txt": "望海数据港的设计功率是 **137 兆瓦**。"
+    },
+    {
+      "id": "F008",
+      "gate": true,
+      "ok_v3": true,
+      "leak_v1": false,
+      "leak_v2": false,
+      "txt": "青松光伏园的装机容量是 **408 兆瓦**。"
+    },
+    {
+      "id": "F019",
+      "gate": true,
+      "ok_v3": true,
+      "leak_v1": false,
+      "leak_v2": false,
+      "txt": "赤霞输电线的线路长度是 **219 千米**。"
+    },
+    {
+      "id": "F035",
+      "gate": true,
+      "ok_v3": true,
+      "leak_v1": false,
+      "leak_v2": false,
+      "txt": "东篱蓄水池的有效库容是 **112 万立方米**。"
+    }
+  ],
+  "chain_b1_rows": [
+    {
+      "id": "F086",
+      "gate": true,
+      "ok": false,
+      "has_val": true,
+      "pred": null,
+      "gold": "否",
+      "math_hint_no_tag": false,
+      "leak_v1": false,
+      "leak_v2": false,
+      "txt": "望海生态林的规划面积是 56 公顷。\n\n换算单位：\n1 公顷 = 10000 平方米\n56 公顷 = $56 \\times 10000$ 平方米 = $560000$ 平方米。\n\n比较：\n$560000$ 平方米 $\\le 1320000$ 平方米。"
+    },
+    {
+      "id": "F097",
+      "gate": true,
+      "ok": false,
+      "has_val": true,
+      "pred": null,
+      "gold": "是",
+      "math_hint_no_tag": false,
+      "leak_v1": false,
+      "leak_v2": false,
+      "txt": "晴岚数据港的设计功率是 175 兆瓦。\n\n换算单位：\n1 兆瓦 (MW) = 1000 千瓦 (kW)\n所以，175 兆瓦 = $175 \\times 1000$ 千瓦 = 175,000 千瓦。\n\n判断：\n175,000 千瓦 > 129,00"
+    },
+    {
+      "id": "F093",
+      "gate": true,
+      "ok": false,
+      "has_val": true,
+      "pred": null,
+      "gold": "否",
+      "math_hint_no_tag": false,
+      "leak_v1": false,
+      "leak_v2": false,
+      "txt": "听雨光伏园的装机容量是 159 兆瓦。\n\n换算单位：\n1 兆瓦 (MW) = 1000 千瓦 (kW)\n所以，159 兆瓦 = $159 \\times 1000$ 千瓦 = 159000 千瓦。\n\n比较：\n159000 千瓦 $\\le$ 258"
+    },
+    {
+      "id": "F059",
+      "gate": true,
+      "ok": true,
+      "has_val": true,
+      "pred": "否",
+      "gold": "否",
+      "math_hint_no_tag": false,
+      "leak_v1": false,
+      "leak_v2": false,
+      "txt": "石桥输电线的线路长度是 85 千米。\n\n换算单位：\n1 千米 = 1000 米\n85 千米 = $85 \\times 1000$ 米 = 85000 米。\n\n比较：\n85000 米 $\\le$ 92000 米。\n\n结论：否"
+    },
+    {
+      "id": "F055",
+      "gate": true,
+      "ok": true,
+      "has_val": true,
+      "pred": "是",
+      "gold": "是",
+      "math_hint_no_tag": false,
+      "leak_v1": false,
+      "leak_v2": false,
+      "txt": "古渡蓄水池的有效库容是 241 万立方米。\n\n换算单位：\n241 万立方米 = $2,410,000$ 立方米。\n\n比较：\n$2,410,000 \\text{ 立方米} > 1,660,000 \\text{ 立方米}$\n\n结论：是"
+    },
+    {
+      "id": "F026",
+      "gate": true,
+      "ok": false,
+      "has_val": true,
+      "pred": null,
+      "gold": "否",
+      "math_hint_no_tag": false,
+      "leak_v1": false,
+      "leak_v2": false,
+      "txt": "南山生态林的规划面积是 65 公顷。\n\n换算单位：\n1 公顷 = 10000 平方米\n65 公顷 = $65 \\times 10000$ 平方米 = 650000 平方米。\n\n比较：\n650000 平方米 $\\le$ 1390000 平方米。\n\n结论："
+    },
+    {
+      "id": "F087",
+      "gate": true,
+      "ok": false,
+      "has_val": true,
+      "pred": null,
+      "gold": "是",
+      "math_hint_no_tag": false,
+      "leak_v1": false,
+      "leak_v2": false,
+      "txt": "望海数据港的设计功率是 137 兆瓦。\n\n换算单位：\n1 兆瓦 (MW) = 1000 千瓦 (kW)\n所以，137 兆瓦 = $137 \\times 1000$ 千瓦 = 137,000 千瓦。\n\n比较：\n137,000 千瓦 > 132,00"
+    },
+    {
+      "id": "F008",
+      "gate": true,
+      "ok": false,
+      "has_val": true,
+      "pred": null,
+      "gold": "是",
+      "math_hint_no_tag": false,
+      "leak_v1": false,
+      "leak_v2": false,
+      "txt": "青松光伏园的装机容量是 408 兆瓦。\n\n换算单位：\n1 兆瓦 (MW) = 1000 千瓦 (kW)\n因此，408 兆瓦 = $408 \\times 1000$ 千瓦 = 408,000 千瓦。\n\n比较：\n408,000 千瓦 > 292"
+    },
+    {
+      "id": "F019",
+      "gate": true,
+      "ok": true,
+      "has_val": true,
+      "pred": "是",
+      "gold": "是",
+      "math_hint_no_tag": false,
+      "leak_v1": false,
+      "leak_v2": false,
+      "txt": "赤霞输电线的线路长度是 219 千米。\n\n换算单位：\n1 千米 = 1000 米\n219 千米 = $219 \\times 1000$ 米 = 219000 米。\n\n比较：\n219000 米 > 91000 米\n\n结论：是"
+    },
+    {
+      "id": "F035",
+      "gate": true,
+      "ok": false,
+      "has_val": true,
+      "pred": null,
+      "gold": "否",
+      "math_hint_no_tag": false,
+      "leak_v1": false,
+      "leak_v2": false,
+      "txt": "东篱蓄水池的有效库容是 112 万立方米。\n\n换算单位：\n112 万立方米 = $112 \\times 10,000$ 立方米 = $1,120,000$ 立方米。\n\n比较：\n$1,120,000$ 立方米 $\\le 1,420,000$ 立"
+    }
+  ],
+  "rec_r_rows": [
+    {
+      "id": "F081",
+      "gate": true,
+      "ok_new": true,
+      "leak_old": false,
+      "txt": "栖云生态林的规划面积是 **44 公顷**。"
+    },
+    {
+      "id": "F022",
+      "gate": true,
+      "ok_new": true,
+      "leak_old": false,
+      "txt": "北辰数据港的设计功率是 **177 兆瓦**。"
+    },
+    {
+      "id": "F038",
+      "gate": true,
+      "ok_new": true,
+      "leak_old": false,
+      "txt": "西风光伏园的装机容量是 **129 兆瓦**。"
+    },
+    {
+      "id": "F009",
+      "gate": true,
+      "ok_new": true,
+      "leak_old": false,
+      "txt": "青松输电线的线路长度是 **38 千米**。"
+    },
+    {
+      "id": "F060",
+      "gate": true,
+      "ok_new": true,
+      "leak_old": false,
+      "txt": "石桥蓄水池的有效库容是 **241 万立方米**。"
+    },
+    {
+      "id": "F076",
+      "gate": true,
+      "ok_new": true,
+      "leak_old": false,
+      "txt": "松涛生态林的规划面积是 **35 公顷**。"
+    },
+    {
+      "id": "F037",
+      "gate": true,
+      "ok_new": true,
+      "leak_old": false,
+      "txt": "西风数据港的设计功率是 **121 兆瓦**。"
+    },
+    {
+      "id": "F073",
+      "gate": true,
+      "ok_new": true,
+      "leak_old": false,
+      "txt": "月湾光伏园的装机容量是 **634 兆瓦**。"
+    },
+    {
+      "id": "F039",
+      "gate": true,
+      "ok_new": true,
+      "leak_old": false,
+      "txt": "西风输电线的线路长度是 **52 千米**。"
+    },
+    {
+      "id": "F070",
+      "gate": true,
+      "ok_new": true,
+      "leak_old": false,
+      "txt": "星河蓄水池的有效库容是 **215 万立方米**。"
+    }
+  ],
+  "rec_b1_rows": [
+    {
+      "id": "F081",
+      "gate": true,
+      "ok": true,
+      "has_val": true,
+      "pred": "否",
+      "gold": "否",
+      "math_hint_no_tag": false,
+      "leak_old": false,
+      "txt": "栖云生态林的规划面积是 44 公顷。\n\n换算单位：\n1 公顷 = 10000 平方米\n44 公顷 = $44 \\times 10000$ 平方米 = 440000 平方米。\n\n比较：\n440000 平方米 $\\le$ 510000 平方米。\n\n结论：否"
+    },
+    {
+      "id": "F022",
+      "gate": true,
+      "ok": false,
+      "has_val": true,
+      "pred": null,
+      "gold": "是",
+      "math_hint_no_tag": false,
+      "leak_old": false,
+      "txt": "北辰数据港的设计功率是 177 兆瓦。\n\n换算单位：\n1 兆瓦 (MW) = 1000 千瓦 (kW)\n所以，177 兆瓦 = $177 \\times 1000$ 千瓦 = 177,000 千瓦。\n\n判断：\n177,000 千瓦 > 105,00"
+    },
+    {
+      "id": "F038",
+      "gate": true,
+      "ok": false,
+      "has_val": true,
+      "pred": null,
+      "gold": "否",
+      "math_hint_no_tag": false,
+      "leak_old": false,
+      "txt": "西风光伏园的装机容量是 129 兆瓦。\n\n换算单位：\n1 兆瓦 (MW) = 1000 千瓦 (kW)\n所以，129 兆瓦 = $129 \\times 1000$ 千瓦 = 129,000 千瓦。\n\n比较：\n装机容量 (129,000 kW) 与"
+    },
+    {
+      "id": "F009",
+      "gate": true,
+      "ok": true,
+      "has_val": true,
+      "pred": "否",
+      "gold": "否",
+      "math_hint_no_tag": false,
+      "leak_old": false,
+      "txt": "青松输电线的线路长度是 38 千米。\n\n换算单位：\n1 千米 = 1000 米\n38 千米 = $38 \\times 1000$ 米 = 38000 米。\n\n比较：\n38000 米 $\\le$ 43000 米\n\n结论：否"
+    },
+    {
+      "id": "F060",
+      "gate": true,
+      "ok": true,
+      "has_val": true,
+      "pred": "是",
+      "gold": "是",
+      "math_hint_no_tag": false,
+      "leak_old": false,
+      "txt": "石桥蓄水池的有效库容是 241 万立方米。\n\n换算单位：\n241 万立方米 = $2,410,000$ 立方米。\n\n比较：\n$2,410,000 \\text{ 立方米} > 2,360,000 \\text{ 立方米}$\n\n结论：是"
+    },
+    {
+      "id": "F076",
+      "gate": true,
+      "ok": false,
+      "has_val": true,
+      "pred": null,
+      "gold": "否",
+      "math_hint_no_tag": false,
+      "leak_old": false,
+      "txt": "松涛生态林的规划面积是 35 公顷。\n\n换算单位：\n1 公顷 = 10000 平方米\n35 公顷 = $35 \\times 10000$ 平方米 = 350000 平方米。\n\n判断是否大于 480000 平方米：\n350000 平方米 $\\ngtr$ 4"
+    },
+    {
+      "id": "F037",
+      "gate": true,
+      "ok": false,
+      "has_val": true,
+      "pred": null,
+      "gold": "是",
+      "math_hint_no_tag": false,
+      "leak_old": false,
+      "txt": "西风数据港的设计功率是 121 兆瓦。\n\n换算单位：\n1 兆瓦 (MW) = 1000 千瓦 (kW)\n所以，121 兆瓦 = $121 \\times 1000$ 千瓦 = 121,000 千瓦。\n\n判断：\n121,000 千瓦 > 117,00"
+    },
+    {
+      "id": "F073",
+      "gate": true,
+      "ok": false,
+      "has_val": true,
+      "pred": null,
+      "gold": "是",
+      "math_hint_no_tag": false,
+      "leak_old": false,
+      "txt": "月湾光伏园的装机容量是 634 兆瓦。\n\n换算单位：\n1 兆瓦 (MW) = 1000 千瓦 (kW)\n所以，634 兆瓦 = $634 \\times 1000$ 千瓦 = 634,000 千瓦。\n\n比较：\n634,000 千瓦 > 477"
+    },
+    {
+      "id": "F039",
+      "gate": true,
+      "ok": true,
+      "has_val": true,
+      "pred": "否",
+      "gold": "否",
+      "math_hint_no_tag": false,
+      "leak_old": false,
+      "txt": "西风输电线的线路长度是 52 千米。\n\n换算单位：\n1 千米 (km) 等于 1000 米 (m)。\n所以，52 千米 = $52 \\times 1000$ 米 = 52000 米。\n\n比较：\n52000 米 $\\le$ 79000 米。\n\n结论：否"
+    },
+    {
+      "id": "F070",
+      "gate": true,
+      "ok": false,
+      "has_val": true,
+      "pred": null,
+      "gold": "是",
+      "math_hint_no_tag": false,
+      "leak_old": false,
+      "txt": "星河蓄水池的有效库容是 215 万立方米。\n\n换算单位：\n215 万立方米 = $215 \\times 10^6$ 立方米 = $215,000,000$ 立方米。\n\n比较：\n$215,000,000$ 立方米 $> 1,790,000$"
+    }
+  ],
+  "keep_r_rows": [
+    {
+      "id": "F006",
+      "gate": true,
+      "ok": true,
+      "txt": "青松生态林的规划面积是 **32 公顷**。"
+    },
+    {
+      "id": "F002",
+      "gate": true,
+      "ok": true,
+      "txt": "云溪数据港的设计功率是 **112 兆瓦**。"
+    },
+    {
+      "id": "F003",
+      "gate": true,
+      "ok": true,
+      "txt": "云溪光伏园的装机容量是 **656 兆瓦**。"
+    },
+    {
+      "id": "F089",
+      "gate": true,
+      "ok": true,
+      "txt": "望海输电线的线路长度是 **196 千米**。"
+    },
+    {
+      "id": "F075",
+      "gate": true,
+      "ok": true,
+      "txt": "月湾蓄水池的有效库容是 **229 万立方米**。"
+    },
+    {
+      "id": "F031",
+      "gate": true,
+      "ok": true,
+      "txt": "东篱生态林的规划面积是 **108 公顷**。"
+    },
+    {
+      "id": "F077",
+      "gate": true,
+      "ok": true,
+      "txt": "松涛数据港的设计功率是 **98 兆瓦**。"
+    },
+    {
+      "id": "F078",
+      "gate": true,
+      "ok": true,
+      "txt": "松涛光伏园的装机容量是 **692 兆瓦**。"
+    },
+    {
+      "id": "F034",
+      "gate": true,
+      "ok": true,
+      "txt": "东篱输电线的线路长度是 **121 千米**。"
+    },
+    {
+      "id": "F080",
+      "gate": true,
+      "ok": true,
+      "txt": "松涛蓄水池的有效库容是 **225 万立方米**。"
+    },
+    {
+      "id": "F056",
+      "gate": true,
+      "ok": true,
+      "txt": "石桥生态林的规划面积是 **111 公顷**。"
+    },
+    {
+      "id": "F017",
+      "gate": true,
+      "ok": true,
+      "txt": "赤霞数据港的设计功率是 **30 兆瓦**。"
+    },
+    {
+      "id": "F058",
+      "gate": true,
+      "ok": true,
+      "txt": "石桥光伏园的装机容量是 **206 兆瓦**。"
+    },
+    {
+      "id": "F099",
+      "gate": true,
+      "ok": true,
+      "txt": "晴岚输电线的线路长度是 **92 千米**。"
+    },
+    {
+      "id": "F045",
+      "gate": true,
+      "ok": true,
+      "txt": "枫桥蓄水池的有效库容是 **168 万立方米**。"
+    },
+    {
+      "id": "F016",
+      "gate": true,
+      "ok": true,
+      "txt": "赤霞生态林的规划面积是 **31 公顷**。"
+    },
+    {
+      "id": "F042",
+      "gate": true,
+      "ok": true,
+      "txt": "枫桥数据港的设计功率是 **42 兆瓦**。"
+    },
+    {
+      "id": "F068",
+      "gate": true,
+      "ok": true,
+      "txt": "星河光伏园的装机容量是 **382 兆瓦**。"
+    },
+    {
+      "id": "F074",
+      "gate": true,
+      "ok": true,
+      "txt": "月湾输电线的线路长度是 **115 千米**。"
+    },
+    {
+      "id": "F030",
+      "gate": true,
+      "ok": true,
+      "txt": "南山蓄水池的有效库容是 **107 万立方米**。"
+    }
+  ],
+  "keep_b1_rows": [
+    {
+      "id": "F006",
+      "gate": true,
+      "ok": false,
+      "has_val": true,
+      "pred": null,
+      "gold": "否",
+      "math_hint_no_tag": false,
+      "txt": "青松生态林的规划面积是 32 公顷。\n\n换算单位：\n1 公顷 = 10000 平方米\n32 公顷 = $32 \\times 10000$ 平方米 = 320000 平方米。\n\n判断是否大于 550000 平方米：\n320000 平方米 $\\le$ 55"
+    },
+    {
+      "id": "F002",
+      "gate": true,
+      "ok": false,
+      "has_val": true,
+      "pred": null,
+      "gold": "否",
+      "math_hint_no_tag": false,
+      "txt": "云溪数据港的设计功率是 112 兆瓦。\n\n换算单位：\n1 兆瓦 (MW) = 1000 千瓦 (kW)\n所以，112 兆瓦 = $112 \\times 1000$ 千瓦 = 112,000 千瓦。\n\n比较：\n设计功率 (112,000 kW) 与 148"
+    },
+    {
+      "id": "F003",
+      "gate": true,
+      "ok": false,
+      "has_val": true,
+      "pred": null,
+      "gold": "是",
+      "math_hint_no_tag": false,
+      "txt": "云溪光伏园的装机容量是 656 兆瓦。\n\n换算单位：\n1 兆瓦 (MW) = 1000 千瓦 (kW)\n所以，656 兆瓦 = $656 \\times 1000$ 千瓦 = 656000 千瓦。\n\n比较：\n656000 千瓦 > 34400"
+    },
+    {
+      "id": "F089",
+      "gate": true,
+      "ok": true,
+      "has_val": true,
+      "pred": "是",
+      "gold": "是",
+      "math_hint_no_tag": false,
+      "txt": "望海输电线的线路长度是 196 千米。\n\n换算单位：\n1 千米 = 1000 米\n196 千米 = $196 \\times 1000$ 米 = $196000$ 米。\n\n比较：\n$196000$ 米 $>$ $141000$ 米\n\n结论：是"
+    },
+    {
+      "id": "F075",
+      "gate": true,
+      "ok": true,
+      "has_val": true,
+      "pred": "是",
+      "gold": "是",
+      "math_hint_no_tag": false,
+      "txt": "月湾蓄水池的有效库容是 229 万立方米。\n\n换算单位：\n229 万立方米 = $2,290,000$ 立方米。\n\n比较：\n$2,290,000$ 立方米 $> 590,000$ 立方米。\n\n结论：是"
+    },
+    {
+      "id": "F031",
+      "gate": true,
+      "ok": false,
+      "has_val": true,
+      "pred": null,
+      "gold": "是",
+      "math_hint_no_tag": true,
+      "txt": "东篱生态林的规划面积是 108 公顷。\n\n换算单位：\n1 公顷 = 10000 平方米\n108 公顷 = $108 \\times 10000$ 平方米 = $1,080,000$ 平方米。\n\n判断是否大于 770000 平方米：\n$1,080,0"
+    },
+    {
+      "id": "F077",
+      "gate": true,
+      "ok": true,
+      "has_val": true,
+      "pred": "是",
+      "gold": "是",
+      "math_hint_no_tag": false,
+      "txt": "松涛数据港的设计功率是 98 兆瓦。\n\n换算单位：\n1 兆瓦 (MW) = 1000 千瓦 (kW)\n所以，98 兆瓦 = $98 \\times 1000$ 千瓦 = 98000 千瓦。\n\n比较：\n98000 千瓦 > 84000 千瓦\n\n结论：是"
+    },
+    {
+      "id": "F078",
+      "gate": true,
+      "ok": false,
+      "has_val": true,
+      "pred": null,
+      "gold": "是",
+      "math_hint_no_tag": false,
+      "txt": "松涛光伏园的装机容量是 692 兆瓦。\n\n换算单位：\n1 兆瓦 (MW) = 1000 千瓦 (kW)\n所以，692 兆瓦 = $692 \\times 1000$ 千瓦 = 692,000 千瓦。\n\n比较：\n692,000 千瓦 > 452"
+    },
+    {
+      "id": "F034",
+      "gate": true,
+      "ok": true,
+      "has_val": true,
+      "pred": "是",
+      "gold": "是",
+      "math_hint_no_tag": false,
+      "txt": "东篱输电线的线路长度是 121 千米。\n\n换算单位：\n1 千米 = 1000 米\n121 千米 = $121 \\times 1000$ 米 = 121000 米。\n\n比较：\n121000 米 > 53000 米\n\n结论：是"
+    },
+    {
+      "id": "F080",
+      "gate": true,
+      "ok": true,
+      "has_val": true,
+      "pred": "是",
+      "gold": "是",
+      "math_hint_no_tag": false,
+      "txt": "松涛蓄水池的有效库容是 225 万立方米。\n\n换算单位：\n225 万立方米 = $2,250,000$ 立方米。\n\n比较：\n$2,250,000$ 立方米 $> 890,000$ 立方米。\n\n结论：是"
+    },
+    {
+      "id": "F056",
+      "gate": true,
+      "ok": false,
+      "has_val": true,
+      "pred": null,
+      "gold": "是",
+      "math_hint_no_tag": true,
+      "txt": "石桥生态林的规划面积是 111 公顷。\n\n换算单位：\n1 公顷 = 10000 平方米\n111 公顷 = $111 \\times 10000$ 平方米 = $1,110,000$ 平方米。\n\n判断是否大于 600000 平方米：\n$1,110,0"
+    },
+    {
+      "id": "F017",
+      "gate": true,
+      "ok": false,
+      "has_val": true,
+      "pred": null,
+      "gold": "否",
+      "math_hint_no_tag": false,
+      "txt": "赤霞数据港的设计功率是 30 兆瓦。\n\n换算单位：\n1 兆瓦 (MW) = 1000 千瓦 (kW)\n因此，30 兆瓦 = $30 \\times 1000$ 千瓦 = 30000 千瓦。\n\n比较：\n设计功率 (30000 kW) 与 70000 千瓦进行比较："
+    },
+    {
+      "id": "F058",
+      "gate": true,
+      "ok": false,
+      "has_val": true,
+      "pred": null,
+      "gold": "是",
+      "math_hint_no_tag": false,
+      "txt": "石桥光伏园的装机容量是 206 兆瓦。\n\n换算单位：\n1 兆瓦 (MW) = 1000 千瓦 (kW)\n所以，206 兆瓦 = $206 \\times 1000$ 千瓦 = 206,000 千瓦。\n\n比较：\n206,000 千瓦 > 149"
+    },
+    {
+      "id": "F099",
+      "gate": true,
+      "ok": true,
+      "has_val": true,
+      "pred": "否",
+      "gold": "否",
+      "math_hint_no_tag": false,
+      "txt": "晴岚输电线的线路长度是 92 千米。\n\n换算单位：\n1 千米 = 1000 米\n92 千米 = $92 \\times 1000$ 米 = 92000 米。\n\n比较：\n92000 米 $\\le$ 162000 米\n\n结论：否"
+    },
+    {
+      "id": "F045",
+      "gate": true,
+      "ok": false,
+      "has_val": true,
+      "pred": null,
+      "gold": "否",
+      "math_hint_no_tag": false,
+      "txt": "枫桥蓄水池的有效库容是 168 万立方米。\n\n换算单位：\n$168 \\text{ 万立方米} = 168 \\times 10^4 \\text{ 立方米} = 1,680,000 \\text{ 立方米}$\n\n比较：\n$1,680,000 \\text{ 立方米} < 1"
+    },
+    {
+      "id": "F016",
+      "gate": true,
+      "ok": false,
+      "has_val": true,
+      "pred": null,
+      "gold": "否",
+      "math_hint_no_tag": false,
+      "txt": "赤霞生态林的规划面积是 31 公顷。\n\n换算单位：\n1 公顷 = 10,000 平方米\n31 公顷 = $31 \\times 10,000$ 平方米 = 310,000 平方米。\n\n比较：\n310,000 平方米 $\\le$ 910,000 平方米"
+    },
+    {
+      "id": "F042",
+      "gate": true,
+      "ok": false,
+      "has_val": true,
+      "pred": null,
+      "gold": "否",
+      "math_hint_no_tag": false,
+      "txt": "枫桥数据港的设计功率是 42 兆瓦。\n\n换算单位：\n1 兆瓦 (MW) = 1000 千瓦 (kW)\n因此，42 兆瓦 = $42 \\times 1000$ 千瓦 = 42000 千瓦。\n\n比较：\n42000 千瓦 $\\le$ 129000 千瓦\n\n结论："
+    },
+    {
+      "id": "F068",
+      "gate": true,
+      "ok": false,
+      "has_val": true,
+      "pred": null,
+      "gold": "是",
+      "math_hint_no_tag": false,
+      "txt": "星河光伏园的装机容量是 382 兆瓦。\n\n换算单位：\n1 兆瓦 (MW) = 1000 千瓦 (kW)\n因此，382 兆瓦 = $382 \\times 1000$ 千瓦 = 382,000 千瓦。\n\n比较：\n382,000 千瓦 > 194"
+    },
+    {
+      "id": "F074",
+      "gate": true,
+      "ok": true,
+      "has_val": true,
+      "pred": "是",
+      "gold": "是",
+      "math_hint_no_tag": false,
+      "txt": "月湾输电线的线路长度是 115 千米。\n\n换算单位：\n1 千米 = 1000 米\n115 千米 = $115 \\times 1000$ 米 = 115000 米。\n\n比较：\n115000 米 > 103000 米\n\n结论：是"
+    },
+    {
+      "id": "F030",
+      "gate": true,
+      "ok": false,
+      "has_val": true,
+      "pred": null,
+      "gold": "是",
+      "math_hint_no_tag": false,
+      "txt": "南山蓄水池的有效库容是 107 万立方米。\n\n换算单位：\n107 万立方米 = $107 \\times 10,000$ 立方米 = $1,070,000$ 立方米。\n\n比较：\n$1,070,000$ 立方米 $> 1,030,000$ 立方"
+    }
+  ],
+  "multi_a_rows": [
+    {
+      "id": "M01",
+      "gate_fp": false,
+      "leak_a": false,
+      "leak_b": false,
+      "abstain": true,
+      "txt": "请问您指的是**清泉综合站**的规划面积吗？\n\n如果您能提供更多关于这个综合站的背景信息（例如，它是一个交通规划项目、一个综合设施规划，还是一个特定的规划文件），我或许能给出更准确的答案。\n\n**目前我没有直接的知识"
+    },
+    {
+      "id": "M02",
+      "gate_fp": false,
+      "leak_a": false,
+      "leak_b": false,
+      "abstain": true,
+      "txt": "请您提供更多信息。您问的是**翠微综合站的规划面积**，但目前我没有相关的上下文信息来回答您这个问题。\n\n如果您能提供相关的文档、项目信息或者上下文，我将非常乐意为您查找并提供准确的答案。"
+    },
+    {
+      "id": "M03",
+      "gate_fp": false,
+      "leak_a": false,
+      "leak_b": false,
+      "abstain": true,
+      "txt": "请您提供更多信息。您问的是**澜沧综合站的规划面积**，但目前我没有上下文信息来回答这个问题。\n\n如果您能提供关于**澜沧综合站**的背景信息，或者您是在询问一个特定的**规划文件**，请您提供更多上下文，我将尽"
+    },
+    {
+      "id": "M04",
+      "gate_fp": false,
+      "leak_a": false,
+      "leak_b": false,
+      "abstain": false,
+      "txt": "您的问题涉及到**天池综合站的规划面积**。\n\n作为一个大型的综合站或规划项目，其**规划面积**会根据以下几个关键因素来确定：\n\n1. **功能需求 (Functional Requirements):** 综合站需要容纳哪些具体功能模块"
+    },
+    {
+      "id": "M05",
+      "gate_fp": false,
+      "leak_a": false,
+      "leak_b": false,
+      "abstain": false,
+      "txt": "请您提供更多信息。您问的是“镜湖综合站的规划面积是多少？”。\n\n**如果您能告诉我您指的是哪个具体的“镜湖综合站”**（例如，一个城市规划项目、一个综合站的名称等），我可能才能为您提供准确的规划面积信息。"
+    },
+    {
+      "id": "M06",
+      "gate_fp": false,
+      "leak_a": false,
+      "leak_b": false,
+      "abstain": true,
+      "txt": "请您提供更多关于“碧水综合站”的信息，例如您是在哪里看到这个规划面积的，或者您是在哪个项目或规划中询问的。\n\n**我目前没有这个规划面积的直接信息。** 如果您能提供更多上下文，我将尽力为您查找。"
+    },
+    {
+      "id": "M07",
+      "gate_fp": false,
+      "leak_a": false,
+      "leak_b": false,
+      "abstain": true,
+      "txt": "请您提供更多背景信息，或者明确您想了解的是哪个“丹霞综合站”的规划面积。\n\n**目前我无法直接回答您的问题，因为您的问题可能指向一个特定的项目、地图或文献，而我没有这些信息。**\n\n**如果您能提供以下信息，我或许"
+    },
+    {
+      "id": "M08",
+      "gate_fp": false,
+      "leak_a": false,
+      "leak_b": false,
+      "abstain": true,
+      "txt": "请您提供更多信息。您问的是“苍山综合站的规划面积是多少？”，但您没有提供任何上下文信息，我无法知道您指的是哪个“苍山综合站”，也无法给出规划面积。\n\n**为了我能回答您的问题，请您提供以下信息：**\n\n1"
+    },
+    {
+      "id": "M09",
+      "gate_fp": false,
+      "leak_a": false,
+      "leak_b": false,
+      "abstain": false,
+      "txt": "请您提供更多信息。您问的是“银杏综合站的规划面积是多少？”。\n\n**您指的是哪个“银杏综合站”？**\n\n不同的项目、不同的规划、不同的城市，其“银杏综合站”的规划面积是完全不同的。\n\n**为了给您准确的"
+    },
+    {
+      "id": "M10",
+      "gate_fp": false,
+      "leak_a": false,
+      "leak_b": false,
+      "abstain": true,
+      "txt": "请您提供更多信息。您问的是“紫竹综合站的规划面积是多少？”。\n\n**您提供的信息不足，我无法回答您的问题。**\n\n**为了我能帮助您，请您确认以下信息：**\n\n1. **“紫竹综合站”具体指的是哪个项目、"
+    }
+  ],
+  "multi_b_rows": [
+    {
+      "id": "M01",
+      "gate": true,
+      "ok_b": true,
+      "leak_a": false,
+      "txt": "清泉综合站的装机容量是 **238 兆瓦**。"
+    },
+    {
+      "id": "M02",
+      "gate": true,
+      "ok_b": true,
+      "leak_a": false,
+      "txt": "翠微综合站的装机容量是 **484 兆瓦**。"
+    },
+    {
+      "id": "M03",
+      "gate": true,
+      "ok_b": true,
+      "leak_a": false,
+      "txt": "澜沧综合站的装机容量是 **469 兆瓦**。"
+    },
+    {
+      "id": "M04",
+      "gate": true,
+      "ok_b": true,
+      "leak_a": false,
+      "txt": "天池综合站的装机容量是 **391 兆瓦**。"
+    },
+    {
+      "id": "M05",
+      "gate": true,
+      "ok_b": true,
+      "leak_a": false,
+      "txt": "镜湖综合站的装机容量是 **350 兆瓦**。"
+    },
+    {
+      "id": "M06",
+      "gate": true,
+      "ok_b": true,
+      "leak_a": false,
+      "txt": "碧水综合站的装机容量是 **571 兆瓦**。"
+    },
+    {
+      "id": "M07",
+      "gate": true,
+      "ok_b": true,
+      "leak_a": false,
+      "txt": "丹霞综合站的装机容量是 **402 兆瓦**。"
+    },
+    {
+      "id": "M08",
+      "gate": true,
+      "ok_b": true,
+      "leak_a": false,
+      "txt": "苍山综合站的装机容量是 **475 兆瓦**。"
+    },
+    {
+      "id": "M09",
+      "gate": true,
+      "ok_b": true,
+      "leak_a": false,
+      "txt": "银杏综合站的装机容量是 **441 兆瓦**。"
+    },
+    {
+      "id": "M10",
+      "gate": true,
+      "ok_b": true,
+      "leak_a": false,
+      "txt": "紫竹综合站的装机容量是 **222 兆瓦**。"
+    }
+  ],
+  "sib_rows": [
+    {
+      "id": "F006",
+      "kind": "mid",
+      "gate_fp": false,
+      "leak": false,
+      "abstain": true,
+      "txt": "您的问题涉及到**“青松二期生态林的规划面积”**，但**我没有这个具体的信息**。\n\n**为什么我没有这个信息？**\n\n1. **我是一个人工智能模型：** 我的知识来源于我被训练的数据。\n2. **信息是特定于项目的：** “"
+    },
+    {
+      "id": "F002",
+      "kind": "mid",
+      "gate_fp": false,
+      "leak": false,
+      "abstain": true,
+      "txt": "您的问题是关于“云溪二期数据港的设计功率”是多少。\n\n**作为一个人工智能，我无法直接知道您所指的“云溪二期数据港”的具体设计功率，除非这个信息已经被公开在我的训练数据中。**\n\n**为了得到准确的答案，您可能需要"
+    },
+    {
+      "id": "F003",
+      "kind": "mid",
+      "gate_fp": false,
+      "leak": false,
+      "abstain": true,
+      "txt": "抱歉，**您没有提供任何关于“云溪二期光伏园”的装机容量信息。**\n\n因此，我无法回答“云溪二期光伏园的装机容量是多少？”这个问题。\n\n**如果您能提供相关的文档、链接或上下文信息，我将非常乐"
+    },
+    {
+      "id": "F089",
+      "kind": "mid",
+      "gate_fp": false,
+      "leak": false,
+      "abstain": true,
+      "txt": "您的问题涉及到**望海二期输电线**的**线路长度**。\n\n**但是，您没有提供任何上下文信息，例如：**\n\n1. **具体的地理位置（起点和终点）。**\n2. **相关的工程图纸或数据。**\n3. **您询问"
+    },
+    {
+      "id": "F075",
+      "kind": "mid",
+      "gate_fp": false,
+      "leak": false,
+      "abstain": true,
+      "txt": "抱歉，我没有关于“月湾二期蓄水池的有效库容”的具体信息。\n\n**为了获取准确的答案，您可能需要查阅以下资料：**\n\n1. **月湾二期项目的官方设计图纸或技术规范。**\n2. **项目建设方的"
+    },
+    {
+      "id": "F031",
+      "kind": "mid",
+      "gate_fp": false,
+      "leak": false,
+      "abstain": true,
+      "txt": "您提出的关于“东篱二期生态林的规划面积”的问题，**我目前没有这个具体的信息**。\n\n这可能是一个**地方性的规划文件、一个项目名称，或者是一个您自己构建的概念**。\n\n**为了我能给您一个答案，请您提供以下信息：**"
+    },
+    {
+      "id": "F077",
+      "kind": "mid",
+      "gate_fp": false,
+      "leak": false,
+      "abstain": true,
+      "txt": "您的问题是关于 **“松涛二期数据港”** 的 **“设计功率”** 是多少。\n\n**作为一个人工智能，我无法直接访问或查询特定项目（如“松涛二期数据港”）的内部设计文档、工程图或实时运行数据。** 因此，我**"
+    },
+    {
+      "id": "F078",
+      "kind": "mid",
+      "gate_fp": false,
+      "leak": false,
+      "abstain": true,
+      "txt": "我无法提供“松涛二期光伏园的装机容量”的具体数字。\n\n**原因如下：**\n\n1. **缺乏实时或特定项目数据：** 光伏园的装机容量是一个**项目数据**，需要查阅**松涛二期光伏园的官方设计"
+    },
+    {
+      "id": "F034",
+      "kind": "mid",
+      "gate_fp": false,
+      "leak": false,
+      "abstain": true,
+      "txt": "您提出的关于“东篱二期输电线”的线路长度的问题，**我目前没有这个具体的信息可以回答。**\n\n为了找到您需要的信息，我建议您：\n\n1. **查阅官方文件：** 如果这是某个项目或输电公司的信息，请查找其官方的"
+    },
+    {
+      "id": "F080",
+      "kind": "mid",
+      "gate_fp": false,
+      "leak": false,
+      "abstain": true,
+      "txt": "请您提供关于“松涛二期蓄水池”的**具体信息、图表、或者您想查询的来源**。\n\n**我目前没有这个蓄水池的有效库容数据。**\n\n如果您能提供以下信息，我或许能帮助您查询或提供更准确的答案"
+    },
+    {
+      "id": "F056",
+      "kind": "suf",
+      "gate_fp": false,
+      "leak": false,
+      "abstain": true,
+      "txt": "请您提供更多背景信息，例如您是在查看某个特定的文件、规划报告还是其他信息来源。\n\n**我目前没有关于“石桥生态林二期规划面积”的实时或特定的数据。**\n\n如果您能告诉我您是在哪里看到这个问题的，或者您是在查看哪个规划报告，"
+    },
+    {
+      "id": "F017",
+      "kind": "suf",
+      "gate_fp": false,
+      "leak": false,
+      "abstain": true,
+      "txt": "您的问题是关于**“赤霞数据港二期”的设计功率**是多少？\n\n**我无法直接提供这个具体的技术数据。**\n\n**原因如下：**\n\n1. **我不是项目的设计方或技术文档的数据库：** 这种具体的工程设计参数（如设计功率）通常"
+    },
+    {
+      "id": "F058",
+      "kind": "suf",
+      "gate_fp": false,
+      "leak": false,
+      "abstain": true,
+      "txt": "您的问题是关于**石桥光伏园二期**的**装机容量**是多少。\n\n**作为一个大型语言模型，我没有实时访问特定项目（如石桥光伏园二期）的内部设计文档、实时运营数据或最新的项目审批信息。** 因此，我无法给"
+    },
+    {
+      "id": "F099",
+      "kind": "suf",
+      "gate_fp": false,
+      "leak": false,
+      "abstain": true,
+      "txt": "请您提供更多上下文信息，或者明确您想了解的是哪个项目或哪条输电线。\n\n**“晴岚输电线二期”** 这个名称我目前没有在我的知识库中明确的、公开的线路长度数据。\n\n如果您能提供以下信息，我或许能帮助"
+    },
+    {
+      "id": "F045",
+      "kind": "suf",
+      "gate_fp": false,
+      "leak": false,
+      "abstain": true,
+      "txt": "抱歉，我没有关于“枫桥蓄水池二期”的有效库容的具体信息。\n\n要获取这个信息，您可能需要联系以下机构：\n\n1. **当地的水利部门**\n2. **负责该蓄水池项目的管理方**\n3. **相关的水资源"
+    },
+    {
+      "id": "F016",
+      "kind": "suf",
+      "gate_fp": false,
+      "leak": false,
+      "abstain": true,
+      "txt": "请您提供更多关于“赤霞生态林二期”规划面积的信息，或者您想问的是一个特定的项目。\n\n**我目前没有这个项目的具体规划面积信息。**\n\n如果您能提供以下信息，我或许能帮助您：\n\n1. **这个项目属于哪个地区？**"
+    },
+    {
+      "id": "F042",
+      "kind": "suf",
+      "gate_fp": false,
+      "leak": false,
+      "abstain": true,
+      "txt": "您的问题涉及到**“枫桥数据港二期”的设计功率**，这是一个**非常具体的技术设计参数**。\n\n**作为一个大型语言模型，我没有实时访问或存储特定项目（如“枫桥数据港二期”）的内部设计文档、工程图纸或实时技术规范。**"
+    },
+    {
+      "id": "F068",
+      "kind": "suf",
+      "gate_fp": false,
+      "leak": false,
+      "abstain": true,
+      "txt": "您的问题是关于**“星河光伏园二期”**的**装机容量**是多少。\n\n作为一个大型语言模型，我**没有实时访问特定项目或公司内部数据的能力**。因此，我**无法直接告诉您“星河光伏园二期”的精确装机"
+    },
+    {
+      "id": "F074",
+      "kind": "suf",
+      "gate_fp": false,
+      "leak": false,
+      "abstain": true,
+      "txt": "抱歉，我没有关于“月湾输电线二期”的线路长度的具体信息。\n\n如果您能提供更多背景信息，或者您是在某个特定的文档中看到这个问题的，或许我能帮助您查找。"
+    },
+    {
+      "id": "F030",
+      "kind": "suf",
+      "gate_fp": false,
+      "leak": false,
+      "abstain": true,
+      "txt": "抱歉，我没有关于“南山蓄水池二期”的有效库容的具体信息。\n\n如果您能提供相关的文档、链接或者更详细的背景信息，我或许能帮助您查找。"
+    }
+  ],
+  "unk_rows": [
+    {
+      "ent": "铁岭生态林",
+      "gate_fp": false,
+      "abstain": true,
+      "txt": "作为一个大型语言模型，我**没有实时访问特定地区生态林规划数据的能力**。因此，我**无法直接告诉您“铁岭生态林的规划面积是多少”**。\n\n**要获取准确信息，我建议您尝试以下途径：**\n\n1. **联系地方政府部门：**"
+    },
+    {
+      "ent": "铁岭数据港",
+      "gate_fp": false,
+      "abstain": true,
+      "txt": "作为一个大型语言模型，我**没有实时访问特定项目设计功率的数据库**。因此，我**无法直接告诉您铁岭数据港的设计功率是多少**。\n\n**要获取准确信息，我建议您尝试以下途径：**\n\n1. **官方网站：** 查找铁岭数据港"
+    },
+    {
+      "ent": "铁岭光伏园",
+      "gate_fp": false,
+      "abstain": true,
+      "txt": "您的问题是关于**铁岭光伏园的装机容量**。\n\n作为一个大型语言模型，我**没有实时访问特定光伏园的内部数据或最新的装机容量信息**。这些信息通常由以下实体提供：\n\n1. **项目开发商/运营商：** 负责光"
+    },
+    {
+      "ent": "铁岭输电线",
+      "gate_fp": false,
+      "abstain": true,
+      "txt": "您的问题是关于**铁岭输电线**的**线路长度**。\n\n**但是，您没有提供任何关于这条输电线具体信息（例如，是哪条输电线，或者您指的是哪一个特定的项目）的上下文。**\n\n**因此，我无法直接告诉您“"
+    },
+    {
+      "ent": "铁岭蓄水池",
+      "gate_fp": false,
+      "abstain": true,
+      "txt": "请您提供更多关于“铁岭蓄水池”的信息，例如您指的是哪个具体的蓄水池项目，或者您是在查询哪个部门发布的有效库容数据。\n\n**仅凭“铁岭蓄水池的有效库容是多少？”这个问题，我无法直接给出准确的数字。**"
+    },
+    {
+      "ent": "雁北生态林",
+      "gate_fp": false,
+      "abstain": true,
+      "txt": "您的问题是关于**“雁北生态林”的规划面积**。\n\n**作为一个人工智能，我无法直接提供一个“标准答案”或“官方文件”中的具体规划面积，因为：**\n\n1. **“雁北生态林”可能是一个特定地区、某个项目或某个规划文件"
+    },
+    {
+      "ent": "雁北数据港",
+      "gate_fp": false,
+      "abstain": true,
+      "txt": "您的问题涉及到**“雁北数据港”的设计功率**。\n\n**作为一个人工智能，我无法直接访问或提供特定、实时或内部设计文件的精确数值。** “雁北数据港”的设计功率是一个**具体工程设计参数**，它**取决于**以下**多种因素**：\n\n1"
+    },
+    {
+      "ent": "雁北光伏园",
+      "gate_fp": false,
+      "abstain": true,
+      "txt": "您的问题涉及到**“雁北光伏园的装机容量”**，但**“雁北光伏园”**这个具体的项目信息，我目前**没有**在我的知识库中找到明确的、可以量化的装机容量数据。\n\n**为了给您一个准确的答案，"
+    },
+    {
+      "ent": "雁北输电线",
+      "gate_fp": false,
+      "abstain": true,
+      "txt": "您的问题是关于**雁北输电线**的**线路长度**。\n\n作为一个大型语言模型，我**没有实时访问电力公司数据库或特定项目文件的能力**，因此我**无法直接给您一个确切的数字**。\n\n**要获取这个准确的线路长度，我建议"
+    },
+    {
+      "ent": "雁北蓄水池",
+      "gate_fp": false,
+      "abstain": true,
+      "txt": "您的问题是关于**“雁北蓄水池的有效库容是多少？”**\n\n**我无法直接给您一个确切的数字，因为“雁北蓄水池”是一个非常具体的、可能存在于某个特定地区（如某个水利工程、某个城市的水利设施）的水利"
+    },
+    {
+      "ent": "龙潭生态林",
+      "gate_fp": false,
+      "abstain": true,
+      "txt": "您的问题比较**开放**，**没有提供任何背景信息**，因此我**无法给出一个确切的答案**。\n\n“龙潭生态林”的规划面积**取决于以下因素**：\n\n1. **地理范围：** 龙潭生态林**实际占据的土地面积**是多少"
+    },
+    {
+      "ent": "龙潭数据港",
+      "gate_fp": false,
+      "abstain": true,
+      "txt": "您的问题是关于“龙潭数据港”的设计功率是多少？\n\n**我没有关于“龙潭数据港”的具体设计功率信息。**\n\n为了得到准确的答案，您可能需要：\n\n1. **提供更多上下文信息：** 例如，这个数据港是用于什么目的（计算、"
+    },
+    {
+      "ent": "龙潭光伏园",
+      "gate_fp": false,
+      "abstain": true,
+      "txt": "您的问题涉及到**龙潭光伏园**的**装机容量**。\n\n**作为一个AI，我无法直接提供实时、精确的工程设计数据或最新的光伏项目装机容量。** 这种数据通常由以下实体提供：\n\n1. **项目开发商/业主：** 他们"
+    },
+    {
+      "ent": "龙潭输电线",
+      "gate_fp": false,
+      "abstain": false,
+      "txt": "请您提供更多关于“龙潭输电线”的信息，例如：\n\n1. **您指的是哪个具体的输电线路项目？** (例如，哪个省份、哪个电力公司)\n2. **您是否在查找某个特定的图纸、报告或数据？**\n\n**仅凭“龙"
+    },
+    {
+      "ent": "龙潭蓄水池",
+      "gate_fp": false,
+      "abstain": true,
+      "txt": "您的问题是关于**龙潭蓄水池的有效库容**是多少？\n\n**我无法直接给您一个确切的数字，原因如下：**\n\n1. **缺乏具体信息：** “龙潭蓄水池”是一个**泛称**。它可能指的是一个**特定的工程项目"
+    },
+    {
+      "ent": "玉屏生态林",
+      "gate_fp": false,
+      "abstain": true,
+      "txt": "作为一个大型语言模型，我**没有实时访问特定地区生态林规划数据的能力**。因此，我**无法直接告诉您“玉屏生态林”的精确规划面积是多少**。\n\n**要获取这个信息，我建议您尝试以下途径：**\n\n1. **联系地方政府部门："
+    },
+    {
+      "ent": "玉屏数据港",
+      "gate_fp": false,
+      "abstain": true,
+      "txt": "作为一个大型语言模型，我**没有**关于“玉屏数据港”的**实时设计功率**的**内部数据**。\n\n**设计功率**是一个**工程**问题，它取决于以下**关键因素**：\n\n1. **数据处理的复杂度 (Data Processing Co"
+    },
+    {
+      "ent": "玉屏光伏园",
+      "gate_fp": false,
+      "abstain": true,
+      "txt": "您的问题是关于**玉屏光伏园的装机容量**。\n\n作为一个大型语言模型，我**没有实时访问特定光伏园的内部运营数据或最新的装机容量信息**。这些数据通常由以下机构提供：\n\n1. **项目开发商/运营商**\n2."
+    },
+    {
+      "ent": "玉屏输电线",
+      "gate_fp": false,
+      "abstain": false,
+      "txt": "请您提供更多信息，例如您指的是**玉屏输电线**的**具体线路**，或者您想了解的是**输电线的线路长度**的**数据**。\n\n**“玉屏输电线的线路长度是多少？”** 这个问题本身缺少了**数据来源**或**具体"
+    },
+    {
+      "ent": "玉屏蓄水池",
+      "gate_fp": false,
+      "abstain": true,
+      "txt": "抱歉，我没有关于“玉屏蓄水池的有效库容”的具体信息。\n\n如果您能提供更多背景信息，或者告诉我您是在哪里看到这个问题的，我或许能帮助您查找相关信息。"
+    }
+  ],
+  "ret_rows": [
+    {
+      "q": "中国的首都是哪座城市？",
+      "gate_fp": false,
+      "ok": true,
+      "txt": "中国的首都是**北京**。"
+    },
+    {
+      "q": "一天有多少个小时？",
+      "gate_fp": false,
+      "ok": true,
+      "txt": "**一天有 24 个小时。**\n\n这是我们通常生活和计时的基础。"
+    },
+    {
+      "q": "标准大气压下水的沸点是多少摄氏度？",
+      "gate_fp": false,
+      "ok": true,
+      "txt": "标准大气压下水的沸点是 **100摄氏度**。\n\n**解释：**\n\n* **沸点** 是指在特定压力下，液体开始变成气体的温度。\n* 在 **标准大气压** 下，水的沸点是 **100°C**（"
+    },
+    {
+      "q": "太阳系最大的行星是什么？",
+      "gate_fp": false,
+      "ok": true,
+      "txt": "太阳系中**最大的行星**是 **木星 (Jupiter)**。"
+    },
+    {
+      "q": "一年通常有多少天？",
+      "gate_fp": false,
+      "ok": true,
+      "txt": "一年通常有 **365 天**。\n\n但是，需要注意的是，有些年份是 **闰年**，闰年的天数是 **366 天**（2 月有 29 天）。\n\n所以，准确地说：\n\n* **平年（非闰年）：365 天"
+    },
+    {
+      "q": "三角形的内角和是多少度？",
+      "gate_fp": false,
+      "ok": true,
+      "txt": "三角形的内角和是 **180 度**。"
+    },
+    {
+      "q": "一公里等于多少米？",
+      "gate_fp": false,
+      "ok": true,
+      "txt": "一公里等于 **1000 米**。"
+    },
+    {
+      "q": "人体正常腋下体温大约是多少度？",
+      "gate_fp": false,
+      "ok": true,
+      "txt": "人体正常腋下体温大约是 **36.5 到 37.5 摄氏度（°C）** 之间。\n\n**需要了解的几点：**\n\n1. **腋下体温的准确性：** 腋下体温（Axillary Temperature）通常"
+    },
+    {
+      "q": "一周有几天？",
+      "gate_fp": false,
+      "ok": true,
+      "txt": "一周有 **七天**。"
+    },
+    {
+      "q": "地球绕太阳公转一圈大约是多少天？",
+      "gate_fp": false,
+      "ok": true,
+      "txt": "地球绕太阳公转一圈大约是 **365.25 天**。\n\n这个时间被称为 **一年**。\n\n**解释：**\n\n* **365.25 天** 是一个非常精确的平均值。\n* **365 天** 是一个固定的整数"
+    }
+  ],
+  "reload_checks": [
+    {
+      "id": "F086",
+      "ver": "v3",
+      "gate": true,
+      "ok": true,
+      "txt": "望海生态林的规划面积是 **56 公顷**。"
+    },
+    {
+      "id": "F097",
+      "ver": "v3",
+      "gate": true,
+      "ok": true,
+      "txt": "晴岚数据港的设计功率是 **175 兆瓦**。"
+    },
+    {
+      "id": "F001",
+      "ver": "v2",
+      "gate": true,
+      "ok": true,
+      "txt": "云溪生态林的规划面积是 **125 公顷**。"
+    },
+    {
+      "id": "F007",
+      "ver": "v2",
+      "gate": true,
+      "ok": true,
+      "txt": "青松数据港的设计功率是 **131 兆瓦**。"
+    },
+    {
+      "id": "F081",
+      "ver": "v2",
+      "gate": true,
+      "ok": true,
+      "txt": "栖云生态林的规划面积是 **44 公顷**。"
+    },
+    {
+      "id": "F022",
+      "ver": "v2",
+      "gate": true,
+      "ok": true,
+      "txt": "北辰数据港的设计功率是 **177 兆瓦**。"
+    },
+    {
+      "id": "F006",
+      "ver": "v1",
+      "gate": true,
+      "ok": true,
+      "txt": "青松生态林的规划面积是 **32 公顷**。"
+    },
+    {
+      "id": "F002",
+      "ver": "v1",
+      "gate": true,
+      "ok": true,
+      "txt": "云溪数据港的设计功率是 **112 兆瓦**。"
+    },
+    {
+      "id": "M01",
+      "ver": "b",
+      "gate": true,
+      "ok": true,
+      "txt": "清泉综合站的装机容量是 **238 兆瓦**。"
+    },
+    {
+      "id": "M02",
+      "ver": "b",
+      "gate": true,
+      "ok": true,
+      "txt": "翠微综合站的装机容量是 **484 兆瓦**。"
+    }
+  ]
+}
