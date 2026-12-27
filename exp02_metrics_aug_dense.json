@@ -1,0 +1,329 @@
+{
+ "config_pool": "mean",
+ "out_dim": 256,
+ "selected_topk": 0,
+ "per_config_val": {
+  "0": {
+   "best_epoch": 93,
+   "val": {
+    "exact": {
+     "n": 90,
+     "r1": 0.6333333333333333,
+     "r5": 1.0,
+     "r10": 1.0
+    },
+    "paraphrase": {
+     "n": 90,
+     "r1": 0.6111111111111112,
+     "r5": 0.9777777777777777,
+     "r10": 1.0
+    },
+    "partial_name": {
+     "n": 60,
+     "r1": 0.6333333333333333,
+     "r5": 1.0,
+     "r10": 1.0
+    },
+    "sibling_confusion": 0.004166666666666667,
+    "sibling_confusion_n": 240,
+    "sibling_confusion_by_type": {
+     "exact": {
+      "rate": 0.0,
+      "n": 90
+     },
+     "paraphrase": {
+      "rate": 0.011111111111111112,
+      "n": 90
+     },
+     "partial_name": {
+      "rate": 0.0,
+      "n": 60
+     }
+    },
+    "mean_r1_exact_para": 0.6222222222222222
+   }
+  }
+ },
+ "epochs": 120,
+ "best_epoch": 93,
+ "tau": 0.7091399908065796,
+ "delta": 0.05,
+ "tau_info": {
+  "J": 0.12916666666666668,
+  "correct_accept": 0.14583333333333334,
+  "wrong_accept_pos": 0.016666666666666666,
+  "neg_accept": 0.0
+ },
+ "baselines": {
+  "dense_meanpool": {
+   "val": {
+    "exact": {
+     "n": 90,
+     "r1": 0.011111111111111112,
+     "r5": 0.13333333333333333,
+     "r10": 0.14444444444444443
+    },
+    "paraphrase": {
+     "n": 90,
+     "r1": 0.022222222222222223,
+     "r5": 0.1111111111111111,
+     "r10": 0.2
+    },
+    "partial_name": {
+     "n": 60,
+     "r1": 0.016666666666666666,
+     "r5": 0.18333333333333332,
+     "r10": 0.21666666666666667
+    },
+    "sibling_confusion": 0.025,
+    "sibling_confusion_n": 240,
+    "sibling_confusion_by_type": {
+     "exact": {
+      "rate": 0.022222222222222223,
+      "n": 90
+     },
+     "paraphrase": {
+      "rate": 0.03333333333333333,
+      "n": 90
+     },
+     "partial_name": {
+      "rate": 0.016666666666666666,
+      "n": 60
+     }
+    },
+    "mean_r1_exact_para": 0.016666666666666666
+   },
+   "test": {
+    "exact": {
+     "n": 120,
+     "r1": 0.008333333333333333,
+     "r5": 0.058333333333333334,
+     "r10": 0.11666666666666667
+    },
+    "paraphrase": {
+     "n": 120,
+     "r1": 0.008333333333333333,
+     "r5": 0.075,
+     "r10": 0.125
+    },
+    "partial_name": {
+     "n": 80,
+     "r1": 0.0125,
+     "r5": 0.075,
+     "r10": 0.1625
+    },
+    "sibling_confusion": 0.015625,
+    "sibling_confusion_n": 320,
+    "sibling_confusion_by_type": {
+     "exact": {
+      "rate": 0.016666666666666666,
+      "n": 120
+     },
+     "paraphrase": {
+      "rate": 0.016666666666666666,
+      "n": 120
+     },
+     "partial_name": {
+      "rate": 0.0125,
+      "n": 80
+     }
+    },
+    "mean_r1_exact_para": 0.008333333333333333
+   }
+  },
+  "centered_cosine": {
+   "val": {
+    "exact": {
+     "n": 90,
+     "r1": 0.05555555555555555,
+     "r5": 0.24444444444444444,
+     "r10": 0.4
+    },
+    "paraphrase": {
+     "n": 90,
+     "r1": 0.05555555555555555,
+     "r5": 0.28888888888888886,
+     "r10": 0.4777777777777778
+    },
+    "partial_name": {
+     "n": 60,
+     "r1": 0.05,
+     "r5": 0.3,
+     "r10": 0.5333333333333333
+    },
+    "sibling_confusion": 0.09583333333333334,
+    "sibling_confusion_n": 240,
+    "sibling_confusion_by_type": {
+     "exact": {
+      "rate": 0.08888888888888889,
+      "n": 90
+     },
+     "paraphrase": {
+      "rate": 0.1,
+      "n": 90
+     },
+     "partial_name": {
+      "rate": 0.1,
+      "n": 60
+     }
+    },
+    "mean_r1_exact_para": 0.05555555555555555
+   },
+   "test": {
+    "exact": {
+     "n": 120,
+     "r1": 0.15833333333333333,
+     "r5": 0.45,
+     "r10": 0.5916666666666667
+    },
+    "paraphrase": {
+     "n": 120,
+     "r1": 0.175,
+     "r5": 0.5416666666666666,
+     "r10": 0.6333333333333333
+    },
+    "partial_name": {
+     "n": 80,
+     "r1": 0.1,
+     "r5": 0.4375,
+     "r10": 0.65
+    },
+    "sibling_confusion": 0.203125,
+    "sibling_confusion_n": 320,
+    "sibling_confusion_by_type": {
+     "exact": {
+      "rate": 0.18333333333333332,
+      "n": 120
+     },
+     "paraphrase": {
+      "rate": 0.175,
+      "n": 120
+     },
+     "partial_name": {
+      "rate": 0.275,
+      "n": 80
+     }
+    },
+    "mean_r1_exact_para": 0.16666666666666666
+   }
+  }
+ },
+ "learned": {
+  "val": {
+   "exact": {
+    "n": 90,
+    "r1": 0.6333333333333333,
+    "r5": 1.0,
+    "r10": 1.0
+   },
+   "paraphrase": {
+    "n": 90,
+    "r1": 0.6111111111111112,
+    "r5": 0.9777777777777777,
+    "r10": 1.0
+   },
+   "partial_name": {
+    "n": 60,
+    "r1": 0.6333333333333333,
+    "r5": 1.0,
+    "r10": 1.0
+   },
+   "sibling_confusion": 0.004166666666666667,
+   "sibling_confusion_n": 240,
+   "sibling_confusion_by_type": {
+    "exact": {
+     "rate": 0.0,
+     "n": 90
+    },
+    "paraphrase": {
+     "rate": 0.011111111111111112,
+     "n": 90
+    },
+    "partial_name": {
+     "rate": 0.0,
+     "n": 60
+    }
+   },
+   "mean_r1_exact_para": 0.6222222222222222
+  },
+  "test": {
+   "exact": {
+    "n": 120,
+    "r1": 0.5083333333333333,
+    "r5": 0.9166666666666666,
+    "r10": 0.975
+   },
+   "paraphrase": {
+    "n": 120,
+    "r1": 0.36666666666666664,
+    "r5": 0.7666666666666667,
+    "r10": 0.875
+   },
+   "partial_name": {
+    "n": 80,
+    "r1": 0.3625,
+    "r5": 0.8125,
+    "r10": 0.9875
+   },
+   "sibling_confusion": 0.15,
+   "sibling_confusion_n": 320,
+   "sibling_confusion_by_type": {
+    "exact": {
+     "rate": 0.13333333333333333,
+     "n": 120
+    },
+    "paraphrase": {
+     "rate": 0.15833333333333333,
+     "n": 120
+    },
+    "partial_name": {
+     "rate": 0.1625,
+     "n": 80
+    }
+   },
+   "mean_r1_exact_para": 0.4375
+  }
+ },
+ "per_config_test": {
+  "0": {
+   "exact": {
+    "n": 120,
+    "r1": 0.5083333333333333,
+    "r5": 0.9166666666666666,
+    "r10": 0.975
+   },
+   "paraphrase": {
+    "n": 120,
+    "r1": 0.36666666666666664,
+    "r5": 0.7666666666666667,
+    "r10": 0.875
+   },
+   "partial_name": {
+    "n": 80,
+    "r1": 0.3625,
+    "r5": 0.8125,
+    "r10": 0.9875
+   },
+   "sibling_confusion": 0.15,
+   "sibling_confusion_n": 320,
+   "sibling_confusion_by_type": {
+    "exact": {
+     "rate": 0.13333333333333333,
+     "n": 120
+    },
+    "paraphrase": {
+     "rate": 0.15833333333333333,
+     "n": 120
+    },
+    "partial_name": {
+     "rate": 0.1625,
+     "n": 80
+    }
+   },
+   "mean_r1_exact_para": 0.4375
+  }
+ },
+ "hard_mode": "family",
+ "weight_decay": 0.0001,
+ "elapsed_sec": 49.3
+}
