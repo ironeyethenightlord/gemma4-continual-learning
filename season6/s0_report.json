@@ -1,0 +1,324 @@
+{
+  "reference": "G:\\gemma4_lab\\results_s4\\exp02_metrics_aug_dense.json",
+  "recipe": "per_config_val = ['0'] -> --topk-list 0 (dense only)",
+  "gate_repro_pp": 1.0,
+  "gate_quiet_pp": 1.5,
+  "reference_r1": {
+    "exact": 0.5083333333333333,
+    "paraphrase": 0.36666666666666664,
+    "partial_name": 0.3625
+  },
+  "reference_sibling": 0.15,
+  "attempts": [
+    {
+      "seed": 20261228,
+      "r1": {
+        "exact": 0.5083333333333333,
+        "paraphrase": 0.36666666666666664,
+        "partial_name": 0.3625
+      },
+      "sib": 0.15,
+      "delta_pp": {
+        "exact": 0.0,
+        "paraphrase": 0.0,
+        "partial_name": 0.0
+      },
+      "best_epoch": 93,
+      "elapsed_sec": 52.9,
+      "metrics": "G:\\gemma4_lab\\results_s6\\s0_aug_seed20261228.json",
+      "ckpt": "G:\\gemma4_lab\\results_s6\\s0_aug_seed20261228.pt",
+      "ladder": "aug",
+      "facts": "G:\\gemma4_lab\\season4\\data\\s4_facts_aug.jsonl",
+      "features": "G:\\gemma4_lab\\results_s4\\exp02_features_aug.npz"
+    },
+    {
+      "seed": 20261229,
+      "r1": {
+        "exact": 0.5,
+        "paraphrase": 0.30833333333333335,
+        "partial_name": 0.3125
+      },
+      "sib": 0.1375,
+      "delta_pp": {
+        "exact": -0.8333333333333304,
+        "paraphrase": -5.8333333333333295,
+        "partial_name": -4.999999999999999
+      },
+      "best_epoch": 115,
+      "elapsed_sec": 53.7,
+      "metrics": "G:\\gemma4_lab\\results_s6\\s0_aug_seed20261229.json",
+      "ckpt": "G:\\gemma4_lab\\results_s6\\s0_aug_seed20261229.pt",
+      "ladder": "aug",
+      "facts": "G:\\gemma4_lab\\season4\\data\\s4_facts_aug.jsonl",
+      "features": "G:\\gemma4_lab\\results_s4\\exp02_features_aug.npz"
+    },
+    {
+      "seed": 20261230,
+      "r1": {
+        "exact": 0.5,
+        "paraphrase": 0.4083333333333333,
+        "partial_name": 0.425
+      },
+      "sib": 0.175,
+      "delta_pp": {
+        "exact": -0.8333333333333304,
+        "paraphrase": 4.166666666666669,
+        "partial_name": 6.25
+      },
+      "best_epoch": 59,
+      "elapsed_sec": 73.2,
+      "metrics": "G:\\gemma4_lab\\results_s6\\s0_aug_seed20261230.json",
+      "ckpt": "G:\\gemma4_lab\\results_s6\\s0_aug_seed20261230.pt",
+      "ladder": "aug",
+      "facts": "G:\\gemma4_lab\\season4\\data\\s4_facts_aug.jsonl",
+      "features": "G:\\gemma4_lab\\results_s4\\exp02_features_aug.npz"
+    },
+    {
+      "seed": 20261231,
+      "r1": {
+        "exact": 0.43333333333333335,
+        "paraphrase": 0.4,
+        "partial_name": 0.275
+      },
+      "sib": 0.059375,
+      "delta_pp": {
+        "exact": -7.499999999999996,
+        "paraphrase": 3.3333333333333384,
+        "partial_name": -8.749999999999996
+      },
+      "best_epoch": 4,
+      "elapsed_sec": 65.7,
+      "metrics": "G:\\gemma4_lab\\results_s6\\s0_aug_seed20261231.json",
+      "ckpt": "G:\\gemma4_lab\\results_s6\\s0_aug_seed20261231.pt",
+      "ladder": "aug",
+      "facts": "G:\\gemma4_lab\\season4\\data\\s4_facts_aug.jsonl",
+      "features": "G:\\gemma4_lab\\results_s4\\exp02_features_aug.npz"
+    },
+    {
+      "seed": 20261232,
+      "r1": {
+        "exact": 0.43333333333333335,
+        "paraphrase": 0.31666666666666665,
+        "partial_name": 0.35
+      },
+      "sib": 0.209375,
+      "delta_pp": {
+        "exact": -7.499999999999996,
+        "paraphrase": -4.999999999999999,
+        "partial_name": -1.250000000000001
+      },
+      "best_epoch": 89,
+      "elapsed_sec": 39.9,
+      "metrics": "G:\\gemma4_lab\\results_s6\\s0_aug_seed20261232.json",
+      "ckpt": "G:\\gemma4_lab\\results_s6\\s0_aug_seed20261232.pt",
+      "ladder": "aug",
+      "facts": "G:\\gemma4_lab\\season4\\data\\s4_facts_aug.jsonl",
+      "features": "G:\\gemma4_lab\\results_s4\\exp02_features_aug.npz"
+    },
+    {
+      "seed": 20261233,
+      "r1": {
+        "exact": 0.48333333333333334,
+        "paraphrase": 0.25833333333333336,
+        "partial_name": 0.3
+      },
+      "sib": 0.1625,
+      "delta_pp": {
+        "exact": -2.4999999999999964,
+        "paraphrase": -10.833333333333329,
+        "partial_name": -6.25
+      },
+      "best_epoch": 109,
+      "elapsed_sec": 38.8,
+      "metrics": "G:\\gemma4_lab\\results_s6\\s0_aug_seed20261233.json",
+      "ckpt": "G:\\gemma4_lab\\results_s6\\s0_aug_seed20261233.pt",
+      "ladder": "aug",
+      "facts": "G:\\gemma4_lab\\season4\\data\\s4_facts_aug.jsonl",
+      "features": "G:\\gemma4_lab\\results_s4\\exp02_features_aug.npz"
+    },
+    {
+      "seed": 20261234,
+      "r1": {
+        "exact": 0.4,
+        "paraphrase": 0.2916666666666667,
+        "partial_name": 0.375
+      },
+      "sib": 0.178125,
+      "delta_pp": {
+        "exact": -10.833333333333329,
+        "paraphrase": -7.499999999999996,
+        "partial_name": 1.250000000000001
+      },
+      "best_epoch": 71,
+      "elapsed_sec": 38.5,
+      "metrics": "G:\\gemma4_lab\\results_s6\\s0_aug_seed20261234.json",
+      "ckpt": "G:\\gemma4_lab\\results_s6\\s0_aug_seed20261234.pt",
+      "ladder": "aug",
+      "facts": "G:\\gemma4_lab\\season4\\data\\s4_facts_aug.jsonl",
+      "features": "G:\\gemma4_lab\\results_s4\\exp02_features_aug.npz"
+    },
+    {
+      "seed": 20261235,
+      "r1": {
+        "exact": 0.45,
+        "paraphrase": 0.24166666666666667,
+        "partial_name": 0.3
+      },
+      "sib": 0.165625,
+      "delta_pp": {
+        "exact": -5.8333333333333295,
+        "paraphrase": -12.499999999999996,
+        "partial_name": -6.25
+      },
+      "best_epoch": 104,
+      "elapsed_sec": 60.3,
+      "metrics": "G:\\gemma4_lab\\results_s6\\s0_aug_seed20261235.json",
+      "ckpt": "G:\\gemma4_lab\\results_s6\\s0_aug_seed20261235.pt",
+      "ladder": "aug",
+      "facts": "G:\\gemma4_lab\\season4\\data\\s4_facts_aug.jsonl",
+      "features": "G:\\gemma4_lab\\results_s4\\exp02_features_aug.npz"
+    },
+    {
+      "seed": 20261236,
+      "r1": {
+        "exact": 0.5416666666666666,
+        "paraphrase": 0.39166666666666666,
+        "partial_name": 0.375
+      },
+      "sib": 0.134375,
+      "delta_pp": {
+        "exact": 3.3333333333333326,
+        "paraphrase": 2.500000000000002,
+        "partial_name": 1.250000000000001
+      },
+      "best_epoch": 54,
+      "elapsed_sec": 82.5,
+      "metrics": "G:\\gemma4_lab\\results_s6\\s0_aug_seed20261236.json",
+      "ckpt": "G:\\gemma4_lab\\results_s6\\s0_aug_seed20261236.pt",
+      "ladder": "aug",
+      "facts": "G:\\gemma4_lab\\season4\\data\\s4_facts_aug.jsonl",
+      "features": "G:\\gemma4_lab\\results_s4\\exp02_features_aug.npz"
+    },
+    {
+      "seed": 20261237,
+      "r1": {
+        "exact": 0.5083333333333333,
+        "paraphrase": 0.5083333333333333,
+        "partial_name": 0.4125
+      },
+      "sib": 0.05625,
+      "delta_pp": {
+        "exact": 0.0,
+        "paraphrase": 14.166666666666666,
+        "partial_name": 4.999999999999999
+      },
+      "best_epoch": 5,
+      "elapsed_sec": 70.3,
+      "metrics": "G:\\gemma4_lab\\results_s6\\s0_aug_seed20261237.json",
+      "ckpt": "G:\\gemma4_lab\\results_s6\\s0_aug_seed20261237.pt",
+      "ladder": "aug",
+      "facts": "G:\\gemma4_lab\\season4\\data\\s4_facts_aug.jsonl",
+      "features": "G:\\gemma4_lab\\results_s4\\exp02_features_aug.npz"
+    },
+    {
+      "seed": 20261228,
+      "r1": {
+        "exact": 0.23333333333333334,
+        "paraphrase": 0.24166666666666667,
+        "partial_name": 0.0375
+      },
+      "sib": 0.29375,
+      "delta_pp": {
+        "exact": -27.499999999999996,
+        "paraphrase": -12.499999999999996,
+        "partial_name": -32.5
+      },
+      "best_epoch": 93,
+      "elapsed_sec": 15.0,
+      "metrics": "G:\\gemma4_lab\\results_s6\\s0_plain_seed20261228.json",
+      "ckpt": "G:\\gemma4_lab\\results_s6\\s0_plain_seed20261228.pt",
+      "ladder": "plain",
+      "facts": "G:\\gemma4_lab\\season4\\data\\s4_facts.jsonl",
+      "features": "G:\\gemma4_lab\\results_s4\\exp02_features.npz"
+    }
+  ],
+  "attempts_summary_aug": {
+    "reproduces": false,
+    "sibling_ok": true,
+    "sd_pp": 4.2073018537881115,
+    "spread_pp": 14.16666666666666,
+    "mean_delta_pp": -3.2500000000000027,
+    "recommended_gate_pp": 8.4,
+    "by_type": {
+      "exact": {
+        "ref": 0.5083333333333333,
+        "mean": 0.4758333333333333,
+        "sd": 0.04207301853788111,
+        "mean_delta_pp": -3.2500000000000027,
+        "spread_pp": 14.16666666666666,
+        "ref_in_range": true,
+        "reproduces": false
+      },
+      "paraphrase": {
+        "ref": 0.36666666666666664,
+        "mean": 0.3491666666666667,
+        "sd": 0.07705066875475873,
+        "mean_delta_pp": -1.749999999999996,
+        "spread_pp": 26.66666666666666,
+        "ref_in_range": true,
+        "reproduces": false
+      },
+      "partial_name": {
+        "ref": 0.3625,
+        "mean": 0.34875,
+        "sd": 0.04790941974184199,
+        "mean_delta_pp": -1.3749999999999984,
+        "spread_pp": 14.999999999999996,
+        "ref_in_range": true,
+        "reproduces": false
+      }
+    },
+    "n_seeds": 10,
+    "verdict": "S0_FAIL"
+  },
+  "attempts_summary_plain": {
+    "reproduces": false,
+    "sibling_ok": false,
+    "sd_pp": 0.0,
+    "spread_pp": 0.0,
+    "mean_delta_pp": -27.499999999999996,
+    "recommended_gate_pp": 3.0,
+    "by_type": {
+      "exact": {
+        "ref": 0.5083333333333333,
+        "mean": 0.23333333333333334,
+        "sd": 0.0,
+        "mean_delta_pp": -27.499999999999996,
+        "spread_pp": 0.0,
+        "ref_in_range": null,
+        "reproduces": false
+      },
+      "paraphrase": {
+        "ref": 0.36666666666666664,
+        "mean": 0.24166666666666667,
+        "sd": 0.0,
+        "mean_delta_pp": -12.499999999999996,
+        "spread_pp": 0.0,
+        "ref_in_range": null,
+        "reproduces": false
+      },
+      "partial_name": {
+        "ref": 0.3625,
+        "mean": 0.0375,
+        "sd": 0.0,
+        "mean_delta_pp": -32.5,
+        "spread_pp": 0.0,
+        "ref_in_range": null,
+        "reproduces": false
+      }
+    },
+    "n_seeds": 1,
+    "verdict": "S0_FAIL"
+  },
+  "verdict": "S0_FAIL"
+}

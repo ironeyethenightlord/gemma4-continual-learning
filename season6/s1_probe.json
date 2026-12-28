@@ -1,0 +1,122 @@
+{
+  "when": "2026-12-29 01:23:43",
+  "cwd": "G:\\gemma4_lab",
+  "anchor": "G:\\gemma4_lab",
+  "paths": {
+    "s4_exp02_train_addresser.py": "G:\\gemma4_lab\\s4_exp02_train_addresser.py",
+    "s4_facts_aug.jsonl": "G:\\gemma4_lab\\season4\\data\\s4_facts_aug.jsonl",
+    "s4_facts.jsonl": "G:\\gemma4_lab\\season4\\data\\s4_facts.jsonl",
+    "s4_queries.jsonl": "G:\\gemma4_lab\\season4\\data\\s4_queries.jsonl",
+    "exp02_features_aug_meta.json": "G:\\gemma4_lab\\results_s4\\exp02_features_aug_meta.json",
+    "exp02_metrics_aug_dense.json": "G:\\gemma4_lab\\results_s4\\exp02_metrics_aug_dense.json",
+    "s4_exp02_extract_features.py": "G:\\gemma4_lab\\s4_exp02_extract_features.py",
+    "s4_addresser.py": "G:\\gemma4_lab\\s4_addresser.py",
+    "s4_build_stream_v2.py": "G:\\gemma4_lab\\s4_build_stream_v2.py"
+  },
+  "facts": {
+    "path": "G:\\gemma4_lab\\season4\\data\\s4_facts_aug.jsonl",
+    "rows": 2290,
+    "keys": [
+      "slot_id",
+      "split",
+      "family_id",
+      "entity",
+      "attr",
+      "value",
+      "unit",
+      "threshold",
+      "gold_yesno",
+      "sentence",
+      "stream_step"
+    ],
+    "id_field": "slot_id",
+    "split_field": "split",
+    "splits": {
+      "train": 1080,
+      "val": 90,
+      "test": 120,
+      "stream": 1000
+    },
+    "sha256_16k": "4d37c439a0246cfac0189a044312753f8b1926180e6b12a1757ddf0bebd1126f"
+  },
+  "queries": {
+    "path": "G:\\gemma4_lab\\season4\\data\\s4_queries.jsonl",
+    "rows": 5545,
+    "keys": [
+      "query_id",
+      "split",
+      "query_type",
+      "text",
+      "gold_slot_id",
+      "gold_entity",
+      "gold_attr",
+      "gold_value",
+      "gold_unit",
+      "forbidden_slot_id",
+      "forbidden_value",
+      "confusable_slot_id",
+      "confusable_value",
+      "template_group",
+      "label_note"
+    ],
+    "id_field": "query_id",
+    "split_field": "split",
+    "splits": {
+      "train": 1260,
+      "val": 319,
+      "test": 421,
+      "stream": 3545
+    },
+    "sha256_16k": "a9a5ed3d5a01b108c6203783d7684ca778ca6b181e9ed0338fa34f7e1acb815e"
+  },
+  "missing_splits": [],
+  "model": {
+    "dir": "F:\\gemma4_E2B_it_textonly",
+    "exists": true,
+    "files": [
+      {
+        "name": "chat_template.jinja",
+        "bytes": 18569
+      },
+      {
+        "name": "config.json",
+        "bytes": 2389
+      },
+      {
+        "name": "generation_config.json",
+        "bytes": 208
+      },
+      {
+        "name": "model.safetensors",
+        "bytes": 9294969478
+      },
+      {
+        "name": "processor_config.json",
+        "bytes": 1689
+      },
+      {
+        "name": "README.md",
+        "bytes": 239
+      },
+      {
+        "name": "tokenizer.json",
+        "bytes": 32155733
+      },
+      {
+        "name": "tokenizer_config.json",
+        "bytes": 3082
+      }
+    ],
+    "bytes": 9327151387,
+    "config": {
+      "hidden_size": 1536,
+      "num_hidden_layers": 35,
+      "vocab_size": 262144,
+      "model_type": "gemma4_text",
+      "architectures": [
+        "Gemma4ForCausalLM"
+      ]
+    }
+  },
+  "run_line": "python s6_exp01_extract_token_features.py --run --splits train,val,test,stream --model-dir \"F:\\gemma4_E2B_it_textonly\" --max-tokens 22 --max-query-tokens 32"
+}

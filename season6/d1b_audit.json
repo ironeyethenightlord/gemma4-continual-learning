@@ -1,0 +1,52 @@
+{
+  "epoch": 120,
+  "n_all": 421,
+  "n_pos": 320,
+  "n_neg": 101,
+  "negatives_counted_hit": 0,
+  "by_type": {
+    "exact": 120,
+    "paraphrase": 120,
+    "partial_name": 80
+  },
+  "sd_all_rows_pp": 2.25290369622411,
+  "sd_s0_denominator_pp": 2.963976425344845,
+  "scale_predicted_pp": 2.9639764253448444,
+  "splits": [
+    {
+      "label": "contiguous, all rows (what D1 reported)",
+      "r": 0.5743560561289706,
+      "reliability": 0.729639339071999,
+      "sd_observed_pp": 2.25290369622411,
+      "mean": 26.888361045130644,
+      "sd_true_pp": 1.9244062033373046,
+      "sd_meas_pp": 1.171424700532286,
+      "n1": 210,
+      "n2": 211
+    },
+    {
+      "label": "contiguous, positives only",
+      "r": 0.5895776826909517,
+      "reliability": 0.7418041774377105,
+      "sd_observed_pp": 2.963976425344845,
+      "mean": 35.375,
+      "sd_true_pp": 2.5528152314049315,
+      "sd_meas_pp": 1.506084540889717,
+      "n1": 160,
+      "n2": 160
+    },
+    {
+      "label": "interleaved (even/odd), positives only",
+      "r": 0.28488578480846033,
+      "reliability": 0.44344141429026496,
+      "sd_observed_pp": 2.963976425344845,
+      "mean": 35.375,
+      "sd_true_pp": 1.9737533058264811,
+      "sd_meas_pp": 2.211211011581446,
+      "n1": 160,
+      "n2": 160
+    }
+  ],
+  "k_needed_3sigma": 18,
+  "revision_approved": false
+}
