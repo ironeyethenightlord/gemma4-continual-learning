@@ -1,0 +1,18 @@
+{
+  "checkpoint": "results_s4\\stream_v2_kv_rerank\\checkpoint_latest.pt",
+  "idf_source": "stream",
+  "corpus_docs": 980,
+  "distinct_tokens": 103,
+  "n_slots": 980,
+  "n_updated": 40,
+  "consistency_median": 1.0,
+  "replication_cos": 1.000000019084446,
+  "movement": {
+    "vm": 0.09677543443175463,
+    "idf": 0.04790017543821623,
+    "vmidf": 0.15953123337909864,
+    "idfrand": 0.04224086838225616
+  },
+  "idf_mass_on_value_tokens": 0.2576575762504403,
+  "mean_keep_ratio": 0.7482687358478316
+}

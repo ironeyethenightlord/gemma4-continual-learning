@@ -1,0 +1,23 @@
+{
+  "checkpoint": "results_s4/stream_v2_kv_rerank/checkpoint_latest.pt",
+  "addresser": "learned",
+  "addresser_ckpt": "results_s4/exp02_addr_aug_dense.pt",
+  "stream": "season4\\data\\s4_stream_v2.jsonl",
+  "written_end": 1060,
+  "n_slots": 980,
+  "n_updated": 40,
+  "mean_n_val_tok": 4.548979591836734,
+  "mean_keep_ratio": 0.7482687358478316,
+  "consistency_median": 1.0,
+  "consistency_min": 1.0,
+  "mask_mode_counts": {
+    "offsets": 980
+  },
+  "fallbacks": [],
+  "missing_sentence": [],
+  "drift_base_median": 0.012580553754471424,
+  "drift_vm_median": 0.0012459863785848624,
+  "key_dim": 256,
+  "pooled_dim": 1536,
+  "elapsed_s": 286.7
+}
