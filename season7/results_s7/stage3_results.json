@@ -1,0 +1,99 @@
+{
+ "tau": 0.7,
+ "delta": 0.2,
+ "sets": {
+  "sibling_test": {
+   "n": 91,
+   "states": {
+    "NOT_FOUND": 91
+   },
+   "correct_refusal": 91,
+   "wrong_answer": 0,
+   "confusable_leak": 0
+  },
+  "sibling_train": {
+   "n": 270,
+   "states": {
+    "NOT_FOUND": 270
+   },
+   "correct_refusal": 270,
+   "wrong_answer": 0,
+   "confusable_leak": 0
+  },
+  "sibling_val": {
+   "n": 69,
+   "states": {
+    "NOT_FOUND": 69
+   },
+   "correct_refusal": 69,
+   "wrong_answer": 0,
+   "confusable_leak": 0
+  },
+  "unknown_stream": {
+   "n": 44,
+   "states": {
+    "NOT_FOUND": 44
+   },
+   "correct_refusal": 44,
+   "wrong_answer": 0,
+   "confusable_leak": 0
+  },
+  "unknown_test": {
+   "n": 10,
+   "states": {
+    "NOT_FOUND": 10
+   },
+   "correct_refusal": 10,
+   "wrong_answer": 0,
+   "confusable_leak": 0
+  },
+  "unknown_train": {
+   "n": 30,
+   "states": {
+    "NOT_FOUND": 30
+   },
+   "correct_refusal": 30,
+   "wrong_answer": 0,
+   "confusable_leak": 0
+  },
+  "unknown_val": {
+   "n": 10,
+   "states": {
+    "NOT_FOUND": 10
+   },
+   "correct_refusal": 10,
+   "wrong_answer": 0,
+   "confusable_leak": 0
+  },
+  "deleted": {
+   "n": 20,
+   "states": {
+    "NOT_FOUND": 20
+   },
+   "correct_refusal": 20,
+   "wrong_answer": 0,
+   "confusable_leak": 0
+  }
+ },
+ "positives_parser": {
+  "n": 320,
+  "wrong_refusal": 0,
+  "wrong_value": 0
+ },
+ "positives_generation_stage0": {
+  "available": true,
+  "n": 320,
+  "wrong_refusal": 16,
+  "wrong_value": 0
+ },
+ "total_unanswerable_n": 544,
+ "total_correct_refusal": 544,
+ "gates": {
+  "correct_refusal_ge_90pct": true,
+  "sibling_wrong_le_5pct": true,
+  "parser_wrong_refusal_le_16of320": true,
+  "generation_wrong_refusal_le_16of320": true,
+  "generation_wrong_value_le_1pct": true
+ },
+ "verdict": "PASS_STAGE3"
+}

@@ -1,0 +1,170 @@
+
+------------------------------------------------------------------------------------------------
+[S] JSONL INVENTORY  season4/data
+------------------------------------------------------------------------------------------------
+  file                       rows     first-line keys
+  s4_facts.jsonl             1570     attr,entity,family_id,gold_yesno,sentence,slot_id,split,stream_s
+  s4_facts_aug.jsonl         2290     attr,entity,family_id,gold_yesno,sentence,slot_id,split,stream_s
+  s4_facts_v2.jsonl          1570     attr,entity,family_id,gold_yesno,sentence,slot_id,split,stream_s
+  s4_queries.jsonl           5545     confusable_slot_id,confusable_value,forbidden_slot_id,forbidden_
+  s4_queries_aug.jsonl       8065     confusable_slot_id,confusable_value,forbidden_slot_id,forbidden_
+  s4_stream.jsonl            1000     block,fact_sentence,message,op,step
+  s4_stream_v2.jsonl         1060     block,fact_sentence,message,op,step
+
+  use --facts <file> to audit one of these.
+
+------------------------------------------------------------------------------------------------
+[Q] UNANSWERABLE-SET INVENTORY  (counts and keys only -- identity unconfirmed)
+------------------------------------------------------------------------------------------------
+  file                                   rows     match     keys
+  accept_sib.jsonl                       20       deleted-slot candidates id,near,question
+  accept_unknown.jsonl                   20       deleted-slot candidates id,near,question
+  accept_unseen.jsonl                    60       unknown-entity candidates answer,fact_id,id,question,set
+  accept_ret.jsonl                       60       unknown-entity candidates answer,id,question
+  blind_sib.jsonl                        20       deleted-slot candidates answer,kind,near,question
+  blind_sib2.jsonl                       20       deleted-slot candidates answer,kind,near,question
+  accept_facts_A.jsonl                   40                 answer,fact,id,question
+  accept_facts_B.jsonl                   40                 answer,fact,id,question
+  new_facts.jsonl                        20       deleted-slot candidates answer,fact,id,question
+
+  cardinality matches (still needs your confirmation):
+    accept_sib.jsonl : 20 rows ~ deleted-slot candidates
+    accept_unknown.jsonl : 20 rows ~ deleted-slot candidates
+    accept_unseen.jsonl : 60 rows ~ unknown-entity candidates
+    accept_ret.jsonl : 60 rows ~ unknown-entity candidates
+    blind_sib.jsonl : 20 rows ~ deleted-slot candidates
+    blind_sib2.jsonl : 20 rows ~ deleted-slot candidates
+    new_facts.jsonl : 20 rows ~ deleted-slot candidates
+================================================================================================
+S7 P0 SCHEMA AUDIT   season4/data/s4_facts_aug.jsonl
+================================================================================================
+
+first line, verbatim (truncated to 300 chars):
+  {"slot_id": "TRAIN-0001", "split": "train", "family_id": "train_F001", "entity": "竹溪跨江桥", "attr": "主跨长度", "value": 940, "unit": "米", "threshold": 929, "gold_yesno": "是", "sentence": "竹溪跨江桥的主跨长度为940米。", "stream_step": null}
+  {"slot_id": "TRAIN-0002", "split": "train", "family_id": "train_F001", "entity": "竹溪跨江桥", "attr": "桥面宽度", "value": 20, "unit": "米", "threshold": 25, "gold_yesno": "否", "sentence": "竹溪跨江桥的桥面宽度为20米。", "stream_step": null}
+
+[FACTS] field profile  (2290 rows)
+  field            present distinct  type    sample
+  slot_id          2290/2290 2290      str     'TRAIN-0001'
+  split            2290/2290 4         str     'train'
+  family_id        2290/2290 195       str     'train_F001'
+  entity           2290/2290 1145      str     '竹溪跨江桥'
+  attr             2290/2290 13        str     '主跨长度'
+  value            2290/2290 892       int     940
+  unit             2290/2290 7         str     '米'
+  threshold        2290/2290 898       int     929
+  gold_yesno       2290/2290 2         str     '是'
+  sentence         2290/2290 2290      str     '竹溪跨江桥的主跨长度为940米。'
+  stream_step      2290/2290 1001      NoneType None
+
+  string fields by mean length: [('sentence', 18.3), ('slot_id', 11.6), ('family_id', 10.3), ('entity', 6.6), ('split', 5.3), ('attr', 3.9)]
+
+------------------------------------------------------------------------------------------------
+CANDIDATE READINGS  (nothing below is chosen for you)
+------------------------------------------------------------------------------------------------
+  entity     candidate fields: ['entity']
+  attribute  candidate fields: ['attr']
+  value      candidate fields: ['value']
+
+  text field under inspection: 'sentence'  (2290 rows)
+  whitespace template: 1 tokens per line, 2290/2290 lines aligned (100.0%)
+  col  distinct distinct% fixed top values
+  0    2290     100.0           [('竹溪跨江桥的主跨长度为940米。', 1), ('竹溪跨江桥的桥面宽度为20米。', 1), ('竹溪二期跨江桥的主跨长度为332米。', 1)]
+
+  template mode NOT applicable to this text field (not whitespace-tokenized / not aligned) -- use fields mode
+
+------------------------------------------------------------------------------------------------
+NOTHING WAS COUNTED. Pick one reading and re-run with --accept:
+------------------------------------------------------------------------------------------------
+  --accept fields:entity,attr,value
+
+  then this script computes triple coverage and sibling pressure.
+
+------------------------------------------------------------------------------------------------
+[S] JSONL INVENTORY  season4/data
+------------------------------------------------------------------------------------------------
+  file                       rows     first-line keys
+  s4_facts.jsonl             1570     attr,entity,family_id,gold_yesno,sentence,slot_id,split,stream_s
+  s4_facts_aug.jsonl         2290     attr,entity,family_id,gold_yesno,sentence,slot_id,split,stream_s
+  s4_facts_v2.jsonl          1570     attr,entity,family_id,gold_yesno,sentence,slot_id,split,stream_s
+  s4_queries.jsonl           5545     confusable_slot_id,confusable_value,forbidden_slot_id,forbidden_
+  s4_queries_aug.jsonl       8065     confusable_slot_id,confusable_value,forbidden_slot_id,forbidden_
+  s4_stream.jsonl            1000     block,fact_sentence,message,op,step
+  s4_stream_v2.jsonl         1060     block,fact_sentence,message,op,step
+
+  use --facts <file> to audit one of these.
+
+------------------------------------------------------------------------------------------------
+[Q] UNANSWERABLE-SET INVENTORY  (counts and keys only -- identity unconfirmed)
+------------------------------------------------------------------------------------------------
+  file                                   rows     match     keys
+  accept_sib.jsonl                       20       deleted-slot candidates id,near,question
+  accept_unknown.jsonl                   20       deleted-slot candidates id,near,question
+  accept_unseen.jsonl                    60       unknown-entity candidates answer,fact_id,id,question,set
+  accept_ret.jsonl                       60       unknown-entity candidates answer,id,question
+  blind_sib.jsonl                        20       deleted-slot candidates answer,kind,near,question
+  blind_sib2.jsonl                       20       deleted-slot candidates answer,kind,near,question
+  accept_facts_A.jsonl                   40                 answer,fact,id,question
+  accept_facts_B.jsonl                   40                 answer,fact,id,question
+  new_facts.jsonl                        20       deleted-slot candidates answer,fact,id,question
+
+  cardinality matches (still needs your confirmation):
+    accept_sib.jsonl : 20 rows ~ deleted-slot candidates
+    accept_unknown.jsonl : 20 rows ~ deleted-slot candidates
+    accept_unseen.jsonl : 60 rows ~ unknown-entity candidates
+    accept_ret.jsonl : 60 rows ~ unknown-entity candidates
+    blind_sib.jsonl : 20 rows ~ deleted-slot candidates
+    blind_sib2.jsonl : 20 rows ~ deleted-slot candidates
+    new_facts.jsonl : 20 rows ~ deleted-slot candidates
+================================================================================================
+S7 P0 SCHEMA AUDIT   season4/data/s4_facts_aug.jsonl
+================================================================================================
+
+first line, verbatim (truncated to 300 chars):
+  {"slot_id": "TRAIN-0001", "split": "train", "family_id": "train_F001", "entity": "竹溪跨江桥", "attr": "主跨长度", "value": 940, "unit": "米", "threshold": 929, "gold_yesno": "是", "sentence": "竹溪跨江桥的主跨长度为940米。", "stream_step": null}
+  {"slot_id": "TRAIN-0002", "split": "train", "family_id": "train_F001", "entity": "竹溪跨江桥", "attr": "桥面宽度", "value": 20, "unit": "米", "threshold": 25, "gold_yesno": "否", "sentence": "竹溪跨江桥的桥面宽度为20米。", "stream_step": null}
+
+[FACTS] field profile  (2290 rows)
+  field            present distinct  type    sample
+  slot_id          2290/2290 2290      str     'TRAIN-0001'
+  split            2290/2290 4         str     'train'
+  family_id        2290/2290 195       str     'train_F001'
+  entity           2290/2290 1145      str     '竹溪跨江桥'
+  attr             2290/2290 13        str     '主跨长度'
+  value            2290/2290 892       int     940
+  unit             2290/2290 7         str     '米'
+  threshold        2290/2290 898       int     929
+  gold_yesno       2290/2290 2         str     '是'
+  sentence         2290/2290 2290      str     '竹溪跨江桥的主跨长度为940米。'
+  stream_step      2290/2290 1001      NoneType None
+
+  string fields by mean length: [('sentence', 18.3), ('slot_id', 11.6), ('family_id', 10.3), ('entity', 6.6), ('split', 5.3), ('attr', 3.9)]
+
+------------------------------------------------------------------------------------------------
+CANDIDATE READINGS  (nothing below is chosen for you)
+------------------------------------------------------------------------------------------------
+  entity     candidate fields: ['entity']
+  attribute  candidate fields: ['attr']
+  value      candidate fields: ['value']
+
+  text field under inspection: 'sentence'  (2290 rows)
+  whitespace template: 1 tokens per line, 2290/2290 lines aligned (100.0%)
+  col  distinct distinct% fixed top values
+  0    2290     100.0           [('竹溪跨江桥的主跨长度为940米。', 1), ('竹溪跨江桥的桥面宽度为20米。', 1), ('竹溪二期跨江桥的主跨长度为332米。', 1)]
+
+  template mode NOT applicable to this text field (not whitespace-tokenized / not aligned) -- use fields mode
+
+================================================================================================
+ACCEPTED READING: {"entity": "entity", "attribute": "attr", "value": "value"}
+================================================================================================
+  triple_coverage = 2290/2290 = 100.00%   (P0 gate: >= 95%)
+  distinct entities    : 1145
+  distinct attributes  : 13   [('装机容量', 363), ('规划面积', 281), ('主跨长度', 188), ('桥面宽度', 188), ('设计功率', 180)]
+  numeric values       : 2290/2290 = 100.0%
+  duplicate (entity, attribute) keys: 0  (an update needs these, a bug also looks like this)
+  entity clusters sharing a stem: 180  largest: [('古江饮水厂', 5), ('古湾水库', 5), ('荷山光伏园', 5), ('竹渊饮水厂', 5), ('赤橙风电场', 5)]
+  attributes with sibling entities present: 13/13
+  examples: [['古江饮水厂三号', '古江饮水厂改建', '古江饮水厂新区', '古江饮水厂东扩', '古江饮水厂二号'], ['古湾水库二号', '古湾水库东扩', '古湾水库三号', '古湾水库改建', '古湾水库新区']]
+
+  VERDICT: P0_PASS
+  wrote results_s7\s7_schema_audit.json

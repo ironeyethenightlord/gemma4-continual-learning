@@ -1,0 +1,204 @@
+{
+ "facts_path": "season4/data/s4_facts_aug.jsonl",
+ "n_rows": 2290,
+ "field_profile": {
+  "slot_id": {
+   "present": 2290,
+   "distinct": 2290,
+   "types": {
+    "str": 2290
+   },
+   "sample": "TRAIN-0001"
+  },
+  "split": {
+   "present": 2290,
+   "distinct": 4,
+   "types": {
+    "str": 2290
+   },
+   "sample": "train"
+  },
+  "family_id": {
+   "present": 2290,
+   "distinct": 195,
+   "types": {
+    "str": 2290
+   },
+   "sample": "train_F001"
+  },
+  "entity": {
+   "present": 2290,
+   "distinct": 1145,
+   "types": {
+    "str": 2290
+   },
+   "sample": "竹溪跨江桥"
+  },
+  "attr": {
+   "present": 2290,
+   "distinct": 13,
+   "types": {
+    "str": 2290
+   },
+   "sample": "主跨长度"
+  },
+  "value": {
+   "present": 2290,
+   "distinct": 892,
+   "types": {
+    "int": 2290
+   },
+   "sample": 940
+  },
+  "unit": {
+   "present": 2290,
+   "distinct": 7,
+   "types": {
+    "str": 2290
+   },
+   "sample": "米"
+  },
+  "threshold": {
+   "present": 2290,
+   "distinct": 898,
+   "types": {
+    "int": 2290
+   },
+   "sample": 929
+  },
+  "gold_yesno": {
+   "present": 2290,
+   "distinct": 2,
+   "types": {
+    "str": 2290
+   },
+   "sample": "是"
+  },
+  "sentence": {
+   "present": 2290,
+   "distinct": 2290,
+   "types": {
+    "str": 2290
+   },
+   "sample": "竹溪跨江桥的主跨长度为940米。"
+  },
+  "stream_step": {
+   "present": 2290,
+   "distinct": 1001,
+   "types": {
+    "NoneType": 1290,
+    "int": 1000
+   },
+   "sample": null
+  }
+ },
+ "string_fields": [
+  {
+   "field": "sentence",
+   "mean_len": 18.3
+  },
+  {
+   "field": "slot_id",
+   "mean_len": 11.6
+  },
+  {
+   "field": "family_id",
+   "mean_len": 10.3
+  },
+  {
+   "field": "entity",
+   "mean_len": 6.6
+  },
+  {
+   "field": "split",
+   "mean_len": 5.3
+  },
+  {
+   "field": "attr",
+   "mean_len": 3.9
+  },
+  {
+   "field": "unit",
+   "mean_len": 2.0
+  },
+  {
+   "field": "gold_yesno",
+   "mean_len": 1.0
+  }
+ ],
+ "candidate_fields": {
+  "entity": [
+   "entity"
+  ],
+  "attribute": [
+   "attr"
+  ],
+  "value": [
+   "value"
+  ]
+ },
+ "template": {
+  "n_tokens": 1,
+  "n_used": 2290,
+  "numeric_cols": []
+ },
+ "accepted": {
+  "entity": "entity",
+  "attribute": "attr",
+  "value": "value",
+  "n_triples": 2290,
+  "coverage_pct": 100.0,
+  "cluster": {
+   "n_entities": 1145,
+   "n_clusters_sharing_stem": 180,
+   "largest_clusters": [
+    [
+     "古江饮水厂",
+     5
+    ],
+    [
+     "古湾水库",
+     5
+    ],
+    [
+     "荷山光伏园",
+     5
+    ],
+    [
+     "竹渊饮水厂",
+     5
+    ],
+    [
+     "赤橙风电场",
+     5
+    ]
+   ],
+   "n_attributes": 13,
+   "n_attributes_with_siblings": 13,
+   "examples": [
+    [
+     "古江饮水厂三号",
+     "古江饮水厂改建",
+     "古江饮水厂新区",
+     "古江饮水厂东扩",
+     "古江饮水厂二号"
+    ],
+    [
+     "古湾水库二号",
+     "古湾水库东扩",
+     "古湾水库三号",
+     "古湾水库改建",
+     "古湾水库新区"
+    ],
+    [
+     "荷山光伏园改建",
+     "荷山光伏园二号",
+     "荷山光伏园新区",
+     "荷山光伏园三号",
+     "荷山光伏园东扩"
+    ]
+   ]
+  }
+ },
+ "verdict": "P0_PASS"
+}

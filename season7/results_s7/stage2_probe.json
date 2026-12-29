@@ -1,0 +1,121 @@
+{
+ "checks": {
+  "slots_1k_is_980": true,
+  "slots_10k_is_10000": true,
+  "prefix_blocks_disjoint": true,
+  "value_rotation_assert": true,
+  "template_reproduces_originals": true,
+  "q1k_320": true,
+  "q10k_320": true,
+  "r1k_184": true,
+  "r10k_320": true,
+  "b_sample_mean_chars_diff_le_1pct": true
+ },
+ "slots_1k": 980,
+ "deleted_1k_n": 20,
+ "slots_10k": 10000,
+ "prefixes0_n": 195,
+ "value_rotation": {
+  "expected_pairs": 4187,
+  "observed_pairs": 4187,
+  "assert_equal": true
+ },
+ "queries_1k_by_type": {
+  "exact": 120,
+  "paraphrase": 120,
+  "partial_name": 80
+ },
+ "queries_1k_rejected_gold_not_in_registry": {
+  "exact": 3,
+  "paraphrase": 2,
+  "partial_name": 3
+ },
+ "queries_10k_by_type": {
+  "exact": 120,
+  "paraphrase": 120,
+  "partial_name": 80
+ },
+ "queries_10k_partial_skipped_nonunique": {
+  "partial_skipped_nonunique": 0
+ },
+ "refusal_1k_by_set": {
+  "sibling": 120,
+  "unknown": 44,
+  "deleted": 20
+ },
+ "refusal_10k_by_set": {
+  "sibling": 200,
+  "unknown": 100,
+  "deleted": 20
+ },
+ "bytes_reference": [
+  {
+   "scale": "1k",
+   "n_slots": 980,
+   "A_sym_bytes": 25465,
+   "A_sym_per_fact": 25.98469387755102,
+   "A_textrag_bytes": 71292,
+   "A_textrag_per_fact": 72.7469387755102,
+   "A_gate_threshold_per_fact": 14.54938775510204,
+   "A_gate_pass_reference": false,
+   "B_text_bytes": 47926,
+   "B_sym_ref_bytes_p82p7KiB": 82991104.0,
+   "payload_mult_ref": 1731.6509618995951,
+   "C_sym_ref": 83016569.0,
+   "C_text": 119218
+  },
+  {
+   "scale": "10k",
+   "n_slots": 10000,
+   "A_sym_bytes": 253923,
+   "A_sym_per_fact": 25.3923,
+   "A_textrag_bytes": 706162,
+   "A_textrag_per_fact": 70.6162,
+   "A_gate_threshold_per_fact": 14.123240000000001,
+   "A_gate_pass_reference": false,
+   "B_text_bytes": 492642,
+   "B_sym_ref_bytes_p82p7KiB": 846848000.0,
+   "payload_mult_ref": 1718.992696522018,
+   "C_sym_ref": 847101923.0,
+   "C_text": 1198804
+  }
+ ],
+ "B_10k_stratified_sample_plan": {
+  "sample_n": 1000,
+  "pop_mean_chars": 18.269,
+  "sample_mean_chars": 18.269,
+  "mean_diff_pct": 0.0,
+  "stratum_sizes": [
+   892,
+   0,
+   1782,
+   0,
+   0,
+   3096,
+   0,
+   0,
+   2651,
+   1579
+  ],
+  "allocations": [
+   89,
+   0,
+   178,
+   0,
+   0,
+   310,
+   0,
+   0,
+   265,
+   158
+  ],
+  "sample_slot_ids_head": [
+   "s10k-k5-TRAIN-0236",
+   "s10k-k5-VAL-0055",
+   "s10k-k4-TRAIN-0122",
+   "s10k-k2-TRAIN-0308",
+   "s10k-k5-TEST-0104"
+  ]
+ },
+ "probe_verdict": "PROBE_PASS"
+}

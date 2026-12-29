@@ -1,0 +1,23 @@
+registry train: 540 entities, 1080 slots
+registry val: 45 entities, 90 slots
+registry test: 60 entities, 120 slots
+train pairs: 8948 (pos=2760 neg=6188)
+calibration (val n=240): tau=0.70 delta=0.20 acc=1.000 false_merge=0.000
+anaphora loaded: results_s7\s7_anaphora_test.jsonl (60)
+
+TEST positives n=380 accuracy=1.0000 (oracle parser = 1.000, gap=0.00pp)
+  exact          n=120  acc=1.000 false_merge=0.000 l1_exact=1.000 l2_recall=1.000
+  paraphrase     n=120  acc=1.000 false_merge=0.000 l1_exact=1.000 l2_recall=1.000
+  partial_name   n=80   acc=1.000 false_merge=0.000 l1_exact=0.000 l2_recall=1.000
+  anaphora       n=60   acc=1.000 false_merge=0.000 l1_exact=1.000 l2_recall=1.000
+  L2 Recall@20 overall: 1.000
+
+verifier negatives (false-accept rate at frozen tau=0.70):
+  N1_sibling         rate=0.0000 n=240
+  N2_same_suffix     rate=0.0000 n=200
+  N3_wrong_attr      rate=0.0000 n=120
+  N4_nonexistent     rate=0.0000 n=200
+
+gates: {'accuracy_ge_93': True, 'gap_le_5pp_vs_oracle100': True, 'N1_le_2pct': True, 'N2_le_2pct': True, 'N3_le_1pct': True, 'N4_le_5pct': True}
+verdict: PASS_STAGE1
+wrote results_s7\stage1_results.json and stage1_detail.jsonl

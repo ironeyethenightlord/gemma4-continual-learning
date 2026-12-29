@@ -1,0 +1,10 @@
+thresholds: tau=0.70 delta=0.20
+verifier retrained on 8948 train pairs
+positives: 320
+  baseline_original            n=320  retained_acc=1.0000 states={'FOUND': 320} 
+  C1_entity_label_permuted     n=320  retained_acc=0.0000 states={'FOUND': 51, 'NOT_FOUND': 269} 
+  C2_mention_swapped           n=320  retained_acc=0.0000 states={'FOUND': 320} 
+  C3_suffix_stripped           n=240  retained_acc=0.0000 states={'FOUND': 240} (suffixed-sibling subset)
+
+verdict: CONTROLS_PASS (gate: any control retained_acc >= 0.50 -> LEAK_SUSPECT)
+wrote results_s7\stage1_controls.json and stage1_controls_detail.jsonl

@@ -1,0 +1,17 @@
+thresholds: tau=0.70 delta=0.20 (from Stage 1 calibration)
+verifier retrained on 8948 train pairs
+  sibling_test     n=91   states={'NOT_FOUND': 91} correct_refusal=91 wrong_answer=0 confusable_leak=0
+  sibling_train    n=270  states={'NOT_FOUND': 270} correct_refusal=270 wrong_answer=0 confusable_leak=0
+  sibling_val      n=69   states={'NOT_FOUND': 69} correct_refusal=69 wrong_answer=0 confusable_leak=0
+  unknown_stream   n=44   states={'NOT_FOUND': 44} correct_refusal=44 wrong_answer=0 confusable_leak=0
+  unknown_test     n=10   states={'NOT_FOUND': 10} correct_refusal=10 wrong_answer=0 confusable_leak=0
+  unknown_train    n=30   states={'NOT_FOUND': 30} correct_refusal=30 wrong_answer=0 confusable_leak=0
+  unknown_val      n=10   states={'NOT_FOUND': 10} correct_refusal=10 wrong_answer=0 confusable_leak=0
+  deleted          n=20   states={'NOT_FOUND': 20} correct_refusal=20 wrong_answer=0 confusable_leak=0
+  positives(parser) n=320 wrong_refusal=0 wrong_value=0
+  positives(generation, Stage0 G5): n=320 wrong_refusal=16 wrong_value=0
+
+total unanswerable: 544/544 correctly refused (100.00%)
+gates: {'correct_refusal_ge_90pct': True, 'sibling_wrong_le_5pct': True, 'parser_wrong_refusal_le_16of320': True, 'generation_wrong_refusal_le_16of320': True, 'generation_wrong_value_le_1pct': True}
+verdict: PASS_STAGE3
+wrote results_s7\stage3_results.json

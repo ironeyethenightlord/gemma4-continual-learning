@@ -1,0 +1,36 @@
+{
+ "tau": 0.7,
+ "delta": 0.2,
+ "controls": {
+  "C1_entity_label_permuted": {
+   "n": 320,
+   "retained_acc": 0.0,
+   "states": {
+    "FOUND": 51,
+    "NOT_FOUND": 269
+   }
+  },
+  "C2_mention_swapped_same_type": {
+   "n": 320,
+   "retained_acc": 0.0,
+   "states": {
+    "FOUND": 320
+   }
+  },
+  "C3_suffix_stripped": {
+   "n": 240,
+   "retained_acc": 0.0,
+   "states": {
+    "FOUND": 240
+   }
+  }
+ },
+ "baseline": {
+  "n": 320,
+  "retained_acc": 1.0,
+  "states": {
+   "FOUND": 320
+  }
+ },
+ "verdict": "CONTROLS_PASS"
+}

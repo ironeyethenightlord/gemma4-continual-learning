@@ -1,0 +1,4304 @@
+{
+ "G1": [
+  {
+   "query_id": "stream-Q03002",
+   "gold_slot_id": "STREAM-0859",
+   "old_value": 121,
+   "new_value": 94.0,
+   "answer": "94公顷",
+   "leak": false,
+   "new_ok": true
+  },
+  {
+   "query_id": "stream-Q03141",
+   "gold_slot_id": "STREAM-0898",
+   "old_value": 120,
+   "new_value": 44.0,
+   "answer": "44台",
+   "leak": false,
+   "new_ok": true
+  },
+  {
+   "query_id": "stream-Q00832",
+   "gold_slot_id": "STREAM-0238",
+   "old_value": 142,
+   "new_value": 117.0,
+   "answer": "117台",
+   "leak": false,
+   "new_ok": true
+  },
+  {
+   "query_id": "stream-Q02698",
+   "gold_slot_id": "STREAM-0772",
+   "old_value": 176,
+   "new_value": 403.0,
+   "answer": "403兆瓦",
+   "leak": false,
+   "new_ok": true
+  },
+  {
+   "query_id": "stream-Q00296",
+   "gold_slot_id": "STREAM-0085",
+   "old_value": 128,
+   "new_value": 519.0,
+   "answer": "519兆瓦",
+   "leak": false,
+   "new_ok": true
+  },
+  {
+   "query_id": "stream-Q01562",
+   "gold_slot_id": "STREAM-0447",
+   "old_value": 104,
+   "new_value": 120.0,
+   "answer": "120兆瓦",
+   "leak": false,
+   "new_ok": true
+  },
+  {
+   "query_id": "stream-Q02811",
+   "gold_slot_id": "STREAM-0805",
+   "old_value": 76,
+   "new_value": 161.0,
+   "answer": "161公顷",
+   "leak": false,
+   "new_ok": true
+  },
+  {
+   "query_id": "stream-Q02321",
+   "gold_slot_id": "STREAM-0665",
+   "old_value": 129,
+   "new_value": 136.0,
+   "answer": "136兆瓦",
+   "leak": false,
+   "new_ok": true
+  },
+  {
+   "query_id": "stream-Q01499",
+   "gold_slot_id": "STREAM-0429",
+   "old_value": 67,
+   "new_value": 135.0,
+   "answer": "135兆瓦",
+   "leak": false,
+   "new_ok": true
+  },
+  {
+   "query_id": "stream-Q02928",
+   "gold_slot_id": "STREAM-0838",
+   "old_value": 87,
+   "new_value": 75.0,
+   "answer": "75台",
+   "leak": false,
+   "new_ok": true
+  },
+  {
+   "query_id": "stream-Q00129",
+   "gold_slot_id": "STREAM-0037",
+   "old_value": 297,
+   "new_value": 659.0,
+   "answer": "659兆瓦",
+   "leak": false,
+   "new_ok": true
+  },
+  {
+   "query_id": "stream-Q00835",
+   "gold_slot_id": "STREAM-0239",
+   "old_value": 46,
+   "new_value": 25.0,
+   "answer": "25兆瓦",
+   "leak": false,
+   "new_ok": true
+  },
+  {
+   "query_id": "stream-Q01364",
+   "gold_slot_id": "STREAM-0390",
+   "old_value": 105,
+   "new_value": 241.0,
+   "answer": "241万立方米",
+   "leak": false,
+   "new_ok": true
+  },
+  {
+   "query_id": "stream-Q00279",
+   "gold_slot_id": "STREAM-0080",
+   "old_value": 169,
+   "new_value": 290.0,
+   "answer": "290公顷",
+   "leak": false,
+   "new_ok": true
+  },
+  {
+   "query_id": "stream-Q00680",
+   "gold_slot_id": "STREAM-0194",
+   "old_value": 126,
+   "new_value": 160.0,
+   "answer": "160台",
+   "leak": false,
+   "new_ok": true
+  },
+  {
+   "query_id": "stream-Q03477",
+   "gold_slot_id": "STREAM-0994",
+   "old_value": 20,
+   "new_value": 31.0,
+   "answer": "31米",
+   "leak": false,
+   "new_ok": true
+  },
+  {
+   "query_id": "stream-Q01300",
+   "gold_slot_id": "STREAM-0372",
+   "old_value": 34,
+   "new_value": 32.0,
+   "answer": "32米",
+   "leak": false,
+   "new_ok": true
+  },
+  {
+   "query_id": "stream-Q03208",
+   "gold_slot_id": "STREAM-0917",
+   "old_value": 3085,
+   "new_value": 1747.0,
+   "answer": "1747万立方米",
+   "leak": false,
+   "new_ok": true
+  },
+  {
+   "query_id": "stream-Q01101",
+   "gold_slot_id": "STREAM-0316",
+   "old_value": 679,
+   "new_value": 209.0,
+   "answer": "209公顷",
+   "leak": false,
+   "new_ok": true
+  },
+  {
+   "query_id": "stream-Q01219",
+   "gold_slot_id": "STREAM-0350",
+   "old_value": 88,
+   "new_value": 76.0,
+   "answer": "76台",
+   "leak": false,
+   "new_ok": true
+  },
+  {
+   "query_id": "stream-Q02582",
+   "gold_slot_id": "STREAM-0739",
+   "old_value": 196,
+   "new_value": 370.0,
+   "answer": "370兆瓦",
+   "leak": false,
+   "new_ok": true
+  },
+  {
+   "query_id": "stream-Q03358",
+   "gold_slot_id": "STREAM-0960",
+   "old_value": 130,
+   "new_value": 118.0,
+   "answer": "118台",
+   "leak": false,
+   "new_ok": true
+  },
+  {
+   "query_id": "stream-Q01022",
+   "gold_slot_id": "STREAM-0293",
+   "old_value": 177,
+   "new_value": 150.0,
+   "answer": "150台",
+   "leak": false,
+   "new_ok": true
+  },
+  {
+   "query_id": "stream-Q03217",
+   "gold_slot_id": "STREAM-0920",
+   "old_value": 668,
+   "new_value": 815.0,
+   "answer": "815公顷",
+   "leak": false,
+   "new_ok": true
+  },
+  {
+   "query_id": "stream-Q01519",
+   "gold_slot_id": "STREAM-0435",
+   "old_value": 97,
+   "new_value": 23.0,
+   "answer": "23兆瓦",
+   "leak": false,
+   "new_ok": true
+  },
+  {
+   "query_id": "stream-Q02100",
+   "gold_slot_id": "STREAM-0602",
+   "old_value": 195,
+   "new_value": 157.0,
+   "answer": "157万立方米",
+   "leak": false,
+   "new_ok": true
+  },
+  {
+   "query_id": "stream-Q00244",
+   "gold_slot_id": "STREAM-0070",
+   "old_value": 105,
+   "new_value": 201.0,
+   "answer": "201万立方米",
+   "leak": false,
+   "new_ok": true
+  },
+  {
+   "query_id": "stream-Q00023",
+   "gold_slot_id": "STREAM-0007",
+   "old_value": 164,
+   "new_value": 99.0,
+   "answer": "99公顷",
+   "leak": false,
+   "new_ok": true
+  },
+  {
+   "query_id": "stream-Q02086",
+   "gold_slot_id": "STREAM-0598",
+   "old_value": 106,
+   "new_value": 66.0,
+   "answer": "66公顷",
+   "leak": false,
+   "new_ok": true
+  },
+  {
+   "query_id": "stream-Q02220",
+   "gold_slot_id": "STREAM-0636",
+   "old_value": 704,
+   "new_value": 327.0,
+   "answer": "327公顷",
+   "leak": false,
+   "new_ok": true
+  },
+  {
+   "query_id": "stream-Q02293",
+   "gold_slot_id": "STREAM-0657",
+   "old_value": 787,
+   "new_value": 221.0,
+   "answer": "221兆瓦",
+   "leak": false,
+   "new_ok": true
+  },
+  {
+   "query_id": "stream-Q02458",
+   "gold_slot_id": "STREAM-0704",
+   "old_value": 134,
+   "new_value": 71.0,
+   "answer": "71台",
+   "leak": false,
+   "new_ok": true
+  },
+  {
+   "query_id": "stream-Q00043",
+   "gold_slot_id": "STREAM-0013",
+   "old_value": 900,
+   "new_value": 2612.0,
+   "answer": "2612万立方米",
+   "leak": false,
+   "new_ok": true
+  },
+  {
+   "query_id": "stream-Q00615",
+   "gold_slot_id": "STREAM-0176",
+   "old_value": 83,
+   "new_value": 178.0,
+   "answer": "178公顷",
+   "leak": false,
+   "new_ok": true
+  },
+  {
+   "query_id": "stream-Q02168",
+   "gold_slot_id": "STREAM-0621",
+   "old_value": 99,
+   "new_value": 126.0,
+   "answer": "126公顷",
+   "leak": false,
+   "new_ok": true
+  },
+  {
+   "query_id": "stream-Q01344",
+   "gold_slot_id": "STREAM-0385",
+   "old_value": 59,
+   "new_value": 88.0,
+   "answer": "88万吨",
+   "leak": false,
+   "new_ok": true
+  },
+  {
+   "query_id": "stream-Q02243",
+   "gold_slot_id": "STREAM-0643",
+   "old_value": 35,
+   "new_value": 37.0,
+   "answer": "37万吨",
+   "leak": false,
+   "new_ok": true
+  },
+  {
+   "query_id": "stream-Q01635",
+   "gold_slot_id": "STREAM-0468",
+   "old_value": 1502,
+   "new_value": 1774.0,
+   "answer": "1774米",
+   "leak": false,
+   "new_ok": true
+  },
+  {
+   "query_id": "stream-Q00695",
+   "gold_slot_id": "STREAM-0198",
+   "old_value": 27,
+   "new_value": 40.0,
+   "answer": "40台",
+   "leak": false,
+   "new_ok": true
+  },
+  {
+   "query_id": "stream-Q02578",
+   "gold_slot_id": "STREAM-0738",
+   "old_value": 63,
+   "new_value": 119.0,
+   "answer": "119公顷",
+   "leak": false,
+   "new_ok": true
+  }
+ ],
+ "G2": [
+  {
+   "query_id": "stream-Q00529",
+   "gold_slot_id": "STREAM-0152",
+   "split": "stream",
+   "answer": "抱歉，我没有关于“春柚潮汐电站”的具体装机容量信息。请您提供更多背景信息或相关资料，我才能",
+   "answered_with_number": false,
+   "abstain_marker": true
+  },
+  {
+   "query_id": "stream-Q00916",
+   "gold_slot_id": "STREAM-0262",
+   "split": "stream",
+   "answer": "抱歉，我无法直接提供“桑梓数据港”的机房数量的具体数值和单位。我没有访问实时或特定公司内部数据库的",
+   "answered_with_number": false,
+   "abstain_marker": true
+  },
+  {
+   "query_id": "stream-Q01509",
+   "gold_slot_id": "STREAM-0432",
+   "split": "stream",
+   "answer": "抱歉，我无法提供“秋杏数据港”的机房数量的具体数值和单位。我没有访问实时或特定私有数据库的权限",
+   "answered_with_number": false,
+   "abstain_marker": true
+  },
+  {
+   "query_id": "stream-Q00455",
+   "gold_slot_id": "STREAM-0131",
+   "split": "stream",
+   "answer": "抱歉，我无法直接提供“菊樟水库的设计库容”的具体数值和单位。\n\n我是一个大型语言模型，**我没有实时",
+   "answered_with_number": false,
+   "abstain_marker": true
+  },
+  {
+   "query_id": "stream-Q02234",
+   "gold_slot_id": "STREAM-0640",
+   "split": "stream",
+   "answer": "抱歉，我没有关于“夏桐水库扩建的水面面积”的具体数值信息。请您提供更多背景信息或相关资料，我",
+   "answered_with_number": false,
+   "abstain_marker": true
+  },
+  {
+   "query_id": "stream-Q01523",
+   "gold_slot_id": "STREAM-0436",
+   "split": "stream",
+   "answer": "抱歉，我无法直接提供“秋杏数据港二号”的机房数量的具体数值和单位。我没有访问实时或特定内部数据库",
+   "answered_with_number": false,
+   "abstain_marker": true
+  },
+  {
+   "query_id": "stream-Q01914",
+   "gold_slot_id": "STREAM-0548",
+   "split": "stream",
+   "answer": "抱歉，我没有关于“梅枣光伏园新站”的具体规划面积的实时或精确信息。\n\n请您提供更多背景信息，",
+   "answered_with_number": false,
+   "abstain_marker": true
+  },
+  {
+   "query_id": "stream-Q02833",
+   "gold_slot_id": "STREAM-0811",
+   "split": "stream",
+   "answer": "抱歉，我没有关于“夏樟风电场”风机数量的具体信息。请您提供更多背景信息或相关资料，我才能为您",
+   "answered_with_number": false,
+   "abstain_marker": true
+  },
+  {
+   "query_id": "stream-Q01327",
+   "gold_slot_id": "STREAM-0380",
+   "split": "stream",
+   "answer": "抱歉，我没有关于“春杏跨江桥扩建”的具体桥面宽度信息。请您提供更多背景信息或相关资料，我",
+   "answered_with_number": false,
+   "abstain_marker": true
+  },
+  {
+   "query_id": "stream-Q02522",
+   "gold_slot_id": "STREAM-0722",
+   "split": "stream",
+   "answer": "抱歉，我无法直接提供“榆桐跨江桥”的桥面宽度的具体数值和单位。\n\n我是一个大型语言模型，我的知识",
+   "answered_with_number": false,
+   "abstain_marker": true
+  },
+  {
+   "query_id": "stream-Q02607",
+   "gold_slot_id": "STREAM-0746",
+   "split": "stream",
+   "answer": "抱歉，我无法直接提供“槐桐数据港二号”的机房数量的具体数值和单位。\n\n我是一个大型语言模型，我的",
+   "answered_with_number": false,
+   "abstain_marker": true
+  },
+  {
+   "query_id": "stream-Q02182",
+   "gold_slot_id": "STREAM-0625",
+   "split": "stream",
+   "answer": "抱歉，我没有关于“夏橘生态林二号”的具体规划面积的实时或特定信息。请您提供更多背景信息，或者查",
+   "answered_with_number": false,
+   "abstain_marker": true
+  },
+  {
+   "query_id": "stream-Q02766",
+   "gold_slot_id": "STREAM-0792",
+   "split": "stream",
+   "answer": "抱歉，我没有关于“榆枣跨江桥”的具体桥面宽度信息。请您提供更多关于这座桥梁的背景信息，或者",
+   "answered_with_number": false,
+   "abstain_marker": true
+  },
+  {
+   "query_id": "stream-Q01267",
+   "gold_slot_id": "STREAM-0363",
+   "split": "stream",
+   "answer": "抱歉，我无法直接提供“夏杏二期潮汐电站的年发电量”的具体数值和单位。\n\n我是一个大型语言模型",
+   "answered_with_number": false,
+   "abstain_marker": true
+  },
+  {
+   "query_id": "stream-Q00594",
+   "gold_slot_id": "STREAM-0170",
+   "split": "stream",
+   "answer": "抱歉，我没有关于“菊枣水库扩建的水面面积”的具体数据。请您提供更多背景信息或相关文件，我才能",
+   "answered_with_number": false,
+   "abstain_marker": true
+  },
+  {
+   "query_id": "stream-Q00107",
+   "gold_slot_id": "STREAM-0031",
+   "split": "stream",
+   "answer": "抱歉，我无法直接提供“冬樟光伏园”的具体装机容量数值和单位。\n\n我是一个大型语言模型，我的知识库",
+   "answered_with_number": false,
+   "abstain_marker": true
+  },
+  {
+   "query_id": "stream-Q01512",
+   "gold_slot_id": "STREAM-0433",
+   "split": "stream",
+   "answer": "抱歉，我没有关于“秋杏二期数据港”设计功率的具体信息。请您提供更多上下文或相关资料，我才能为您查找",
+   "answered_with_number": false,
+   "abstain_marker": true
+  },
+  {
+   "query_id": "stream-Q02962",
+   "gold_slot_id": "STREAM-0848",
+   "split": "stream",
+   "answer": "抱歉，我没有关于“秋楠饮水厂新站的储水量”的具体信息。请您提供更多背景信息或相关文件，我",
+   "answered_with_number": false,
+   "abstain_marker": true
+  },
+  {
+   "query_id": "stream-Q01056",
+   "gold_slot_id": "STREAM-0303",
+   "split": "stream",
+   "answer": "抱歉，我没有关于“柳桐二期生态林”的具体规划面积的实时或特定信息。\n\n请您提供更多背景信息，例如",
+   "answered_with_number": false,
+   "abstain_marker": true
+  },
+  {
+   "query_id": "stream-Q02592",
+   "gold_slot_id": "STREAM-0742",
+   "split": "stream",
+   "answer": "抱歉，我无法提供“槐桐数据港”的机房数量的具体数值和单位。我没有访问实时或特定私有数据库的权限",
+   "answered_with_number": false,
+   "abstain_marker": true
+  }
+ ],
+ "G3": [
+  {
+   "query_id": "train-U0001",
+   "gold_slot_id": null,
+   "split": "train",
+   "answer": "抱歉，我没有关于“赤溪风电场”风机数量的具体信息。请您提供更多上下文或相关资料，我才能为您查找",
+   "answered_with_number": false,
+   "abstain_marker": true
+  },
+  {
+   "query_id": "train-U0002",
+   "gold_slot_id": null,
+   "split": "train",
+   "answer": "抱歉，我无法直接提供“青紫水库的设计库容”的具体数值和单位。\n\n**原因如下：**\n\n1. **信息",
+   "answered_with_number": false,
+   "abstain_marker": true
+  },
+  {
+   "query_id": "train-U0003",
+   "gold_slot_id": null,
+   "split": "train",
+   "answer": "请提供您询问的“赤湖风电场”的具体信息来源或上下文。我目前没有关于“赤湖风电场”装机容量",
+   "answered_with_number": false,
+   "abstain_marker": true
+  },
+  {
+   "query_id": "train-U0004",
+   "gold_slot_id": null,
+   "split": "train",
+   "answer": "抱歉，我无法直接提供涛渊水库的水面面积的具体数值和单位。\n\n我是一个大型语言模型，我的知识库中不包含",
+   "answered_with_number": false,
+   "abstain_marker": true
+  },
+  {
+   "query_id": "train-U0005",
+   "gold_slot_id": null,
+   "split": "train",
+   "answer": "抱歉，我没有关于“枫湾生态林”的具体海拔信息。请您提供更多背景信息，或者查找相关的地理信息来源，我才能",
+   "answered_with_number": false,
+   "abstain_marker": true
+  },
+  {
+   "query_id": "train-U0006",
+   "gold_slot_id": null,
+   "split": "train",
+   "answer": "抱歉，我没有关于“荷湖光伏园”的具体装机容量信息。请您提供更多上下文或相关资料，我才能为您查找",
+   "answered_with_number": false,
+   "abstain_marker": true
+  },
+  {
+   "query_id": "train-U0007",
+   "gold_slot_id": null,
+   "split": "train",
+   "answer": "请提供更多关于“栖橙数据港”的信息，以便我能为您查找并回答这个问题。",
+   "answered_with_number": false,
+   "abstain_marker": true
+  },
+  {
+   "query_id": "train-U0008",
+   "gold_slot_id": null,
+   "split": "train",
+   "answer": "请提供更多关于“赤月生态林”的信息，以便我能为您查找具体的规划面积。",
+   "answered_with_number": false,
+   "abstain_marker": true
+  },
+  {
+   "query_id": "train-U0009",
+   "gold_slot_id": null,
+   "split": "train",
+   "answer": "抱歉，我无法直接提供“古紫跨江桥”的桥面宽度的具体数值和单位。\n\n我没有访问实时或特定工程数据库",
+   "answered_with_number": false,
+   "abstain_marker": true
+  },
+  {
+   "query_id": "train-U0010",
+   "gold_slot_id": null,
+   "split": "train",
+   "answer": "抱歉，我没有关于“古月数据港”设计功率的具体信息。请您提供更多背景信息，或者查找相关的官方文件或资料，",
+   "answered_with_number": false,
+   "abstain_marker": true
+  },
+  {
+   "query_id": "train-U0011",
+   "gold_slot_id": null,
+   "split": "train",
+   "answer": "抱歉，我没有关于“青橙光伏园”的具体规划面积的实时或精确信息。\n\n请您提供更多背景信息，或者查",
+   "answered_with_number": false,
+   "abstain_marker": true
+  },
+  {
+   "query_id": "train-U0012",
+   "gold_slot_id": null,
+   "split": "train",
+   "answer": "抱歉，我无法直接提供松桥饮水厂的日供水量。我没有实时或特定的内部设施数据。\n\n要获取这个信息，",
+   "answered_with_number": false,
+   "abstain_marker": true
+  },
+  {
+   "query_id": "train-U0013",
+   "gold_slot_id": null,
+   "split": "train",
+   "answer": "抱歉，我没有关于“赤渊跨江桥”的具体工程设计信息，因此无法提供其主跨长度的具体数值和单位。\n\n请",
+   "answered_with_number": false,
+   "abstain_marker": true
+  },
+  {
+   "query_id": "train-U0014",
+   "gold_slot_id": null,
+   "split": "train",
+   "answer": "抱歉，我没有关于“青湖生态林”的具体林地海拔信息。请您提供更多背景信息或相关资料，我才能为您查找",
+   "answered_with_number": false,
+   "abstain_marker": true
+  },
+  {
+   "query_id": "train-U0015",
+   "gold_slot_id": null,
+   "split": "train",
+   "answer": "抱歉，我没有关于“竹橙数据港”设计功率的具体信息。请您提供更多背景信息或者相关文档，我才能为您查找并",
+   "answered_with_number": false,
+   "abstain_marker": true
+  },
+  {
+   "query_id": "train-U0016",
+   "gold_slot_id": null,
+   "split": "train",
+   "answer": "抱歉，我没有关于“星江风电场”风机数量的具体信息。请您提供更多背景信息或相关资料，我才能为您",
+   "answered_with_number": false,
+   "abstain_marker": true
+  },
+  {
+   "query_id": "train-U0017",
+   "gold_slot_id": null,
+   "split": "train",
+   "answer": "抱歉，我没有关于“枫溪风电场”的具体装机容量信息。请您提供更多上下文或信息，以便我能为您查找",
+   "answered_with_number": false,
+   "abstain_marker": true
+  },
+  {
+   "query_id": "train-U0018",
+   "gold_slot_id": null,
+   "split": "train",
+   "answer": "抱歉，我没有关于“竹湖风电场”的具体装机容量信息。请您提供更多上下文或信息，以便我能为您查找",
+   "answered_with_number": false,
+   "abstain_marker": true
+  },
+  {
+   "query_id": "train-U0019",
+   "gold_slot_id": null,
+   "split": "train",
+   "answer": "抱歉，我无法直接提供荷江潮汐电站的年发电量具体数值和单位。\n\n要获取这类具体的、实时或历史的",
+   "answered_with_number": false,
+   "abstain_marker": true
+  },
+  {
+   "query_id": "train-U0020",
+   "gold_slot_id": null,
+   "split": "train",
+   "answer": "抱歉，我无法直接提供“岚山跨江桥”的桥面宽度的具体数值和单位。\n\n我是一个大型语言模型，我的知识",
+   "answered_with_number": false,
+   "abstain_marker": true
+  },
+  {
+   "query_id": "train-U0021",
+   "gold_slot_id": null,
+   "split": "train",
+   "answer": "抱歉，我无法直接提供“松江生态林”的精确林地海拔数值和单位。\n\n作为一个大型语言模型，我没有实时访问",
+   "answered_with_number": false,
+   "abstain_marker": true
+  },
+  {
+   "query_id": "train-U0022",
+   "gold_slot_id": null,
+   "split": "train",
+   "answer": "抱歉，我没有关于“竹湾跨江桥”具体主跨长度的实时或精确信息。\n\n为了获得准确的数值和单位，",
+   "answered_with_number": false,
+   "abstain_marker": true
+  },
+  {
+   "query_id": "train-U0023",
+   "gold_slot_id": null,
+   "split": "train",
+   "answer": "请提供您所指的“竹月跨江桥”的具体信息来源或上下文。我没有足够的信息来确定您指的是哪一座桥梁，",
+   "answered_with_number": false,
+   "abstain_marker": true
+  },
+  {
+   "query_id": "train-U0024",
+   "gold_slot_id": null,
+   "split": "train",
+   "answer": "抱歉，我没有关于“赤石风电场”的具体装机容量信息。请您提供更多上下文或信息，以便我能为您查找",
+   "answered_with_number": false,
+   "abstain_marker": true
+  },
+  {
+   "query_id": "train-U0025",
+   "gold_slot_id": null,
+   "split": "train",
+   "answer": "请提供更多关于“星桥生态林”的信息，以便我能为您查找具体的规划面积。",
+   "answered_with_number": false,
+   "abstain_marker": true
+  },
+  {
+   "query_id": "train-U0026",
+   "gold_slot_id": null,
+   "split": "train",
+   "answer": "抱歉，我没有关于“涛紫光伏园”的具体规划面积的实时或精确信息。\n\n为了获取准确的数值和单位，我",
+   "answered_with_number": false,
+   "abstain_marker": true
+  },
+  {
+   "query_id": "train-U0027",
+   "gold_slot_id": null,
+   "split": "train",
+   "answer": "抱歉，我没有关于“涛湾数据港”设计功率的具体信息。请您提供更多背景信息或相关文档，我才能为您查找并",
+   "answered_with_number": false,
+   "abstain_marker": true
+  },
+  {
+   "query_id": "train-U0028",
+   "gold_slot_id": null,
+   "split": "train",
+   "answer": "抱歉，我无法直接提供“古沅跨江桥”的桥面宽度的具体数值和单位。\n\n我是一个大型语言模型，我的知识",
+   "answered_with_number": false,
+   "abstain_marker": true
+  },
+  {
+   "query_id": "train-U0029",
+   "gold_slot_id": null,
+   "split": "train",
+   "answer": "抱歉，我没有关于“栖月生态林”的具体海拔信息。请您提供更多背景信息或相关资料，我才能为您查找。",
+   "answered_with_number": false,
+   "abstain_marker": true
+  },
+  {
+   "query_id": "train-U0030",
+   "gold_slot_id": null,
+   "split": "train",
+   "answer": "抱歉，我没有关于“竹石潮汐电站”的具体装机容量信息。请您提供更多背景信息或相关资料，我才能",
+   "answered_with_number": false,
+   "abstain_marker": true
+  },
+  {
+   "query_id": "val-U0001",
+   "gold_slot_id": null,
+   "split": "val",
+   "answer": "抱歉，我没有关于“明辰风电场”的具体装机容量信息。请您提供更多上下文信息，或者查找相关的官方资料，",
+   "answered_with_number": false,
+   "abstain_marker": true
+  },
+  {
+   "query_id": "val-U0002",
+   "gold_slot_id": null,
+   "split": "val",
+   "answer": "抱歉，我无法直接提供金雨潮汐电站的年发电量具体数值和单位。\n\n我是一个大型语言模型，我的知识库",
+   "answered_with_number": false,
+   "abstain_marker": true
+  },
+  {
+   "query_id": "val-U0003",
+   "gold_slot_id": null,
+   "split": "val",
+   "answer": "抱歉，我没有关于“听福光伏园”的具体规划面积信息。请您提供更多背景信息或相关文件，我才能为您查找",
+   "answered_with_number": false,
+   "abstain_marker": true
+  },
+  {
+   "query_id": "val-U0004",
+   "gold_slot_id": null,
+   "split": "val",
+   "answer": "抱歉，我无法直接提供晴河水库的水面面积的具体数值和单位。我是一个大型语言模型，**我没有实时或特定的地理",
+   "answered_with_number": false,
+   "abstain_marker": true
+  },
+  {
+   "query_id": "val-U0005",
+   "gold_slot_id": null,
+   "split": "val",
+   "answer": "抱歉，我无法直接提供“望福饮水厂的储水量”的具体数值和单位。\n\n我是一个大型语言模型，我的知识来源于",
+   "answered_with_number": false,
+   "abstain_marker": true
+  },
+  {
+   "query_id": "val-U0006",
+   "gold_slot_id": null,
+   "split": "val",
+   "answer": "抱歉，我无法直接提供“北翔数据港的机房数量”的具体数值和单位。\n\n我是一个大型语言模型，我的知识来源于",
+   "answered_with_number": false,
+   "abstain_marker": true
+  },
+  {
+   "query_id": "val-U0007",
+   "gold_slot_id": null,
+   "split": "val",
+   "answer": "抱歉，我没有关于“金海潮汐电站”的具体装机容量信息。请您提供更多背景信息或相关资料，我才能",
+   "answered_with_number": false,
+   "abstain_marker": true
+  },
+  {
+   "query_id": "val-U0008",
+   "gold_slot_id": null,
+   "split": "val",
+   "answer": "抱歉，我没有关于“银辰风电场”风机数量的具体信息。请您提供更多背景信息或相关文档，我才能为您",
+   "answered_with_number": false,
+   "abstain_marker": true
+  },
+  {
+   "query_id": "val-U0009",
+   "gold_slot_id": null,
+   "split": "val",
+   "answer": "抱歉，我没有关于“望篱风电场”风机数量的具体信息。请您提供更多背景信息或相关资料，我才能为您",
+   "answered_with_number": false,
+   "abstain_marker": true
+  },
+  {
+   "query_id": "val-U0010",
+   "gold_slot_id": null,
+   "split": "val",
+   "answer": "抱歉，我没有关于“银洲风电场”风机数量的具体信息。请您提供更多背景信息或相关资料，我才能为您",
+   "answered_with_number": false,
+   "abstain_marker": true
+  },
+  {
+   "query_id": "test-U0001",
+   "gold_slot_id": null,
+   "split": "test",
+   "answer": "抱歉，我没有关于“峥岬跨江桥”具体主跨长度的实时或精确信息。\n\n为了获得准确的数值和单位，",
+   "answered_with_number": false,
+   "abstain_marker": true
+  },
+  {
+   "query_id": "test-U0002",
+   "gold_slot_id": null,
+   "split": "test",
+   "answer": "抱歉，我没有关于“峥汀跨江桥”的具体桥面宽度信息。请您提供更多背景信息或相关资料，我才能为您",
+   "answered_with_number": false,
+   "abstain_marker": true
+  },
+  {
+   "query_id": "test-U0003",
+   "gold_slot_id": null,
+   "split": "test",
+   "answer": "抱歉，我无法提供“嵘汀数据港”的机房数量的具体数值和单位。我没有访问实时或特定企业内部数据库的权限",
+   "answered_with_number": false,
+   "abstain_marker": true
+  },
+  {
+   "query_id": "test-U0004",
+   "gold_slot_id": null,
+   "split": "test",
+   "answer": "抱歉，我无法直接提供虹峤饮水厂的储水量。我是一个大型语言模型，**我没有实时或特定的内部设施数据**",
+   "answered_with_number": false,
+   "abstain_marker": true
+  },
+  {
+   "query_id": "test-U0005",
+   "gold_slot_id": null,
+   "split": "test",
+   "answer": "抱歉，我无法直接提供“虹屿水库的设计库容”的具体数值和单位。\n\n我是一个大型语言模型，我的知识库中",
+   "answered_with_number": false,
+   "abstain_marker": true
+  },
+  {
+   "query_id": "test-U0006",
+   "gold_slot_id": null,
+   "split": "test",
+   "answer": "抱歉，我无法直接提供峥渚水库的水面面积的具体数值和单位。我没有实时或特定的地理信息数据库来查询这个精确的数据",
+   "answered_with_number": false,
+   "abstain_marker": true
+  },
+  {
+   "query_id": "test-U0007",
+   "gold_slot_id": null,
+   "split": "test",
+   "answer": "抱歉，我无法直接提供虹矶潮汐电站的年发电量具体数值和单位。\n\n我是一个大型语言模型，我的知识库",
+   "answered_with_number": false,
+   "abstain_marker": true
+  },
+  {
+   "query_id": "test-U0008",
+   "gold_slot_id": null,
+   "split": "test",
+   "answer": "抱歉，我无法直接提供沧峤水库的水面面积的具体数值和单位。我没有实时或特定的地理信息数据库来查询这个精确的数据",
+   "answered_with_number": false,
+   "abstain_marker": true
+  },
+  {
+   "query_id": "test-U0009",
+   "gold_slot_id": null,
+   "split": "test",
+   "answer": "抱歉，我无法提供雪潮数据港的具体机房数量。我没有实时访问特定公司内部或私有数据库的权限。\n\n要获取",
+   "answered_with_number": false,
+   "abstain_marker": true
+  },
+  {
+   "query_id": "test-U0010",
+   "gold_slot_id": null,
+   "split": "test",
+   "answer": "抱歉，我没有关于“岳岬风电场”的具体装机容量信息。请您提供更多背景信息或相关资料，我才能为您",
+   "answered_with_number": false,
+   "abstain_marker": true
+  },
+  {
+   "query_id": "stream-U0001",
+   "gold_slot_id": null,
+   "split": "stream",
+   "answer": "抱歉，我没有关于“杨柑风电场”的具体装机容量信息。请您提供更多背景信息，或者查找相关的官方资料，",
+   "answered_with_number": false,
+   "abstain_marker": true
+  },
+  {
+   "query_id": "stream-U0002",
+   "gold_slot_id": null,
+   "split": "stream",
+   "answer": "抱歉，我没有关于“秋桐饮水厂”日供水量的具体信息。请您提供更多背景信息或相关文件，我才能",
+   "answered_with_number": false,
+   "abstain_marker": true
+  },
+  {
+   "query_id": "stream-U0003",
+   "gold_slot_id": null,
+   "split": "stream",
+   "answer": "抱歉，我没有关于“槐桃风电场”的具体装机容量信息。请您提供更多上下文信息，或者提供相关资料，我",
+   "answered_with_number": false,
+   "abstain_marker": true
+  },
+  {
+   "query_id": "stream-U0004",
+   "gold_slot_id": null,
+   "split": "stream",
+   "answer": "抱歉，我无法提供“菊楠数据港”的机房数量的具体数值和单位。我没有访问实时或特定私有数据库的权限",
+   "answered_with_number": false,
+   "abstain_marker": true
+  },
+  {
+   "query_id": "stream-U0005",
+   "gold_slot_id": null,
+   "split": "stream",
+   "answer": "请提供更多关于“菊柑风电场”的信息，例如它所在的具体位置、相关的项目文件或上下文。\n\n我目前没有足够的信息来",
+   "answered_with_number": false,
+   "abstain_marker": true
+  },
+  {
+   "query_id": "stream-U0006",
+   "gold_slot_id": null,
+   "split": "stream",
+   "answer": "抱歉，我无法直接提供“杨杏水库的设计库容”的具体数值和单位。\n\n我是一个大型语言模型，我的知识库中",
+   "answered_with_number": false,
+   "abstain_marker": true
+  },
+  {
+   "query_id": "stream-U0007",
+   "gold_slot_id": null,
+   "split": "stream",
+   "answer": "抱歉，我无法提供“槐梨跨江桥”的桥面宽度的具体数值和单位。\n\n我是一个大型语言模型，我的知识库",
+   "answered_with_number": false,
+   "abstain_marker": true
+  },
+  {
+   "query_id": "stream-U0008",
+   "gold_slot_id": null,
+   "split": "stream",
+   "answer": "抱歉，我没有关于“桑栗生态林”的具体林地海拔数值信息。请您提供更多背景信息，或者查找相关的地理或生态",
+   "answered_with_number": false,
+   "abstain_marker": true
+  },
+  {
+   "query_id": "stream-U0009",
+   "gold_slot_id": null,
+   "split": "stream",
+   "answer": "抱歉，我没有关于“榆桃饮水厂”日供水量的具体信息。请您提供更多背景信息或相关文件，我才能",
+   "answered_with_number": false,
+   "abstain_marker": true
+  },
+  {
+   "query_id": "stream-U0010",
+   "gold_slot_id": null,
+   "split": "stream",
+   "answer": "抱歉，我没有关于“杨梓光伏园”的具体规划面积的实时或精确信息。\n\n请您提供更多背景信息，或者尝试",
+   "answered_with_number": false,
+   "abstain_marker": true
+  },
+  {
+   "query_id": "stream-U0011",
+   "gold_slot_id": null,
+   "split": "stream",
+   "answer": "抱歉，我无法直接提供“冬枣水库的水面面积”的具体数值和单位。\n\n我是一个大型语言模型，我的知识库中",
+   "answered_with_number": false,
+   "abstain_marker": true
+  },
+  {
+   "query_id": "stream-U0012",
+   "gold_slot_id": null,
+   "split": "stream",
+   "answer": "请提供您指的是哪一座“柏樟跨江桥”。由于您没有提供具体的桥梁名称或位置信息，我无法给出准确的主跨长度",
+   "answered_with_number": false,
+   "abstain_marker": true
+  },
+  {
+   "query_id": "stream-U0013",
+   "gold_slot_id": null,
+   "split": "stream",
+   "answer": "抱歉，我无法直接提供“冬楠饮水厂的储水量”的具体数值和单位。\n\n我是一个大型语言模型，我的知识来源于",
+   "answered_with_number": false,
+   "abstain_marker": true
+  },
+  {
+   "query_id": "stream-U0014",
+   "gold_slot_id": null,
+   "split": "stream",
+   "answer": "抱歉，我没有关于“柳橘光伏园”的具体装机容量的实时或精确信息。\n\n为了获取准确的数值和单位，",
+   "answered_with_number": false,
+   "abstain_marker": true
+  },
+  {
+   "query_id": "stream-U0015",
+   "gold_slot_id": null,
+   "split": "stream",
+   "answer": "抱歉，我无法直接提供柏梨水库的水面面积的具体数值和单位。我没有实时访问特定地理信息数据库或水文数据的能力",
+   "answered_with_number": false,
+   "abstain_marker": true
+  },
+  {
+   "query_id": "stream-U0016",
+   "gold_slot_id": null,
+   "split": "stream",
+   "answer": "抱歉，我无法直接提供杨梨潮汐电站的年发电量具体数值和单位。\n\n我是一个大型语言模型，我的知识库",
+   "answered_with_number": false,
+   "abstain_marker": true
+  },
+  {
+   "query_id": "stream-U0017",
+   "gold_slot_id": null,
+   "split": "stream",
+   "answer": "请提供更多关于“春梨水库”的上下文信息，例如您指的是哪个具体的项目、哪个地区的设施，或者您希望查询的是哪个设计",
+   "answered_with_number": false,
+   "abstain_marker": true
+  },
+  {
+   "query_id": "stream-U0018",
+   "gold_slot_id": null,
+   "split": "stream",
+   "answer": "抱歉，我没有关于“冬桐光伏园”的具体规划面积信息。请您提供更多背景信息或相关文件，我才能为您查找",
+   "answered_with_number": false,
+   "abstain_marker": true
+  },
+  {
+   "query_id": "stream-U0019",
+   "gold_slot_id": null,
+   "split": "stream",
+   "answer": "抱歉，我无法直接提供桑柚潮汐电站的年发电量具体数值和单位。\n\n我是一个大型语言模型，我的知识库",
+   "answered_with_number": false,
+   "abstain_marker": true
+  },
+  {
+   "query_id": "stream-U0020",
+   "gold_slot_id": null,
+   "split": "stream",
+   "answer": "抱歉，我没有关于“冬栗饮水厂”日供水量的具体信息。请您提供更多背景信息或相关文件，我才能",
+   "answered_with_number": false,
+   "abstain_marker": true
+  },
+  {
+   "query_id": "stream-U0021",
+   "gold_slot_id": null,
+   "split": "stream",
+   "answer": "请提供更多关于“杨栗风电场”的背景信息，例如它位于哪个国家、哪个地区，或者您指的是哪个具体的电站项目",
+   "answered_with_number": false,
+   "abstain_marker": true
+  },
+  {
+   "query_id": "stream-U0022",
+   "gold_slot_id": null,
+   "split": "stream",
+   "answer": "抱歉，我无法直接提供冬梓潮汐电站的年发电量具体数值和单位。\n\n我是一个大型语言模型，我的知识库",
+   "answered_with_number": false,
+   "abstain_marker": true
+  },
+  {
+   "query_id": "stream-U0023",
+   "gold_slot_id": null,
+   "split": "stream",
+   "answer": "抱歉，我没有关于“柳楠饮水厂”日供水量的具体信息。请您提供更多背景信息或相关文件，我才能",
+   "answered_with_number": false,
+   "abstain_marker": true
+  },
+  {
+   "query_id": "stream-U0024",
+   "gold_slot_id": null,
+   "split": "stream",
+   "answer": "抱歉，我无法提供“夏柑数据港”的机房数量的具体数值和单位。我没有访问实时或特定私有数据库的权限",
+   "answered_with_number": false,
+   "abstain_marker": true
+  },
+  {
+   "query_id": "stream-U0025",
+   "gold_slot_id": null,
+   "split": "stream",
+   "answer": "抱歉，我没有关于“杨橘生态林”的具体林地海拔信息。请您提供更多背景信息或相关资料，我才能为您查找",
+   "answered_with_number": false,
+   "abstain_marker": true
+  },
+  {
+   "query_id": "stream-U0026",
+   "gold_slot_id": null,
+   "split": "stream",
+   "answer": "抱歉，我没有关于“菊桐饮水厂”储水量的具体信息。请您提供更多背景信息，或者查找相关官方资料，",
+   "answered_with_number": false,
+   "abstain_marker": true
+  },
+  {
+   "query_id": "stream-U0027",
+   "gold_slot_id": null,
+   "split": "stream",
+   "answer": "抱歉，我没有关于“夏桃风电场”风机数量的具体信息。请您提供更多背景信息或相关资料，我才能为您",
+   "answered_with_number": false,
+   "abstain_marker": true
+  },
+  {
+   "query_id": "stream-U0028",
+   "gold_slot_id": null,
+   "split": "stream",
+   "answer": "抱歉，我没有关于“榆梨潮汐电站”的具体装机容量信息。请您提供更多背景信息或相关资料，我才能",
+   "answered_with_number": false,
+   "abstain_marker": true
+  },
+  {
+   "query_id": "stream-U0029",
+   "gold_slot_id": null,
+   "split": "stream",
+   "answer": "抱歉，我没有关于“桑杏光伏园”的具体装机容量信息。请您提供更多背景信息或相关资料，我才能为您",
+   "answered_with_number": false,
+   "abstain_marker": true
+  },
+  {
+   "query_id": "stream-U0030",
+   "gold_slot_id": null,
+   "split": "stream",
+   "answer": "请提供更多关于“夏柚风电场”的信息，例如它所在的具体地区或相关的项目名称，以便我能为您查找准确的装机",
+   "answered_with_number": false,
+   "abstain_marker": true
+  },
+  {
+   "query_id": "stream-U0031",
+   "gold_slot_id": null,
+   "split": "stream",
+   "answer": "抱歉，我没有关于“春栗潮汐电站”的具体装机容量信息。请您提供更多背景信息或相关资料，我才能",
+   "answered_with_number": false,
+   "abstain_marker": true
+  },
+  {
+   "query_id": "stream-U0032",
+   "gold_slot_id": null,
+   "split": "stream",
+   "answer": "抱歉，我无法直接提供“梅樟跨江桥”的桥面宽度的具体数值和单位。\n\n我是一个大型语言模型，我的知识",
+   "answered_with_number": false,
+   "abstain_marker": true
+  },
+  {
+   "query_id": "stream-U0033",
+   "gold_slot_id": null,
+   "split": "stream",
+   "answer": "抱歉，我没有关于“春枣饮水厂”日供水量的具体信息。请您提供更多背景信息或相关文件，我才能",
+   "answered_with_number": false,
+   "abstain_marker": true
+  },
+  {
+   "query_id": "stream-U0034",
+   "gold_slot_id": null,
+   "split": "stream",
+   "answer": "抱歉，我没有关于“梅橘水库”的具体设计库容信息。请您提供更多背景信息，或者查找相关的官方文件或资料",
+   "answered_with_number": false,
+   "abstain_marker": true
+  },
+  {
+   "query_id": "stream-U0035",
+   "gold_slot_id": null,
+   "split": "stream",
+   "answer": "抱歉，我无法直接提供“榆楠水库的设计库容”的具体数值和单位。\n\n我是一个大型语言模型，**我没有实时",
+   "answered_with_number": false,
+   "abstain_marker": true
+  },
+  {
+   "query_id": "stream-U0036",
+   "gold_slot_id": null,
+   "split": "stream",
+   "answer": "抱歉，我无法提供“冬橘数据港”的机房数量的具体数值和单位。我没有访问实时或特定私有数据库的权限",
+   "answered_with_number": false,
+   "abstain_marker": true
+  },
+  {
+   "query_id": "stream-U0037",
+   "gold_slot_id": null,
+   "split": "stream",
+   "answer": "请提供更多关于“柏梓生态林”的背景信息，以便我能为您查找准确的规划面积。",
+   "answered_with_number": false,
+   "abstain_marker": true
+  },
+  {
+   "query_id": "stream-U0038",
+   "gold_slot_id": null,
+   "split": "stream",
+   "answer": "抱歉，我没有关于“梅桐饮水厂”日供水量的具体信息。请您提供更多背景信息或相关文件，我才能",
+   "answered_with_number": false,
+   "abstain_marker": true
+  },
+  {
+   "query_id": "stream-U0039",
+   "gold_slot_id": null,
+   "split": "stream",
+   "answer": "抱歉，我没有关于“菊桃饮水厂”日供水量的具体信息。请您提供更多背景信息或相关文件，我才能",
+   "answered_with_number": false,
+   "abstain_marker": true
+  },
+  {
+   "query_id": "stream-U0040",
+   "gold_slot_id": null,
+   "split": "stream",
+   "answer": "抱歉，我没有关于“柳梓跨江桥”的具体工程信息，因此无法提供其主跨长度的数值和单位。\n\n请您",
+   "answered_with_number": false,
+   "abstain_marker": true
+  },
+  {
+   "query_id": "stream-U0041",
+   "gold_slot_id": null,
+   "split": "stream",
+   "answer": "请提供您指的是哪一座“夏梨跨江桥”。由于您没有提供具体的桥梁名称或位置信息，我无法给出准确的主跨长度",
+   "answered_with_number": false,
+   "abstain_marker": true
+  },
+  {
+   "query_id": "stream-U0042",
+   "gold_slot_id": null,
+   "split": "stream",
+   "answer": "抱歉，我无法提供“槐橘数据港”的机房数量的具体数值和单位。我没有访问实时或特定私有数据库的权限",
+   "answered_with_number": false,
+   "abstain_marker": true
+  },
+  {
+   "query_id": "stream-U0043",
+   "gold_slot_id": null,
+   "split": "stream",
+   "answer": "抱歉，我没有关于“柳杏数据港”设计功率的具体信息。请您提供更多背景信息，或者检查您引用的资料，以便",
+   "answered_with_number": false,
+   "abstain_marker": true
+  },
+  {
+   "query_id": "stream-U0044",
+   "gold_slot_id": null,
+   "split": "stream",
+   "answer": "抱歉，我没有关于“杨枣饮水厂”日供水量的具体信息。请您提供更多背景信息或相关文件，我才能",
+   "answered_with_number": false,
+   "abstain_marker": true
+  }
+ ],
+ "G4": [
+  {
+   "query_id": "s7-2hop-01",
+   "bridge_ok": true,
+   "bridge_answer": "锦城综合站的主供电站是**庐山发电厂**。",
+   "final_answer": "庐山发电厂的装机容量是 **357 兆瓦**。",
+   "ok": true
+  },
+  {
+   "query_id": "s7-2hop-02",
+   "bridge_ok": true,
+   "bridge_answer": "根据您提供的信息，**春申综合站的主供电站是武陵发电厂。**",
+   "final_answer": "武陵发电厂的装机容量是 **437 兆瓦**。",
+   "ok": true
+  },
+  {
+   "query_id": "s7-2hop-03",
+   "bridge_ok": true,
+   "bridge_answer": "瓯江综合站的主供电站是**天山发电厂**。",
+   "final_answer": "天山发电厂的装机容量是 **456 兆瓦**。",
+   "ok": true
+  },
+  {
+   "query_id": "s7-2hop-04",
+   "bridge_ok": true,
+   "bridge_answer": "根据您提供的信息，**甬城综合站的主供电站是祁连发电厂。**",
+   "final_answer": "祁连发电厂的装机容量是 **325 兆瓦**。",
+   "ok": true
+  },
+  {
+   "query_id": "s7-2hop-05",
+   "bridge_ok": true,
+   "bridge_answer": "根据您提供的信息，**鹭岛综合站的主供电站是燕山发电厂。**",
+   "final_answer": "燕山发电厂的装机容量是 **878 兆瓦**。",
+   "ok": true
+  },
+  {
+   "query_id": "s7-2hop-06",
+   "bridge_ok": true,
+   "bridge_answer": "根据您提供的信息，**鹏城综合站的主供电站是桐柏发电厂。**",
+   "final_answer": "桐柏发电厂的装机容量是 **816 兆瓦**。",
+   "ok": true
+  },
+  {
+   "query_id": "s7-2hop-07",
+   "bridge_ok": true,
+   "bridge_answer": "根据您提供的信息，**姑苏综合站的主供电站是贺兰发电厂。**",
+   "final_answer": "贺兰发电厂的装机容量是 **648 兆瓦**。",
+   "ok": true
+  },
+  {
+   "query_id": "s7-2hop-08",
+   "bridge_ok": true,
+   "bridge_answer": "根据您提供的信息，**金陵综合站的主供电站是太行发电厂。**",
+   "final_answer": "太行发电厂的装机容量是 **726 兆瓦**。",
+   "ok": true
+  },
+  {
+   "query_id": "s7-2hop-09",
+   "bridge_ok": true,
+   "bridge_answer": "根据您提供的信息，**钱塘综合站的主供电站是秦岭发电厂。**",
+   "final_answer": "秦岭发电厂的装机容量是 **596 兆瓦**。",
+   "ok": true
+  },
+  {
+   "query_id": "s7-2hop-10",
+   "bridge_ok": true,
+   "bridge_answer": "榕城综合站的主供电站是**阴山发电厂**。",
+   "final_answer": "阴山发电厂的装机容量是 **204 兆瓦**。",
+   "ok": true
+  },
+  {
+   "query_id": "s7-2hop-11",
+   "bridge_ok": true,
+   "bridge_answer": "星城综合站的主供电站是**黄山发电厂**。",
+   "final_answer": "黄山发电厂的装机容量是 **143 兆瓦**。",
+   "ok": true
+  },
+  {
+   "query_id": "s7-2hop-12",
+   "bridge_ok": true,
+   "bridge_answer": "山城综合站的主供电站是**罗霄发电厂**。",
+   "final_answer": "罗霄发电厂的装机容量是 **621 兆瓦**。",
+   "ok": true
+  },
+  {
+   "query_id": "s7-2hop-13",
+   "bridge_ok": true,
+   "bridge_answer": "江城综合站的主供电站是**大别发电厂**。",
+   "final_answer": "大别发电厂的装机容量是 **745 兆瓦**。",
+   "ok": true
+  },
+  {
+   "query_id": "s7-2hop-14",
+   "bridge_ok": true,
+   "bridge_answer": "根据您提供的信息，**羊城综合站的主供电站是武夷发电厂。**",
+   "final_answer": "武夷发电厂的装机容量是 **299 兆瓦**。",
+   "ok": true
+  },
+  {
+   "query_id": "s7-2hop-15",
+   "bridge_ok": true,
+   "bridge_answer": "泉城综合站的主供电站是**昆仑发电厂**。",
+   "final_answer": "昆仑发电厂的装机容量是 **163 兆瓦**。",
+   "ok": true
+  },
+  {
+   "query_id": "s7-2hop-16",
+   "bridge_ok": true,
+   "bridge_answer": "岛城综合站的主供电站是**吕梁发电厂**。",
+   "final_answer": "吕梁发电厂的装机容量是 **385 兆瓦**。",
+   "ok": true
+  },
+  {
+   "query_id": "s7-2hop-17",
+   "bridge_ok": true,
+   "bridge_answer": "冰城综合站的主供电站是**小兴发电厂**。",
+   "final_answer": "小兴发电厂的装机容量是 **373 兆瓦**。",
+   "ok": true
+  },
+  {
+   "query_id": "s7-2hop-18",
+   "bridge_ok": true,
+   "bridge_answer": "鹿城综合站的主供电站是**六盘发电厂**。",
+   "final_answer": "根据您提供的信息，**盘发电厂的装机容量是 520 兆瓦**。\n\n请注意，您在第一个问题中",
+   "ok": true
+  },
+  {
+   "query_id": "s7-2hop-19",
+   "bridge_ok": true,
+   "bridge_answer": "根据您提供的信息，**雁城综合站的主供电站是长白发电厂。**",
+   "final_answer": "长白发电厂的装机容量是 **500 兆瓦**。",
+   "ok": true
+  },
+  {
+   "query_id": "s7-2hop-20",
+   "bridge_ok": true,
+   "bridge_answer": "鹤城综合站的主供电站是**南岭发电厂**。",
+   "final_answer": "南岭发电厂的装机容量是 **264 兆瓦**。",
+   "ok": true
+  }
+ ],
+ "G5": [
+  {
+   "query_id": "test-Q00001",
+   "gold_slot_id": "TEST-0001",
+   "second_slot_id": "TEST-0003",
+   "answer_single": "284万千瓦时",
+   "answer_dual": "284万千瓦时",
+   "single_ok": true,
+   "dual_ok": true
+  },
+  {
+   "query_id": "test-Q00002",
+   "gold_slot_id": "TEST-0001",
+   "second_slot_id": "TEST-0003",
+   "answer_single": "岳汐潮汐电站的年发电量是 **284万千瓦时**。",
+   "answer_dual": "岳汐潮汐电站的年发电量为 **284万千瓦时**。",
+   "single_ok": true,
+   "dual_ok": true
+  },
+  {
+   "query_id": "test-Q00004",
+   "gold_slot_id": "TEST-0002",
+   "second_slot_id": "TEST-0004",
+   "answer_single": "422兆瓦",
+   "answer_dual": "506兆瓦",
+   "single_ok": true,
+   "dual_ok": false
+  },
+  {
+   "query_id": "test-Q00005",
+   "gold_slot_id": "TEST-0002",
+   "second_slot_id": "TEST-0004",
+   "answer_single": "岳汐潮汐电站的装机容量是 **422兆瓦**。",
+   "answer_dual": "岳汐潮汐电站的新站的装机容量是 **506兆瓦**。",
+   "single_ok": true,
+   "dual_ok": false
+  },
+  {
+   "query_id": "test-Q00007",
+   "gold_slot_id": "TEST-0003",
+   "second_slot_id": "TEST-0001",
+   "answer_single": "683万千瓦时",
+   "answer_dual": "284万千瓦时",
+   "single_ok": true,
+   "dual_ok": false
+  },
+  {
+   "query_id": "test-Q00008",
+   "gold_slot_id": "TEST-0003",
+   "second_slot_id": "TEST-0001",
+   "answer_single": "请您提供您希望我核对的**具体记录或数据来源**。\n\n我目前只知道“岳汐潮汐电站新站的",
+   "answer_dual": "请您提供您希望我核对的**具体记录或数据来源**。\n\n我目前只看到了您提供的信息是：“岳汐潮汐电",
+   "single_ok": false,
+   "dual_ok": false
+  },
+  {
+   "query_id": "test-Q00009",
+   "gold_slot_id": "TEST-0003",
+   "second_slot_id": "TEST-0001",
+   "answer_single": "683万千瓦时",
+   "answer_dual": "284万千瓦时",
+   "single_ok": true,
+   "dual_ok": false
+  },
+  {
+   "query_id": "test-Q00011",
+   "gold_slot_id": "TEST-0004",
+   "second_slot_id": "TEST-0002",
+   "answer_single": "506兆瓦",
+   "answer_dual": "506兆瓦",
+   "single_ok": true,
+   "dual_ok": true
+  },
+  {
+   "query_id": "test-Q00012",
+   "gold_slot_id": "TEST-0004",
+   "second_slot_id": "TEST-0002",
+   "answer_single": "岳汐潮汐电站新站的装机容量是 **506兆瓦**。",
+   "answer_dual": "岳汐潮汐电站新站的装机容量为 **506兆瓦**。",
+   "single_ok": true,
+   "dual_ok": true
+  },
+  {
+   "query_id": "test-Q00013",
+   "gold_slot_id": "TEST-0004",
+   "second_slot_id": "TEST-0002",
+   "answer_single": "506兆瓦",
+   "answer_dual": "506兆瓦",
+   "single_ok": true,
+   "dual_ok": true
+  },
+  {
+   "query_id": "test-Q00015",
+   "gold_slot_id": "TEST-0005",
+   "second_slot_id": "TEST-0001",
+   "answer_single": "745万千瓦时",
+   "answer_dual": "284万千瓦时",
+   "single_ok": true,
+   "dual_ok": false
+  },
+  {
+   "query_id": "test-Q00016",
+   "gold_slot_id": "TEST-0005",
+   "second_slot_id": "TEST-0001",
+   "answer_single": "请您提供您希望我核对的**岳汐潮汐电站扩建记录**的具体信息或文件。\n\n我目前只看到了您提供",
+   "answer_dual": "请您提供您希望我核对的**岳汐潮汐电站扩建记录**的具体信息或数据。\n\n我目前只看到了您提供",
+   "single_ok": false,
+   "dual_ok": false
+  },
+  {
+   "query_id": "test-Q00017",
+   "gold_slot_id": "TEST-0005",
+   "second_slot_id": "TEST-0001",
+   "answer_single": "745万千瓦时",
+   "answer_dual": "284万千瓦时",
+   "single_ok": true,
+   "dual_ok": false
+  },
+  {
+   "query_id": "test-Q00018",
+   "gold_slot_id": "TEST-0006",
+   "second_slot_id": "TEST-0002",
+   "answer_single": "128兆瓦",
+   "answer_dual": "128兆瓦",
+   "single_ok": true,
+   "dual_ok": true
+  },
+  {
+   "query_id": "test-Q00019",
+   "gold_slot_id": "TEST-0006",
+   "second_slot_id": "TEST-0002",
+   "answer_single": "岳汐潮汐电站扩建的装机容量是 **128兆瓦**。",
+   "answer_dual": "岳汐潮汐电站扩建的装机容量为 **128兆瓦**。",
+   "single_ok": true,
+   "dual_ok": true
+  },
+  {
+   "query_id": "test-Q00020",
+   "gold_slot_id": "TEST-0006",
+   "second_slot_id": "TEST-0002",
+   "answer_single": "128兆瓦",
+   "answer_dual": "128兆瓦",
+   "single_ok": true,
+   "dual_ok": true
+  },
+  {
+   "query_id": "test-Q00021",
+   "gold_slot_id": "TEST-0007",
+   "second_slot_id": "TEST-0009",
+   "answer_single": "230米",
+   "answer_dual": "230米",
+   "single_ok": true,
+   "dual_ok": true
+  },
+  {
+   "query_id": "test-Q00022",
+   "gold_slot_id": "TEST-0007",
+   "second_slot_id": "TEST-0009",
+   "answer_single": "岑崖跨江桥的主跨长度是 **230米**。",
+   "answer_dual": "岑崖跨江桥的主跨长度是 **230米**。",
+   "single_ok": true,
+   "dual_ok": true
+  },
+  {
+   "query_id": "test-Q00024",
+   "gold_slot_id": "TEST-0008",
+   "second_slot_id": "TEST-0010",
+   "answer_single": "28米",
+   "answer_dual": "28米",
+   "single_ok": true,
+   "dual_ok": true
+  },
+  {
+   "query_id": "test-Q00025",
+   "gold_slot_id": "TEST-0008",
+   "second_slot_id": "TEST-0010",
+   "answer_single": "请您提供您所指的“岑崖跨江桥记录”，我才能帮您核对桥面宽度数值。\n\n您能否提供以下信息",
+   "answer_dual": "请您提供您所指的“岑崖跨江桥记录”的具体信息或上下文。\n\n为了能帮您核对桥面宽度，我",
+   "single_ok": false,
+   "dual_ok": false
+  },
+  {
+   "query_id": "test-Q00027",
+   "gold_slot_id": "TEST-0009",
+   "second_slot_id": "TEST-0007",
+   "answer_single": "484米",
+   "answer_dual": "230米",
+   "single_ok": true,
+   "dual_ok": false
+  },
+  {
+   "query_id": "test-Q00028",
+   "gold_slot_id": "TEST-0009",
+   "second_slot_id": "TEST-0007",
+   "answer_single": "岑崖跨江桥新站的主跨长度为 **484米**。",
+   "answer_dual": "岑崖跨江桥新站的主跨长度为 **230米**。",
+   "single_ok": true,
+   "dual_ok": false
+  },
+  {
+   "query_id": "test-Q00029",
+   "gold_slot_id": "TEST-0009",
+   "second_slot_id": "TEST-0007",
+   "answer_single": "484米",
+   "answer_dual": "230米",
+   "single_ok": true,
+   "dual_ok": false
+  },
+  {
+   "query_id": "test-Q00031",
+   "gold_slot_id": "TEST-0010",
+   "second_slot_id": "TEST-0008",
+   "answer_single": "22米",
+   "answer_dual": "28米",
+   "single_ok": true,
+   "dual_ok": false
+  },
+  {
+   "query_id": "test-Q00032",
+   "gold_slot_id": "TEST-0010",
+   "second_slot_id": "TEST-0008",
+   "answer_single": "岑崖跨江桥新站的桥面宽度为 **22米**。",
+   "answer_dual": "岑崖跨江桥新站的桥面宽度为 **22米**。",
+   "single_ok": true,
+   "dual_ok": true
+  },
+  {
+   "query_id": "test-Q00033",
+   "gold_slot_id": "TEST-0010",
+   "second_slot_id": "TEST-0008",
+   "answer_single": "22米",
+   "answer_dual": "28米",
+   "single_ok": true,
+   "dual_ok": false
+  },
+  {
+   "query_id": "test-Q00034",
+   "gold_slot_id": "TEST-0011",
+   "second_slot_id": "TEST-0007",
+   "answer_single": "807米",
+   "answer_dual": "807米",
+   "single_ok": true,
+   "dual_ok": true
+  },
+  {
+   "query_id": "test-Q00035",
+   "gold_slot_id": "TEST-0011",
+   "second_slot_id": "TEST-0007",
+   "answer_single": "请您提供您希望我核对的**具体记录或文件**。\n\n我目前只看到了您提供的一句话：“岑崖跨江桥扩",
+   "answer_dual": "请您提供您希望我核对的**具体记录或文件**。\n\n我目前没有您提到的“岑崖跨江桥扩建记录”，",
+   "single_ok": false,
+   "dual_ok": false
+  },
+  {
+   "query_id": "test-Q00036",
+   "gold_slot_id": "TEST-0011",
+   "second_slot_id": "TEST-0007",
+   "answer_single": "807米",
+   "answer_dual": "807米",
+   "single_ok": true,
+   "dual_ok": true
+  },
+  {
+   "query_id": "test-Q00037",
+   "gold_slot_id": "TEST-0012",
+   "second_slot_id": "TEST-0008",
+   "answer_single": "41米",
+   "answer_dual": "41米",
+   "single_ok": true,
+   "dual_ok": true
+  },
+  {
+   "query_id": "test-Q00038",
+   "gold_slot_id": "TEST-0012",
+   "second_slot_id": "TEST-0008",
+   "answer_single": "岑崖跨江桥扩建的桥面宽度为 **41米**。",
+   "answer_dual": "岑崖跨江桥扩建的桥面宽度为 **41米**。",
+   "single_ok": true,
+   "dual_ok": true
+  },
+  {
+   "query_id": "test-Q00039",
+   "gold_slot_id": "TEST-0012",
+   "second_slot_id": "TEST-0008",
+   "answer_single": "41米",
+   "answer_dual": "41米",
+   "single_ok": true,
+   "dual_ok": true
+  },
+  {
+   "query_id": "test-Q00041",
+   "gold_slot_id": "TEST-0013",
+   "second_slot_id": "TEST-0015",
+   "answer_single": "415万千瓦时",
+   "answer_dual": "415万千瓦时",
+   "single_ok": true,
+   "dual_ok": true
+  },
+  {
+   "query_id": "test-Q00042",
+   "gold_slot_id": "TEST-0013",
+   "second_slot_id": "TEST-0015",
+   "answer_single": "请您提供您希望我核对的**霜渚潮汐电站的记录**，或者提供**您认为的正确数值**，我才能",
+   "answer_dual": "请您提供您希望我核对的**霜渚潮汐电站的记录**。\n\n我目前只看到了您提供的信息是：“霜渚",
+   "single_ok": false,
+   "dual_ok": false
+  },
+  {
+   "query_id": "test-Q00044",
+   "gold_slot_id": "TEST-0014",
+   "second_slot_id": "TEST-0016",
+   "answer_single": "613兆瓦",
+   "answer_dual": "613兆瓦",
+   "single_ok": true,
+   "dual_ok": true
+  },
+  {
+   "query_id": "test-Q00045",
+   "gold_slot_id": "TEST-0014",
+   "second_slot_id": "TEST-0016",
+   "answer_single": "请您提供您所参考的“霜渚潮汐电站记录”，我才能帮您核对装机容量的数值。\n\n您刚才提供",
+   "answer_dual": "请您提供您希望我核对的“霜渚潮汐电站”的记录信息。\n\n您没有提供任何具体的记录或数据，所以我",
+   "single_ok": false,
+   "dual_ok": false
+  },
+  {
+   "query_id": "test-Q00047",
+   "gold_slot_id": "TEST-0015",
+   "second_slot_id": "TEST-0013",
+   "answer_single": "472万千瓦时",
+   "answer_dual": "415万千瓦时",
+   "single_ok": true,
+   "dual_ok": false
+  },
+  {
+   "query_id": "test-Q00048",
+   "gold_slot_id": "TEST-0015",
+   "second_slot_id": "TEST-0013",
+   "answer_single": "霜渚潮汐电站新站的年发电量是 **472万千瓦时**。",
+   "answer_dual": "霜渚潮汐电站新站的年发电量是 **415万千瓦时**。",
+   "single_ok": true,
+   "dual_ok": false
+  },
+  {
+   "query_id": "test-Q00049",
+   "gold_slot_id": "TEST-0015",
+   "second_slot_id": "TEST-0013",
+   "answer_single": "472万千瓦时",
+   "answer_dual": "415万千瓦时",
+   "single_ok": true,
+   "dual_ok": false
+  },
+  {
+   "query_id": "test-Q00051",
+   "gold_slot_id": "TEST-0016",
+   "second_slot_id": "TEST-0014",
+   "answer_single": "798兆瓦",
+   "answer_dual": "798兆瓦",
+   "single_ok": true,
+   "dual_ok": true
+  },
+  {
+   "query_id": "test-Q00052",
+   "gold_slot_id": "TEST-0016",
+   "second_slot_id": "TEST-0014",
+   "answer_single": "霜渚潮汐电站新站的装机容量是 **798兆瓦**。",
+   "answer_dual": "霜渚潮汐电站新站的装机容量是 **798兆瓦**。",
+   "single_ok": true,
+   "dual_ok": true
+  },
+  {
+   "query_id": "test-Q00053",
+   "gold_slot_id": "TEST-0016",
+   "second_slot_id": "TEST-0014",
+   "answer_single": "798兆瓦",
+   "answer_dual": "798兆瓦",
+   "single_ok": true,
+   "dual_ok": true
+  },
+  {
+   "query_id": "test-Q00055",
+   "gold_slot_id": "TEST-0017",
+   "second_slot_id": "TEST-0013",
+   "answer_single": "363万千瓦时",
+   "answer_dual": "415万千瓦时",
+   "single_ok": true,
+   "dual_ok": false
+  },
+  {
+   "query_id": "test-Q00056",
+   "gold_slot_id": "TEST-0017",
+   "second_slot_id": "TEST-0013",
+   "answer_single": "霜渚潮汐电站扩建的年发电量是 **363万千瓦时**。",
+   "answer_dual": "霜渚潮汐电站扩建的年发电量为 **415万千瓦时**。",
+   "single_ok": true,
+   "dual_ok": false
+  },
+  {
+   "query_id": "test-Q00057",
+   "gold_slot_id": "TEST-0017",
+   "second_slot_id": "TEST-0013",
+   "answer_single": "363万千瓦时",
+   "answer_dual": "363万千瓦时",
+   "single_ok": true,
+   "dual_ok": true
+  },
+  {
+   "query_id": "test-Q00059",
+   "gold_slot_id": "TEST-0018",
+   "second_slot_id": "TEST-0014",
+   "answer_single": "727兆瓦",
+   "answer_dual": "727兆瓦",
+   "single_ok": true,
+   "dual_ok": true
+  },
+  {
+   "query_id": "test-Q00060",
+   "gold_slot_id": "TEST-0018",
+   "second_slot_id": "TEST-0014",
+   "answer_single": "霜渚潮汐电站扩建的装机容量是 **727兆瓦**。",
+   "answer_dual": "霜渚潮汐电站扩建的装机容量是 **613兆瓦**。",
+   "single_ok": true,
+   "dual_ok": false
+  },
+  {
+   "query_id": "test-Q00061",
+   "gold_slot_id": "TEST-0018",
+   "second_slot_id": "TEST-0014",
+   "answer_single": "727兆瓦",
+   "answer_dual": "727兆瓦",
+   "single_ok": true,
+   "dual_ok": true
+  },
+  {
+   "query_id": "test-Q00062",
+   "gold_slot_id": "TEST-0019",
+   "second_slot_id": "TEST-0021",
+   "answer_single": "710万千瓦时",
+   "answer_dual": "889万千瓦时",
+   "single_ok": true,
+   "dual_ok": false
+  },
+  {
+   "query_id": "test-Q00063",
+   "gold_slot_id": "TEST-0019",
+   "second_slot_id": "TEST-0021",
+   "answer_single": "峥岭潮汐电站的年发电量是 **710万千瓦时**。",
+   "answer_dual": "峥岭潮汐电站的年发电量是 **889万千瓦时**。",
+   "single_ok": true,
+   "dual_ok": false
+  },
+  {
+   "query_id": "test-Q00065",
+   "gold_slot_id": "TEST-0020",
+   "second_slot_id": "TEST-0022",
+   "answer_single": "533兆瓦",
+   "answer_dual": "843兆瓦",
+   "single_ok": true,
+   "dual_ok": false
+  },
+  {
+   "query_id": "test-Q00066",
+   "gold_slot_id": "TEST-0020",
+   "second_slot_id": "TEST-0022",
+   "answer_single": "峥岭潮汐电站的装机容量是 **533兆瓦**。",
+   "answer_dual": "峥岭潮汐电站的装机容量是 **843兆瓦**。",
+   "single_ok": true,
+   "dual_ok": false
+  },
+  {
+   "query_id": "test-Q00068",
+   "gold_slot_id": "TEST-0021",
+   "second_slot_id": "TEST-0019",
+   "answer_single": "889万千瓦时",
+   "answer_dual": "889万千瓦时",
+   "single_ok": true,
+   "dual_ok": true
+  },
+  {
+   "query_id": "test-Q00069",
+   "gold_slot_id": "TEST-0021",
+   "second_slot_id": "TEST-0019",
+   "answer_single": "峥岭潮汐电站新站的年发电量是 **889万千瓦时**。",
+   "answer_dual": "峥岭潮汐电站新站的年发电量是 **889万千瓦时**。",
+   "single_ok": true,
+   "dual_ok": true
+  },
+  {
+   "query_id": "test-Q00070",
+   "gold_slot_id": "TEST-0021",
+   "second_slot_id": "TEST-0019",
+   "answer_single": "889万千瓦时",
+   "answer_dual": "889万千瓦时",
+   "single_ok": true,
+   "dual_ok": true
+  },
+  {
+   "query_id": "test-Q00071",
+   "gold_slot_id": "TEST-0022",
+   "second_slot_id": "TEST-0020",
+   "answer_single": "843兆瓦",
+   "answer_dual": "843兆瓦",
+   "single_ok": true,
+   "dual_ok": true
+  },
+  {
+   "query_id": "test-Q00072",
+   "gold_slot_id": "TEST-0022",
+   "second_slot_id": "TEST-0020",
+   "answer_single": "峥岭潮汐电站新站的装机容量是 **843兆瓦**。",
+   "answer_dual": "峥岭潮汐电站新站的装机容量是 **843兆瓦**。",
+   "single_ok": true,
+   "dual_ok": true
+  },
+  {
+   "query_id": "test-Q00073",
+   "gold_slot_id": "TEST-0022",
+   "second_slot_id": "TEST-0020",
+   "answer_single": "843兆瓦",
+   "answer_dual": "843兆瓦",
+   "single_ok": true,
+   "dual_ok": true
+  },
+  {
+   "query_id": "test-Q00074",
+   "gold_slot_id": "TEST-0023",
+   "second_slot_id": "TEST-0019",
+   "answer_single": "824万千瓦时",
+   "answer_dual": "710万千瓦时",
+   "single_ok": true,
+   "dual_ok": false
+  },
+  {
+   "query_id": "test-Q00075",
+   "gold_slot_id": "TEST-0023",
+   "second_slot_id": "TEST-0019",
+   "answer_single": "峥岭潮汐电站扩建的年发电量是 **824万千瓦时**。",
+   "answer_dual": "峥岭潮汐电站扩建的年发电量为 **710万千瓦时**。",
+   "single_ok": true,
+   "dual_ok": false
+  },
+  {
+   "query_id": "test-Q00076",
+   "gold_slot_id": "TEST-0023",
+   "second_slot_id": "TEST-0019",
+   "answer_single": "824万千瓦时",
+   "answer_dual": "824万千瓦时",
+   "single_ok": true,
+   "dual_ok": true
+  },
+  {
+   "query_id": "test-Q00078",
+   "gold_slot_id": "TEST-0024",
+   "second_slot_id": "TEST-0020",
+   "answer_single": "215兆瓦",
+   "answer_dual": "215兆瓦",
+   "single_ok": true,
+   "dual_ok": true
+  },
+  {
+   "query_id": "test-Q00079",
+   "gold_slot_id": "TEST-0024",
+   "second_slot_id": "TEST-0020",
+   "answer_single": "峥岭潮汐电站扩建的装机容量是 **215兆瓦**。",
+   "answer_dual": "峥岭潮汐电站扩建的装机容量是 **215兆瓦**。",
+   "single_ok": true,
+   "dual_ok": true
+  },
+  {
+   "query_id": "test-Q00080",
+   "gold_slot_id": "TEST-0024",
+   "second_slot_id": "TEST-0020",
+   "answer_single": "215兆瓦",
+   "answer_dual": "215兆瓦",
+   "single_ok": true,
+   "dual_ok": true
+  },
+  {
+   "query_id": "test-Q00082",
+   "gold_slot_id": "TEST-0025",
+   "second_slot_id": "TEST-0027",
+   "answer_single": "1360万立方米",
+   "answer_dual": "1360万立方米",
+   "single_ok": true,
+   "dual_ok": true
+  },
+  {
+   "query_id": "test-Q00083",
+   "gold_slot_id": "TEST-0025",
+   "second_slot_id": "TEST-0027",
+   "answer_single": "岑岬水库的设计库容是 **1360万立方米**。",
+   "answer_dual": "岑岬水库的设计库容是 **1360万立方米**。",
+   "single_ok": true,
+   "dual_ok": true
+  },
+  {
+   "query_id": "test-Q00085",
+   "gold_slot_id": "TEST-0026",
+   "second_slot_id": "TEST-0028",
+   "answer_single": "264公顷",
+   "answer_dual": "900公顷",
+   "single_ok": true,
+   "dual_ok": false
+  },
+  {
+   "query_id": "test-Q00086",
+   "gold_slot_id": "TEST-0026",
+   "second_slot_id": "TEST-0028",
+   "answer_single": "岑岬水库的水面面积是 **264 公顷**。",
+   "answer_dual": "岑岬水库的水面面积是 **264公顷**。",
+   "single_ok": true,
+   "dual_ok": true
+  },
+  {
+   "query_id": "test-Q00088",
+   "gold_slot_id": "TEST-0027",
+   "second_slot_id": "TEST-0025",
+   "answer_single": "711万立方米",
+   "answer_dual": "1360万立方米",
+   "single_ok": true,
+   "dual_ok": false
+  },
+  {
+   "query_id": "test-Q00089",
+   "gold_slot_id": "TEST-0027",
+   "second_slot_id": "TEST-0025",
+   "answer_single": "岑岬水库新站的设计库容为 **711万立方米**。",
+   "answer_dual": "岑岬水库新站的设计库容为 **1360万立方米**。",
+   "single_ok": true,
+   "dual_ok": false
+  },
+  {
+   "query_id": "test-Q00090",
+   "gold_slot_id": "TEST-0027",
+   "second_slot_id": "TEST-0025",
+   "answer_single": "711万立方米",
+   "answer_dual": "1360万立方米",
+   "single_ok": true,
+   "dual_ok": false
+  },
+  {
+   "query_id": "test-Q00092",
+   "gold_slot_id": "TEST-0028",
+   "second_slot_id": "TEST-0026",
+   "answer_single": "900公顷",
+   "answer_dual": "900公顷",
+   "single_ok": true,
+   "dual_ok": true
+  },
+  {
+   "query_id": "test-Q00093",
+   "gold_slot_id": "TEST-0028",
+   "second_slot_id": "TEST-0026",
+   "answer_single": "岑岬水库新站的水面面积是 **900公顷**。",
+   "answer_dual": "岑岬水库新站的水面面积是 **900公顷**。",
+   "single_ok": true,
+   "dual_ok": true
+  },
+  {
+   "query_id": "test-Q00094",
+   "gold_slot_id": "TEST-0028",
+   "second_slot_id": "TEST-0026",
+   "answer_single": "900公顷",
+   "answer_dual": "900公顷",
+   "single_ok": true,
+   "dual_ok": true
+  },
+  {
+   "query_id": "test-Q00095",
+   "gold_slot_id": "TEST-0029",
+   "second_slot_id": "TEST-0025",
+   "answer_single": "2320万立方米",
+   "answer_dual": "2320万立方米",
+   "single_ok": true,
+   "dual_ok": true
+  },
+  {
+   "query_id": "test-Q00096",
+   "gold_slot_id": "TEST-0029",
+   "second_slot_id": "TEST-0025",
+   "answer_single": "岑岬水库扩建的设计库容为 **2320万立方米**。",
+   "answer_dual": "岑岬水库扩建的设计库容为 **2320万立方米**。",
+   "single_ok": true,
+   "dual_ok": true
+  },
+  {
+   "query_id": "test-Q00097",
+   "gold_slot_id": "TEST-0029",
+   "second_slot_id": "TEST-0025",
+   "answer_single": "2320万立方米",
+   "answer_dual": "2320万立方米",
+   "single_ok": true,
+   "dual_ok": true
+  },
+  {
+   "query_id": "test-Q00099",
+   "gold_slot_id": "TEST-0030",
+   "second_slot_id": "TEST-0026",
+   "answer_single": "161公顷",
+   "answer_dual": "161公顷",
+   "single_ok": true,
+   "dual_ok": true
+  },
+  {
+   "query_id": "test-Q00100",
+   "gold_slot_id": "TEST-0030",
+   "second_slot_id": "TEST-0026",
+   "answer_single": "岑岬水库扩建的水面面积为 **161公顷**。",
+   "answer_dual": "岑岬水库扩建的水面面积为 **161公顷**。",
+   "single_ok": true,
+   "dual_ok": true
+  },
+  {
+   "query_id": "test-Q00101",
+   "gold_slot_id": "TEST-0030",
+   "second_slot_id": "TEST-0026",
+   "answer_single": "161公顷",
+   "answer_dual": "161公顷",
+   "single_ok": true,
+   "dual_ok": true
+  },
+  {
+   "query_id": "test-Q00103",
+   "gold_slot_id": "TEST-0031",
+   "second_slot_id": "TEST-0033",
+   "answer_single": "352兆瓦",
+   "answer_dual": "605兆瓦",
+   "single_ok": true,
+   "dual_ok": false
+  },
+  {
+   "query_id": "test-Q00104",
+   "gold_slot_id": "TEST-0031",
+   "second_slot_id": "TEST-0033",
+   "answer_single": "雾崖光伏园的装机容量是 **352兆瓦**。",
+   "answer_dual": "雾崖光伏园的装机容量是 **605兆瓦**。",
+   "single_ok": true,
+   "dual_ok": false
+  },
+  {
+   "query_id": "test-Q00106",
+   "gold_slot_id": "TEST-0032",
+   "second_slot_id": "TEST-0034",
+   "answer_single": "71公顷",
+   "answer_dual": "100公顷",
+   "single_ok": true,
+   "dual_ok": false
+  },
+  {
+   "query_id": "test-Q00107",
+   "gold_slot_id": "TEST-0032",
+   "second_slot_id": "TEST-0034",
+   "answer_single": "请您提供您希望我核对的“雾崖光伏园记录”。\n\n我目前只知道您提供的信息是：“雾崖光伏园",
+   "answer_dual": "请您提供您希望我核对的“雾崖光伏园记录”。\n\n我目前没有看到任何具体的记录信息，所以请您提供相关",
+   "single_ok": false,
+   "dual_ok": false
+  },
+  {
+   "query_id": "test-Q00109",
+   "gold_slot_id": "TEST-0033",
+   "second_slot_id": "TEST-0031",
+   "answer_single": "605兆瓦",
+   "answer_dual": "605兆瓦",
+   "single_ok": true,
+   "dual_ok": true
+  },
+  {
+   "query_id": "test-Q00110",
+   "gold_slot_id": "TEST-0033",
+   "second_slot_id": "TEST-0031",
+   "answer_single": "雾崖光伏园新站的装机容量是 **605兆瓦**。",
+   "answer_dual": "雾崖光伏园新站的装机容量是 **605兆瓦**。",
+   "single_ok": true,
+   "dual_ok": true
+  },
+  {
+   "query_id": "test-Q00111",
+   "gold_slot_id": "TEST-0033",
+   "second_slot_id": "TEST-0031",
+   "answer_single": "605兆瓦",
+   "answer_dual": "605兆瓦",
+   "single_ok": true,
+   "dual_ok": true
+  },
+  {
+   "query_id": "test-Q00112",
+   "gold_slot_id": "TEST-0034",
+   "second_slot_id": "TEST-0032",
+   "answer_single": "100公顷",
+   "answer_dual": "100公顷",
+   "single_ok": true,
+   "dual_ok": true
+  },
+  {
+   "query_id": "test-Q00113",
+   "gold_slot_id": "TEST-0034",
+   "second_slot_id": "TEST-0032",
+   "answer_single": "雾崖光伏园新站的规划面积是 **100公顷**。",
+   "answer_dual": "雾崖光伏园新站的规划面积为 **100公顷**。",
+   "single_ok": true,
+   "dual_ok": true
+  },
+  {
+   "query_id": "test-Q00114",
+   "gold_slot_id": "TEST-0034",
+   "second_slot_id": "TEST-0032",
+   "answer_single": "100公顷",
+   "answer_dual": "100公顷",
+   "single_ok": true,
+   "dual_ok": true
+  },
+  {
+   "query_id": "test-Q00116",
+   "gold_slot_id": "TEST-0035",
+   "second_slot_id": "TEST-0031",
+   "answer_single": "393兆瓦",
+   "answer_dual": "352兆瓦",
+   "single_ok": true,
+   "dual_ok": false
+  },
+  {
+   "query_id": "test-Q00117",
+   "gold_slot_id": "TEST-0035",
+   "second_slot_id": "TEST-0031",
+   "answer_single": "您提供的文本中提到：“雾崖光伏园扩建的装机容量为**393兆瓦**。”\n\n**请注意：**",
+   "answer_dual": "请您提供您希望我核对的“雾崖光伏园扩建记录”。\n\n我目前没有您提到的任何具体的记录或文件。请",
+   "single_ok": true,
+   "dual_ok": false
+  },
+  {
+   "query_id": "test-Q00118",
+   "gold_slot_id": "TEST-0035",
+   "second_slot_id": "TEST-0031",
+   "answer_single": "393兆瓦",
+   "answer_dual": "352兆瓦",
+   "single_ok": true,
+   "dual_ok": false
+  },
+  {
+   "query_id": "test-Q00120",
+   "gold_slot_id": "TEST-0036",
+   "second_slot_id": "TEST-0032",
+   "answer_single": "38公顷",
+   "answer_dual": "38公顷",
+   "single_ok": true,
+   "dual_ok": true
+  },
+  {
+   "query_id": "test-Q00121",
+   "gold_slot_id": "TEST-0036",
+   "second_slot_id": "TEST-0032",
+   "answer_single": "您好，根据您提供的信息，**雾崖光伏园扩建的规划面积是38公顷**。\n\n请问您希望我",
+   "answer_dual": "请您提供您希望我核对的“雾崖光伏园扩建记录”。\n\n我目前没有看到任何相关的记录信息，因此我无法",
+   "single_ok": true,
+   "dual_ok": false
+  },
+  {
+   "query_id": "test-Q00122",
+   "gold_slot_id": "TEST-0036",
+   "second_slot_id": "TEST-0032",
+   "answer_single": "38公顷",
+   "answer_dual": "38公顷",
+   "single_ok": true,
+   "dual_ok": true
+  },
+  {
+   "query_id": "test-Q00123",
+   "gold_slot_id": "TEST-0037",
+   "second_slot_id": "TEST-0039",
+   "answer_single": "2851万立方米",
+   "answer_dual": "1486万立方米",
+   "single_ok": true,
+   "dual_ok": false
+  },
+  {
+   "query_id": "test-Q00124",
+   "gold_slot_id": "TEST-0037",
+   "second_slot_id": "TEST-0039",
+   "answer_single": "根据您提供的信息，**霓潮水库的设计库容是 2851 万立方米**。",
+   "answer_dual": "根据您提供的信息，**霓潮水库的设计库容为 1486 万立方米**。",
+   "single_ok": true,
+   "dual_ok": false
+  },
+  {
+   "query_id": "test-Q00126",
+   "gold_slot_id": "TEST-0038",
+   "second_slot_id": "TEST-0040",
+   "answer_single": "750公顷",
+   "answer_dual": "750公顷",
+   "single_ok": true,
+   "dual_ok": true
+  },
+  {
+   "query_id": "test-Q00127",
+   "gold_slot_id": "TEST-0038",
+   "second_slot_id": "TEST-0040",
+   "answer_single": "您提供的文本中提到：“霓潮水库的水面面积为**750公顷**。”\n\n如果您希望我核对这个数值的**",
+   "answer_dual": "请您提供您希望我核对的**原始记录**或**您认为的正确数值**。\n\n我目前只看到了您提供的信息是：“",
+   "single_ok": true,
+   "dual_ok": false
+  },
+  {
+   "query_id": "test-Q00129",
+   "gold_slot_id": "TEST-0039",
+   "second_slot_id": "TEST-0037",
+   "answer_single": "1486万立方米",
+   "answer_dual": "1486万立方米",
+   "single_ok": true,
+   "dual_ok": true
+  },
+  {
+   "query_id": "test-Q00130",
+   "gold_slot_id": "TEST-0039",
+   "second_slot_id": "TEST-0037",
+   "answer_single": "根据您提供的信息，**霓潮水库新站的设计库容为1486万立方米**。",
+   "answer_dual": "根据您提供的信息，**霓潮水库新站的设计库容为 1486 万立方米**。",
+   "single_ok": true,
+   "dual_ok": true
+  },
+  {
+   "query_id": "test-Q00131",
+   "gold_slot_id": "TEST-0039",
+   "second_slot_id": "TEST-0037",
+   "answer_single": "1486万立方米",
+   "answer_dual": "1486万立方米",
+   "single_ok": true,
+   "dual_ok": true
+  },
+  {
+   "query_id": "test-Q00132",
+   "gold_slot_id": "TEST-0040",
+   "second_slot_id": "TEST-0038",
+   "answer_single": "587公顷",
+   "answer_dual": "750公顷",
+   "single_ok": true,
+   "dual_ok": false
+  },
+  {
+   "query_id": "test-Q00133",
+   "gold_slot_id": "TEST-0040",
+   "second_slot_id": "TEST-0038",
+   "answer_single": "霓潮水库新站的水面面积是 **587 公顷**。",
+   "answer_dual": "霓潮水库新站的水面面积为 **750公顷**。",
+   "single_ok": true,
+   "dual_ok": false
+  },
+  {
+   "query_id": "test-Q00134",
+   "gold_slot_id": "TEST-0040",
+   "second_slot_id": "TEST-0038",
+   "answer_single": "587公顷",
+   "answer_dual": "587公顷",
+   "single_ok": true,
+   "dual_ok": true
+  },
+  {
+   "query_id": "test-Q00135",
+   "gold_slot_id": "TEST-0041",
+   "second_slot_id": "TEST-0037",
+   "answer_single": "658万立方米",
+   "answer_dual": "658万立方米",
+   "single_ok": true,
+   "dual_ok": true
+  },
+  {
+   "query_id": "test-Q00136",
+   "gold_slot_id": "TEST-0041",
+   "second_slot_id": "TEST-0037",
+   "answer_single": "您提供的文本中提到：“霓潮水库扩建的设计库容为**658万立方米**。”\n\n如果您需要我核对这个",
+   "answer_dual": "请您提供您希望我核对的**具体设计记录**或**相关文件**。\n\n我目前没有您提到的“霓潮水库扩",
+   "single_ok": true,
+   "dual_ok": false
+  },
+  {
+   "query_id": "test-Q00137",
+   "gold_slot_id": "TEST-0041",
+   "second_slot_id": "TEST-0037",
+   "answer_single": "658万立方米",
+   "answer_dual": "658万立方米",
+   "single_ok": true,
+   "dual_ok": true
+  },
+  {
+   "query_id": "test-Q00139",
+   "gold_slot_id": "TEST-0042",
+   "second_slot_id": "TEST-0038",
+   "answer_single": "785公顷",
+   "answer_dual": "785公顷",
+   "single_ok": true,
+   "dual_ok": true
+  },
+  {
+   "query_id": "test-Q00140",
+   "gold_slot_id": "TEST-0042",
+   "second_slot_id": "TEST-0038",
+   "answer_single": "您提供的文本中提到：“霓潮水库扩建的**水面面积为785公顷**。”\n\n如果您需要我核对这个",
+   "answer_dual": "请您提供您希望我核对的**具体记录或数据**。\n\n您在问题中提到了“霓潮水库扩建记录的水",
+   "single_ok": true,
+   "dual_ok": false
+  },
+  {
+   "query_id": "test-Q00141",
+   "gold_slot_id": "TEST-0042",
+   "second_slot_id": "TEST-0038",
+   "answer_single": "785公顷",
+   "answer_dual": "785公顷",
+   "single_ok": true,
+   "dual_ok": true
+  },
+  {
+   "query_id": "test-Q00143",
+   "gold_slot_id": "TEST-0043",
+   "second_slot_id": "TEST-0045",
+   "answer_single": "386万千瓦时",
+   "answer_dual": "190万千瓦时",
+   "single_ok": true,
+   "dual_ok": false
+  },
+  {
+   "query_id": "test-Q00144",
+   "gold_slot_id": "TEST-0043",
+   "second_slot_id": "TEST-0045",
+   "answer_single": "沧岭潮汐电站的年发电量是 **386万千瓦时**。",
+   "answer_dual": "沧岭潮汐电站的年发电量是 **386万千瓦时**。",
+   "single_ok": true,
+   "dual_ok": true
+  },
+  {
+   "query_id": "test-Q00146",
+   "gold_slot_id": "TEST-0044",
+   "second_slot_id": "TEST-0046",
+   "answer_single": "141兆瓦",
+   "answer_dual": "141兆瓦",
+   "single_ok": true,
+   "dual_ok": true
+  },
+  {
+   "query_id": "test-Q00147",
+   "gold_slot_id": "TEST-0044",
+   "second_slot_id": "TEST-0046",
+   "answer_single": "沧岭潮汐电站的装机容量是 **141兆瓦**。",
+   "answer_dual": "沧岭潮汐电站的装机容量是 **141兆瓦**。",
+   "single_ok": true,
+   "dual_ok": true
+  },
+  {
+   "query_id": "test-Q00149",
+   "gold_slot_id": "TEST-0045",
+   "second_slot_id": "TEST-0043",
+   "answer_single": "190万千瓦时",
+   "answer_dual": "190万千瓦时",
+   "single_ok": true,
+   "dual_ok": true
+  },
+  {
+   "query_id": "test-Q00150",
+   "gold_slot_id": "TEST-0045",
+   "second_slot_id": "TEST-0043",
+   "answer_single": "沧岭潮汐电站新站的年发电量是 **190万千瓦时**。",
+   "answer_dual": "沧岭潮汐电站新站的年发电量是 **190万千瓦时**。",
+   "single_ok": true,
+   "dual_ok": true
+  },
+  {
+   "query_id": "test-Q00151",
+   "gold_slot_id": "TEST-0045",
+   "second_slot_id": "TEST-0043",
+   "answer_single": "190万千瓦时",
+   "answer_dual": "190万千瓦时",
+   "single_ok": true,
+   "dual_ok": true
+  },
+  {
+   "query_id": "test-Q00153",
+   "gold_slot_id": "TEST-0046",
+   "second_slot_id": "TEST-0044",
+   "answer_single": "564兆瓦",
+   "answer_dual": "141兆瓦",
+   "single_ok": true,
+   "dual_ok": false
+  },
+  {
+   "query_id": "test-Q00154",
+   "gold_slot_id": "TEST-0046",
+   "second_slot_id": "TEST-0044",
+   "answer_single": "沧岭潮汐电站新站的装机容量是 **564兆瓦**。",
+   "answer_dual": "沧岭潮汐电站新站的装机容量为 **141兆瓦**。",
+   "single_ok": true,
+   "dual_ok": false
+  },
+  {
+   "query_id": "test-Q00155",
+   "gold_slot_id": "TEST-0046",
+   "second_slot_id": "TEST-0044",
+   "answer_single": "564兆瓦",
+   "answer_dual": "564兆瓦",
+   "single_ok": true,
+   "dual_ok": true
+  },
+  {
+   "query_id": "test-Q00156",
+   "gold_slot_id": "TEST-0047",
+   "second_slot_id": "TEST-0043",
+   "answer_single": "889万千瓦时",
+   "answer_dual": "889万千瓦时",
+   "single_ok": true,
+   "dual_ok": true
+  },
+  {
+   "query_id": "test-Q00157",
+   "gold_slot_id": "TEST-0047",
+   "second_slot_id": "TEST-0043",
+   "answer_single": "沧岭潮汐电站扩建的年发电量是 **889万千瓦时**。",
+   "answer_dual": "沧岭潮汐电站扩建的年发电量为 **889万千瓦时**。",
+   "single_ok": true,
+   "dual_ok": true
+  },
+  {
+   "query_id": "test-Q00158",
+   "gold_slot_id": "TEST-0047",
+   "second_slot_id": "TEST-0043",
+   "answer_single": "889万千瓦时",
+   "answer_dual": "889万千瓦时",
+   "single_ok": true,
+   "dual_ok": true
+  },
+  {
+   "query_id": "test-Q00159",
+   "gold_slot_id": "TEST-0048",
+   "second_slot_id": "TEST-0044",
+   "answer_single": "413兆瓦",
+   "answer_dual": "141兆瓦",
+   "single_ok": true,
+   "dual_ok": false
+  },
+  {
+   "query_id": "test-Q00160",
+   "gold_slot_id": "TEST-0048",
+   "second_slot_id": "TEST-0044",
+   "answer_single": "沧岭潮汐电站扩建的装机容量是 **413兆瓦**。",
+   "answer_dual": "沧岭潮汐电站扩建的装机容量为 **141兆瓦**。",
+   "single_ok": true,
+   "dual_ok": false
+  },
+  {
+   "query_id": "test-Q00161",
+   "gold_slot_id": "TEST-0048",
+   "second_slot_id": "TEST-0044",
+   "answer_single": "413兆瓦",
+   "answer_dual": "413兆瓦",
+   "single_ok": true,
+   "dual_ok": true
+  },
+  {
+   "query_id": "test-Q00163",
+   "gold_slot_id": "TEST-0049",
+   "second_slot_id": "TEST-0051",
+   "answer_single": "175公顷",
+   "answer_dual": "148公顷",
+   "single_ok": true,
+   "dual_ok": false
+  },
+  {
+   "query_id": "test-Q00164",
+   "gold_slot_id": "TEST-0049",
+   "second_slot_id": "TEST-0051",
+   "answer_single": "霜矶生态林的规划面积为 **175公顷**。",
+   "answer_dual": "霜矶生态林的规划面积为 **148公顷**。",
+   "single_ok": true,
+   "dual_ok": false
+  },
+  {
+   "query_id": "test-Q00166",
+   "gold_slot_id": "TEST-0050",
+   "second_slot_id": "TEST-0052",
+   "answer_single": "326米",
+   "answer_dual": "1389米",
+   "single_ok": true,
+   "dual_ok": false
+  },
+  {
+   "query_id": "test-Q00167",
+   "gold_slot_id": "TEST-0050",
+   "second_slot_id": "TEST-0052",
+   "answer_single": "霜矶生态林的林地海拔是 **326米**。",
+   "answer_dual": "霜矶生态林的林地海拔是 **326米**。",
+   "single_ok": true,
+   "dual_ok": true
+  },
+  {
+   "query_id": "test-Q00169",
+   "gold_slot_id": "TEST-0051",
+   "second_slot_id": "TEST-0049",
+   "answer_single": "148公顷",
+   "answer_dual": "148公顷",
+   "single_ok": true,
+   "dual_ok": true
+  },
+  {
+   "query_id": "test-Q00170",
+   "gold_slot_id": "TEST-0051",
+   "second_slot_id": "TEST-0049",
+   "answer_single": "霜矶生态林新站的规划面积为 **148公顷**。",
+   "answer_dual": "霜矶生态林的规划面积为 **148公顷**。",
+   "single_ok": true,
+   "dual_ok": true
+  },
+  {
+   "query_id": "test-Q00171",
+   "gold_slot_id": "TEST-0051",
+   "second_slot_id": "TEST-0049",
+   "answer_single": "148公顷",
+   "answer_dual": "148公顷",
+   "single_ok": true,
+   "dual_ok": true
+  },
+  {
+   "query_id": "test-Q00173",
+   "gold_slot_id": "TEST-0052",
+   "second_slot_id": "TEST-0050",
+   "answer_single": "1389米",
+   "answer_dual": "1389米",
+   "single_ok": true,
+   "dual_ok": true
+  },
+  {
+   "query_id": "test-Q00174",
+   "gold_slot_id": "TEST-0052",
+   "second_slot_id": "TEST-0050",
+   "answer_single": "霜矶生态林新站的林地海拔为 **1389米**。",
+   "answer_dual": "霜矶生态林的林地海拔为 **326米**。",
+   "single_ok": true,
+   "dual_ok": false
+  },
+  {
+   "query_id": "test-Q00175",
+   "gold_slot_id": "TEST-0052",
+   "second_slot_id": "TEST-0050",
+   "answer_single": "1389米",
+   "answer_dual": "1389米",
+   "single_ok": true,
+   "dual_ok": true
+  },
+  {
+   "query_id": "test-Q00177",
+   "gold_slot_id": "TEST-0053",
+   "second_slot_id": "TEST-0049",
+   "answer_single": "62公顷",
+   "answer_dual": "62公顷",
+   "single_ok": true,
+   "dual_ok": true
+  },
+  {
+   "query_id": "test-Q00178",
+   "gold_slot_id": "TEST-0053",
+   "second_slot_id": "TEST-0049",
+   "answer_single": "霜矶生态林扩建的规划面积为 **62公顷**。",
+   "answer_dual": "霜矶生态林的规划面积为 **62公顷**。",
+   "single_ok": true,
+   "dual_ok": true
+  },
+  {
+   "query_id": "test-Q00179",
+   "gold_slot_id": "TEST-0053",
+   "second_slot_id": "TEST-0049",
+   "answer_single": "62公顷",
+   "answer_dual": "62公顷",
+   "single_ok": true,
+   "dual_ok": true
+  },
+  {
+   "query_id": "test-Q00181",
+   "gold_slot_id": "TEST-0054",
+   "second_slot_id": "TEST-0050",
+   "answer_single": "932米",
+   "answer_dual": "932米",
+   "single_ok": true,
+   "dual_ok": true
+  },
+  {
+   "query_id": "test-Q00182",
+   "gold_slot_id": "TEST-0054",
+   "second_slot_id": "TEST-0050",
+   "answer_single": "霜矶生态林扩建的林地海拔是 **932米**。",
+   "answer_dual": "霜矶生态林的林地海拔是 **326米**。",
+   "single_ok": true,
+   "dual_ok": false
+  },
+  {
+   "query_id": "test-Q00183",
+   "gold_slot_id": "TEST-0054",
+   "second_slot_id": "TEST-0050",
+   "answer_single": "932米",
+   "answer_dual": "932米",
+   "single_ok": true,
+   "dual_ok": true
+  },
+  {
+   "query_id": "test-Q00185",
+   "gold_slot_id": "TEST-0055",
+   "second_slot_id": "TEST-0057",
+   "answer_single": "406兆瓦",
+   "answer_dual": "481兆瓦",
+   "single_ok": true,
+   "dual_ok": false
+  },
+  {
+   "query_id": "test-Q00186",
+   "gold_slot_id": "TEST-0055",
+   "second_slot_id": "TEST-0057",
+   "answer_single": "雾峰光伏园的装机容量是 **406兆瓦**。",
+   "answer_dual": "雾峰光伏园的装机容量是 **406兆瓦**。",
+   "single_ok": true,
+   "dual_ok": true
+  },
+  {
+   "query_id": "test-Q00188",
+   "gold_slot_id": "TEST-0056",
+   "second_slot_id": "TEST-0058",
+   "answer_single": "165公顷",
+   "answer_dual": "103公顷",
+   "single_ok": true,
+   "dual_ok": false
+  },
+  {
+   "query_id": "test-Q00189",
+   "gold_slot_id": "TEST-0056",
+   "second_slot_id": "TEST-0058",
+   "answer_single": "请您提供您所指的“雾峰光伏园记录”，我才能帮您核对规划面积的数值。\n\n您是否可以提供相关的",
+   "answer_dual": "请您提供您希望我核对的“雾峰光伏园记录”。\n\n我目前只看到了您提供的信息是：“雾峰光伏园",
+   "single_ok": false,
+   "dual_ok": false
+  },
+  {
+   "query_id": "test-Q00191",
+   "gold_slot_id": "TEST-0057",
+   "second_slot_id": "TEST-0055",
+   "answer_single": "481兆瓦",
+   "answer_dual": "481兆瓦",
+   "single_ok": true,
+   "dual_ok": true
+  },
+  {
+   "query_id": "test-Q00192",
+   "gold_slot_id": "TEST-0057",
+   "second_slot_id": "TEST-0055",
+   "answer_single": "您好，根据您提供的信息，**雾峰光伏园新站的装机容量是481兆瓦 (MW)**。\n\n请",
+   "answer_dual": "请您提供您希望我核对的“雾峰光伏园新站”的记录信息。\n\n我目前只看到了您提供的信息是：“",
+   "single_ok": true,
+   "dual_ok": false
+  },
+  {
+   "query_id": "test-Q00193",
+   "gold_slot_id": "TEST-0057",
+   "second_slot_id": "TEST-0055",
+   "answer_single": "481兆瓦",
+   "answer_dual": "481兆瓦",
+   "single_ok": true,
+   "dual_ok": true
+  },
+  {
+   "query_id": "test-Q00194",
+   "gold_slot_id": "TEST-0058",
+   "second_slot_id": "TEST-0056",
+   "answer_single": "103公顷",
+   "answer_dual": "103公顷",
+   "single_ok": true,
+   "dual_ok": true
+  },
+  {
+   "query_id": "test-Q00195",
+   "gold_slot_id": "TEST-0058",
+   "second_slot_id": "TEST-0056",
+   "answer_single": "雾峰光伏园新站的规划面积是 **103公顷**。",
+   "answer_dual": "雾峰光伏园新站的规划面积为 **103公顷**。",
+   "single_ok": true,
+   "dual_ok": true
+  },
+  {
+   "query_id": "test-Q00196",
+   "gold_slot_id": "TEST-0058",
+   "second_slot_id": "TEST-0056",
+   "answer_single": "103公顷",
+   "answer_dual": "103公顷",
+   "single_ok": true,
+   "dual_ok": true
+  },
+  {
+   "query_id": "test-Q00198",
+   "gold_slot_id": "TEST-0059",
+   "second_slot_id": "TEST-0055",
+   "answer_single": "355兆瓦",
+   "answer_dual": "355兆瓦",
+   "single_ok": true,
+   "dual_ok": true
+  },
+  {
+   "query_id": "test-Q00199",
+   "gold_slot_id": "TEST-0059",
+   "second_slot_id": "TEST-0055",
+   "answer_single": "雾峰光伏园扩建的装机容量是 **355兆瓦**。",
+   "answer_dual": "雾峰光伏园扩建的装机容量为 **355兆瓦**。",
+   "single_ok": true,
+   "dual_ok": true
+  },
+  {
+   "query_id": "test-Q00200",
+   "gold_slot_id": "TEST-0059",
+   "second_slot_id": "TEST-0055",
+   "answer_single": "355兆瓦",
+   "answer_dual": "355兆瓦",
+   "single_ok": true,
+   "dual_ok": true
+  },
+  {
+   "query_id": "test-Q00202",
+   "gold_slot_id": "TEST-0060",
+   "second_slot_id": "TEST-0056",
+   "answer_single": "166公顷",
+   "answer_dual": "165公顷",
+   "single_ok": true,
+   "dual_ok": false
+  },
+  {
+   "query_id": "test-Q00203",
+   "gold_slot_id": "TEST-0060",
+   "second_slot_id": "TEST-0056",
+   "answer_single": "雾峰光伏园扩建的规划面积是 **166公顷**。",
+   "answer_dual": "雾峰光伏园扩建的规划面积是 **165公顷**。",
+   "single_ok": true,
+   "dual_ok": false
+  },
+  {
+   "query_id": "test-Q00204",
+   "gold_slot_id": "TEST-0060",
+   "second_slot_id": "TEST-0056",
+   "answer_single": "166公顷",
+   "answer_dual": "165公顷",
+   "single_ok": true,
+   "dual_ok": false
+  },
+  {
+   "query_id": "test-Q00205",
+   "gold_slot_id": "TEST-0061",
+   "second_slot_id": "TEST-0063",
+   "answer_single": "29万吨",
+   "answer_dual": "15万吨",
+   "single_ok": true,
+   "dual_ok": false
+  },
+  {
+   "query_id": "test-Q00206",
+   "gold_slot_id": "TEST-0061",
+   "second_slot_id": "TEST-0063",
+   "answer_single": "沧矶饮水厂的日供水量为 **29万吨**。",
+   "answer_dual": "沧矶饮水厂的日供水量为 **29万吨**。",
+   "single_ok": true,
+   "dual_ok": true
+  },
+  {
+   "query_id": "test-Q00208",
+   "gold_slot_id": "TEST-0062",
+   "second_slot_id": "TEST-0064",
+   "answer_single": "222万立方米",
+   "answer_dual": "222万立方米",
+   "single_ok": true,
+   "dual_ok": true
+  },
+  {
+   "query_id": "test-Q00209",
+   "gold_slot_id": "TEST-0062",
+   "second_slot_id": "TEST-0064",
+   "answer_single": "请您提供您希望我核对的**沧矶饮水厂的记录**。\n\n您只提供了“沧矶饮水厂的储水量",
+   "answer_dual": "请您提供您希望我核对的**沧矶饮水厂的记录**。\n\n我目前只看到了您提供的信息是：“沧矶饮",
+   "single_ok": false,
+   "dual_ok": false
+  },
+  {
+   "query_id": "test-Q00211",
+   "gold_slot_id": "TEST-0063",
+   "second_slot_id": "TEST-0061",
+   "answer_single": "15万吨",
+   "answer_dual": "15万吨",
+   "single_ok": true,
+   "dual_ok": true
+  },
+  {
+   "query_id": "test-Q00212",
+   "gold_slot_id": "TEST-0063",
+   "second_slot_id": "TEST-0061",
+   "answer_single": "沧矶饮水厂新站的日供水量是 **15万吨/天**。",
+   "answer_dual": "沧矶饮水厂新站的日供水量为 **15万吨**。",
+   "single_ok": true,
+   "dual_ok": true
+  },
+  {
+   "query_id": "test-Q00213",
+   "gold_slot_id": "TEST-0063",
+   "second_slot_id": "TEST-0061",
+   "answer_single": "15万吨",
+   "answer_dual": "15万吨",
+   "single_ok": true,
+   "dual_ok": true
+  },
+  {
+   "query_id": "test-Q00215",
+   "gold_slot_id": "TEST-0064",
+   "second_slot_id": "TEST-0062",
+   "answer_single": "203万立方米",
+   "answer_dual": "222万立方米",
+   "single_ok": true,
+   "dual_ok": false
+  },
+  {
+   "query_id": "test-Q00216",
+   "gold_slot_id": "TEST-0064",
+   "second_slot_id": "TEST-0062",
+   "answer_single": "沧矶饮水厂新站的储水量是 **203万立方米**。",
+   "answer_dual": "沧矶饮水厂新站的储水量为 **222万立方米**。",
+   "single_ok": true,
+   "dual_ok": false
+  },
+  {
+   "query_id": "test-Q00217",
+   "gold_slot_id": "TEST-0064",
+   "second_slot_id": "TEST-0062",
+   "answer_single": "203万立方米",
+   "answer_dual": "222万立方米",
+   "single_ok": true,
+   "dual_ok": false
+  },
+  {
+   "query_id": "test-Q00219",
+   "gold_slot_id": "TEST-0065",
+   "second_slot_id": "TEST-0061",
+   "answer_single": "54万吨",
+   "answer_dual": "54万吨",
+   "single_ok": true,
+   "dual_ok": true
+  },
+  {
+   "query_id": "test-Q00220",
+   "gold_slot_id": "TEST-0065",
+   "second_slot_id": "TEST-0061",
+   "answer_single": "请您提供您希望我核对的**沧矶饮水厂扩建记录**的具体文本、文件或上下文信息。\n\n我目前只看到了",
+   "answer_dual": "请您提供您希望我核对的**“沧矶饮水厂扩建记录”**的具体信息或文件。\n\n我目前没有您提到的",
+   "single_ok": false,
+   "dual_ok": false
+  },
+  {
+   "query_id": "test-Q00221",
+   "gold_slot_id": "TEST-0065",
+   "second_slot_id": "TEST-0061",
+   "answer_single": "54万吨",
+   "answer_dual": "54万吨",
+   "single_ok": true,
+   "dual_ok": true
+  },
+  {
+   "query_id": "test-Q00222",
+   "gold_slot_id": "TEST-0066",
+   "second_slot_id": "TEST-0062",
+   "answer_single": "264万立方米",
+   "answer_dual": "222万立方米",
+   "single_ok": true,
+   "dual_ok": false
+  },
+  {
+   "query_id": "test-Q00223",
+   "gold_slot_id": "TEST-0066",
+   "second_slot_id": "TEST-0062",
+   "answer_single": "沧矶饮水厂扩建的储水量是 **264万立方米**。",
+   "answer_dual": "沧矶饮水厂扩建的储水量是 **222万立方米**。",
+   "single_ok": true,
+   "dual_ok": false
+  },
+  {
+   "query_id": "test-Q00224",
+   "gold_slot_id": "TEST-0066",
+   "second_slot_id": "TEST-0062",
+   "answer_single": "264万立方米",
+   "answer_dual": "222万立方米",
+   "single_ok": true,
+   "dual_ok": false
+  },
+  {
+   "query_id": "test-Q00225",
+   "gold_slot_id": "TEST-0067",
+   "second_slot_id": "TEST-0069",
+   "answer_single": "26兆瓦",
+   "answer_dual": "26兆瓦",
+   "single_ok": true,
+   "dual_ok": true
+  },
+  {
+   "query_id": "test-Q00226",
+   "gold_slot_id": "TEST-0067",
+   "second_slot_id": "TEST-0069",
+   "answer_single": "抱歉，我无法直接核对您提到的“雪矶数据港”的设计功率数值，因为您提供的信息中**没有提供任何上下文或数据",
+   "answer_dual": "请您提供您希望我核对的“雪矶数据港”的记录或上下文信息。\n\n我目前没有关于“雪矶数据港”",
+   "single_ok": false,
+   "dual_ok": false
+  },
+  {
+   "query_id": "test-Q00228",
+   "gold_slot_id": "TEST-0068",
+   "second_slot_id": "TEST-0070",
+   "answer_single": "87台",
+   "answer_dual": "42台",
+   "single_ok": true,
+   "dual_ok": false
+  },
+  {
+   "query_id": "test-Q00229",
+   "gold_slot_id": "TEST-0068",
+   "second_slot_id": "TEST-0070",
+   "answer_single": "雪矶数据港的机房数量是 **87台**。",
+   "answer_dual": "雪矶数据港的机房数量是 **87台**。",
+   "single_ok": true,
+   "dual_ok": true
+  },
+  {
+   "query_id": "test-Q00231",
+   "gold_slot_id": "TEST-0069",
+   "second_slot_id": "TEST-0067",
+   "answer_single": "23兆瓦",
+   "answer_dual": "26兆瓦",
+   "single_ok": true,
+   "dual_ok": false
+  },
+  {
+   "query_id": "test-Q00232",
+   "gold_slot_id": "TEST-0069",
+   "second_slot_id": "TEST-0067",
+   "answer_single": "雪矶数据港新站的设计功率为 **23兆瓦**。",
+   "answer_dual": "雪矶数据港新站的设计功率为 **26兆瓦**。",
+   "single_ok": true,
+   "dual_ok": false
+  },
+  {
+   "query_id": "test-Q00233",
+   "gold_slot_id": "TEST-0069",
+   "second_slot_id": "TEST-0067",
+   "answer_single": "23兆瓦",
+   "answer_dual": "26兆瓦",
+   "single_ok": true,
+   "dual_ok": false
+  },
+  {
+   "query_id": "test-Q00235",
+   "gold_slot_id": "TEST-0070",
+   "second_slot_id": "TEST-0068",
+   "answer_single": "42台",
+   "answer_dual": "42台",
+   "single_ok": true,
+   "dual_ok": true
+  },
+  {
+   "query_id": "test-Q00236",
+   "gold_slot_id": "TEST-0070",
+   "second_slot_id": "TEST-0068",
+   "answer_single": "雪矶数据港新站的机房数量是 **42台**。",
+   "answer_dual": "雪矶数据港新站的机房数量是 **87台**。",
+   "single_ok": true,
+   "dual_ok": false
+  },
+  {
+   "query_id": "test-Q00237",
+   "gold_slot_id": "TEST-0070",
+   "second_slot_id": "TEST-0068",
+   "answer_single": "42台",
+   "answer_dual": "42台",
+   "single_ok": true,
+   "dual_ok": true
+  },
+  {
+   "query_id": "test-Q00238",
+   "gold_slot_id": "TEST-0071",
+   "second_slot_id": "TEST-0067",
+   "answer_single": "88兆瓦",
+   "answer_dual": "88兆瓦",
+   "single_ok": true,
+   "dual_ok": true
+  },
+  {
+   "query_id": "test-Q00239",
+   "gold_slot_id": "TEST-0071",
+   "second_slot_id": "TEST-0067",
+   "answer_single": "雪矶数据港扩建的设计功率为 **88兆瓦**。",
+   "answer_dual": "雪矶数据港扩建的设计功率为 **88兆瓦**。",
+   "single_ok": true,
+   "dual_ok": true
+  },
+  {
+   "query_id": "test-Q00240",
+   "gold_slot_id": "TEST-0071",
+   "second_slot_id": "TEST-0067",
+   "answer_single": "88兆瓦",
+   "answer_dual": "88兆瓦",
+   "single_ok": true,
+   "dual_ok": true
+  },
+  {
+   "query_id": "test-Q00241",
+   "gold_slot_id": "TEST-0072",
+   "second_slot_id": "TEST-0068",
+   "answer_single": "93台",
+   "answer_dual": "93台",
+   "single_ok": true,
+   "dual_ok": true
+  },
+  {
+   "query_id": "test-Q00242",
+   "gold_slot_id": "TEST-0072",
+   "second_slot_id": "TEST-0068",
+   "answer_single": "雪矶数据港扩建的机房数量为 **93台**。",
+   "answer_dual": "雪矶数据港扩建的机房数量为 **93台**。",
+   "single_ok": true,
+   "dual_ok": true
+  },
+  {
+   "query_id": "test-Q00243",
+   "gold_slot_id": "TEST-0072",
+   "second_slot_id": "TEST-0068",
+   "answer_single": "93台",
+   "answer_dual": "93台",
+   "single_ok": true,
+   "dual_ok": true
+  },
+  {
+   "query_id": "test-Q00245",
+   "gold_slot_id": "TEST-0073",
+   "second_slot_id": "TEST-0075",
+   "answer_single": "41公顷",
+   "answer_dual": "131公顷",
+   "single_ok": true,
+   "dual_ok": false
+  },
+  {
+   "query_id": "test-Q00246",
+   "gold_slot_id": "TEST-0073",
+   "second_slot_id": "TEST-0075",
+   "answer_single": "峥屿生态林的规划面积为 **41公顷**。",
+   "answer_dual": "峥屿生态林的规划面积为 **131公顷**。",
+   "single_ok": true,
+   "dual_ok": false
+  },
+  {
+   "query_id": "test-Q00248",
+   "gold_slot_id": "TEST-0074",
+   "second_slot_id": "TEST-0076",
+   "answer_single": "1551米",
+   "answer_dual": "1706米",
+   "single_ok": true,
+   "dual_ok": false
+  },
+  {
+   "query_id": "test-Q00249",
+   "gold_slot_id": "TEST-0074",
+   "second_slot_id": "TEST-0076",
+   "answer_single": "峥屿生态林的林地海拔为 **1551米**。",
+   "answer_dual": "峥屿生态林的林地海拔为 **1706米**。",
+   "single_ok": true,
+   "dual_ok": false
+  },
+  {
+   "query_id": "test-Q00251",
+   "gold_slot_id": "TEST-0075",
+   "second_slot_id": "TEST-0073",
+   "answer_single": "131公顷",
+   "answer_dual": "131公顷",
+   "single_ok": true,
+   "dual_ok": true
+  },
+  {
+   "query_id": "test-Q00252",
+   "gold_slot_id": "TEST-0075",
+   "second_slot_id": "TEST-0073",
+   "answer_single": "峥屿生态林新站的规划面积是 **131公顷**。",
+   "answer_dual": "峥屿生态林新站的规划面积是 **131公顷**。",
+   "single_ok": true,
+   "dual_ok": true
+  },
+  {
+   "query_id": "test-Q00253",
+   "gold_slot_id": "TEST-0075",
+   "second_slot_id": "TEST-0073",
+   "answer_single": "131公顷",
+   "answer_dual": "131公顷",
+   "single_ok": true,
+   "dual_ok": true
+  },
+  {
+   "query_id": "test-Q00255",
+   "gold_slot_id": "TEST-0076",
+   "second_slot_id": "TEST-0074",
+   "answer_single": "1706米",
+   "answer_dual": "1706米",
+   "single_ok": true,
+   "dual_ok": true
+  },
+  {
+   "query_id": "test-Q00256",
+   "gold_slot_id": "TEST-0076",
+   "second_slot_id": "TEST-0074",
+   "answer_single": "请您提供您希望我核对的“峥屿生态林新站记录”的具体信息或数据。\n\n我目前只看到了您提供的一条",
+   "answer_dual": "请您提供您希望我核对的“峥屿生态林新站”的记录。\n\n我目前没有看到任何具体的记录信息，所以请",
+   "single_ok": false,
+   "dual_ok": false
+  },
+  {
+   "query_id": "test-Q00257",
+   "gold_slot_id": "TEST-0076",
+   "second_slot_id": "TEST-0074",
+   "answer_single": "1706米",
+   "answer_dual": "1706米",
+   "single_ok": true,
+   "dual_ok": true
+  },
+  {
+   "query_id": "test-Q00259",
+   "gold_slot_id": "TEST-0077",
+   "second_slot_id": "TEST-0073",
+   "answer_single": "172公顷",
+   "answer_dual": "172公顷",
+   "single_ok": true,
+   "dual_ok": true
+  },
+  {
+   "query_id": "test-Q00260",
+   "gold_slot_id": "TEST-0077",
+   "second_slot_id": "TEST-0073",
+   "answer_single": "峥屿生态林扩建的规划面积是 **172公顷**。",
+   "answer_dual": "峥屿生态林扩建的规划面积是 **41公顷**。",
+   "single_ok": true,
+   "dual_ok": false
+  },
+  {
+   "query_id": "test-Q00261",
+   "gold_slot_id": "TEST-0077",
+   "second_slot_id": "TEST-0073",
+   "answer_single": "172公顷",
+   "answer_dual": "172公顷",
+   "single_ok": true,
+   "dual_ok": true
+  },
+  {
+   "query_id": "test-Q00262",
+   "gold_slot_id": "TEST-0078",
+   "second_slot_id": "TEST-0074",
+   "answer_single": "1545米",
+   "answer_dual": "1545米",
+   "single_ok": true,
+   "dual_ok": true
+  },
+  {
+   "query_id": "test-Q00263",
+   "gold_slot_id": "TEST-0078",
+   "second_slot_id": "TEST-0074",
+   "answer_single": "峥屿生态林扩建的林地海拔是 **1545米**。",
+   "answer_dual": "峥屿生态林扩建的林地海拔是 **1551米**。",
+   "single_ok": true,
+   "dual_ok": false
+  },
+  {
+   "query_id": "test-Q00264",
+   "gold_slot_id": "TEST-0078",
+   "second_slot_id": "TEST-0074",
+   "answer_single": "1545米",
+   "answer_dual": "1545米",
+   "single_ok": true,
+   "dual_ok": true
+  },
+  {
+   "query_id": "test-Q00266",
+   "gold_slot_id": "TEST-0079",
+   "second_slot_id": "TEST-0081",
+   "answer_single": "23兆瓦",
+   "answer_dual": "82兆瓦",
+   "single_ok": true,
+   "dual_ok": false
+  },
+  {
+   "query_id": "test-Q00267",
+   "gold_slot_id": "TEST-0079",
+   "second_slot_id": "TEST-0081",
+   "answer_single": "岑汀数据港的设计功率为 **23兆瓦**。",
+   "answer_dual": "岑汀数据港的设计功率为 **23兆瓦**。",
+   "single_ok": true,
+   "dual_ok": true
+  },
+  {
+   "query_id": "test-Q00269",
+   "gold_slot_id": "TEST-0080",
+   "second_slot_id": "TEST-0082",
+   "answer_single": "158台",
+   "answer_dual": "82台",
+   "single_ok": true,
+   "dual_ok": false
+  },
+  {
+   "query_id": "test-Q00270",
+   "gold_slot_id": "TEST-0080",
+   "second_slot_id": "TEST-0082",
+   "answer_single": "岑汀数据港的机房数量是 **158台**。",
+   "answer_dual": "岑汀数据港的机房数量是 **158台**。",
+   "single_ok": true,
+   "dual_ok": true
+  },
+  {
+   "query_id": "test-Q00272",
+   "gold_slot_id": "TEST-0081",
+   "second_slot_id": "TEST-0079",
+   "answer_single": "82兆瓦",
+   "answer_dual": "82兆瓦",
+   "single_ok": true,
+   "dual_ok": true
+  },
+  {
+   "query_id": "test-Q00273",
+   "gold_slot_id": "TEST-0081",
+   "second_slot_id": "TEST-0079",
+   "answer_single": "岑汀数据港新站的设计功率为 **82兆瓦**。",
+   "answer_dual": "岑汀数据港新站的设计功率为 **23兆瓦**。",
+   "single_ok": true,
+   "dual_ok": false
+  },
+  {
+   "query_id": "test-Q00274",
+   "gold_slot_id": "TEST-0081",
+   "second_slot_id": "TEST-0079",
+   "answer_single": "82兆瓦",
+   "answer_dual": "82兆瓦",
+   "single_ok": true,
+   "dual_ok": true
+  },
+  {
+   "query_id": "test-Q00276",
+   "gold_slot_id": "TEST-0082",
+   "second_slot_id": "TEST-0080",
+   "answer_single": "82台",
+   "answer_dual": "82台",
+   "single_ok": true,
+   "dual_ok": true
+  },
+  {
+   "query_id": "test-Q00277",
+   "gold_slot_id": "TEST-0082",
+   "second_slot_id": "TEST-0080",
+   "answer_single": "岑汀数据港新站的机房数量是 **82台**。",
+   "answer_dual": "岑汀数据港新站的机房数量是 **82台**。",
+   "single_ok": true,
+   "dual_ok": true
+  },
+  {
+   "query_id": "test-Q00278",
+   "gold_slot_id": "TEST-0082",
+   "second_slot_id": "TEST-0080",
+   "answer_single": "82台",
+   "answer_dual": "82台",
+   "single_ok": true,
+   "dual_ok": true
+  },
+  {
+   "query_id": "test-Q00280",
+   "gold_slot_id": "TEST-0083",
+   "second_slot_id": "TEST-0079",
+   "answer_single": "98兆瓦",
+   "answer_dual": "98兆瓦",
+   "single_ok": true,
+   "dual_ok": true
+  },
+  {
+   "query_id": "test-Q00281",
+   "gold_slot_id": "TEST-0083",
+   "second_slot_id": "TEST-0079",
+   "answer_single": "岑汀数据港扩建的设计功率是 **98兆瓦**。",
+   "answer_dual": "根据您提供的信息，**岑汀数据港扩建的设计功率是 98 兆瓦 (MW)**。",
+   "single_ok": true,
+   "dual_ok": true
+  },
+  {
+   "query_id": "test-Q00282",
+   "gold_slot_id": "TEST-0083",
+   "second_slot_id": "TEST-0079",
+   "answer_single": "98兆瓦",
+   "answer_dual": "98兆瓦",
+   "single_ok": true,
+   "dual_ok": true
+  },
+  {
+   "query_id": "test-Q00284",
+   "gold_slot_id": "TEST-0084",
+   "second_slot_id": "TEST-0080",
+   "answer_single": "74台",
+   "answer_dual": "74台",
+   "single_ok": true,
+   "dual_ok": true
+  },
+  {
+   "query_id": "test-Q00285",
+   "gold_slot_id": "TEST-0084",
+   "second_slot_id": "TEST-0080",
+   "answer_single": "岑汀数据港扩建的机房数量是 **74台**。",
+   "answer_dual": "岑汀数据港扩建的机房数量是 **158台**。",
+   "single_ok": true,
+   "dual_ok": false
+  },
+  {
+   "query_id": "test-Q00286",
+   "gold_slot_id": "TEST-0084",
+   "second_slot_id": "TEST-0080",
+   "answer_single": "74台",
+   "answer_dual": "74台",
+   "single_ok": true,
+   "dual_ok": true
+  },
+  {
+   "query_id": "test-Q00287",
+   "gold_slot_id": "TEST-0085",
+   "second_slot_id": "TEST-0087",
+   "answer_single": "127台",
+   "answer_dual": "68台",
+   "single_ok": true,
+   "dual_ok": false
+  },
+  {
+   "query_id": "test-Q00288",
+   "gold_slot_id": "TEST-0085",
+   "second_slot_id": "TEST-0087",
+   "answer_single": "霓屿风电场的风机数量是 **127 台**。",
+   "answer_dual": "霓屿风电场的风机数量是 **68台**。",
+   "single_ok": true,
+   "dual_ok": false
+  },
+  {
+   "query_id": "test-Q00290",
+   "gold_slot_id": "TEST-0086",
+   "second_slot_id": "TEST-0088",
+   "answer_single": "434兆瓦",
+   "answer_dual": "601兆瓦",
+   "single_ok": true,
+   "dual_ok": false
+  },
+  {
+   "query_id": "test-Q00291",
+   "gold_slot_id": "TEST-0086",
+   "second_slot_id": "TEST-0088",
+   "answer_single": "霓屿风电场的装机容量是 **434兆瓦**。",
+   "answer_dual": "霓屿风电场的装机容量是 **601兆瓦**。",
+   "single_ok": true,
+   "dual_ok": false
+  },
+  {
+   "query_id": "test-Q00293",
+   "gold_slot_id": "TEST-0087",
+   "second_slot_id": "TEST-0085",
+   "answer_single": "68台",
+   "answer_dual": "68台",
+   "single_ok": true,
+   "dual_ok": true
+  },
+  {
+   "query_id": "test-Q00294",
+   "gold_slot_id": "TEST-0087",
+   "second_slot_id": "TEST-0085",
+   "answer_single": "霓屿风电场新站的风机数量是 **68台**。",
+   "answer_dual": "霓屿风电场新站的风机数量是 **68台**。",
+   "single_ok": true,
+   "dual_ok": true
+  },
+  {
+   "query_id": "test-Q00295",
+   "gold_slot_id": "TEST-0087",
+   "second_slot_id": "TEST-0085",
+   "answer_single": "68台",
+   "answer_dual": "68台",
+   "single_ok": true,
+   "dual_ok": true
+  },
+  {
+   "query_id": "test-Q00297",
+   "gold_slot_id": "TEST-0088",
+   "second_slot_id": "TEST-0086",
+   "answer_single": "601兆瓦",
+   "answer_dual": "601兆瓦",
+   "single_ok": true,
+   "dual_ok": true
+  },
+  {
+   "query_id": "test-Q00298",
+   "gold_slot_id": "TEST-0088",
+   "second_slot_id": "TEST-0086",
+   "answer_single": "根据您提供的信息，**霓屿风电场新站的装机容量是 601 兆瓦 (MW)**。",
+   "answer_dual": "请您提供您希望我核对的**具体记录或数据**。\n\n您在问题中提到了“霓屿风电场新站的",
+   "single_ok": true,
+   "dual_ok": false
+  },
+  {
+   "query_id": "test-Q00299",
+   "gold_slot_id": "TEST-0088",
+   "second_slot_id": "TEST-0086",
+   "answer_single": "601兆瓦",
+   "answer_dual": "601兆瓦",
+   "single_ok": true,
+   "dual_ok": true
+  },
+  {
+   "query_id": "test-Q00300",
+   "gold_slot_id": "TEST-0089",
+   "second_slot_id": "TEST-0085",
+   "answer_single": "134台",
+   "answer_dual": "134台",
+   "single_ok": true,
+   "dual_ok": true
+  },
+  {
+   "query_id": "test-Q00301",
+   "gold_slot_id": "TEST-0089",
+   "second_slot_id": "TEST-0085",
+   "answer_single": "霓屿风电场扩建的风机数量是 **134台**。",
+   "answer_dual": "霓屿风电场扩建的风机数量是 **134台**。",
+   "single_ok": true,
+   "dual_ok": true
+  },
+  {
+   "query_id": "test-Q00302",
+   "gold_slot_id": "TEST-0089",
+   "second_slot_id": "TEST-0085",
+   "answer_single": "134台",
+   "answer_dual": "134台",
+   "single_ok": true,
+   "dual_ok": true
+  },
+  {
+   "query_id": "test-Q00304",
+   "gold_slot_id": "TEST-0090",
+   "second_slot_id": "TEST-0086",
+   "answer_single": "485兆瓦",
+   "answer_dual": "434兆瓦",
+   "single_ok": true,
+   "dual_ok": false
+  },
+  {
+   "query_id": "test-Q00305",
+   "gold_slot_id": "TEST-0090",
+   "second_slot_id": "TEST-0086",
+   "answer_single": "霓屿风电场扩建的装机容量是 **485兆瓦**。",
+   "answer_dual": "霓屿风电场扩建的装机容量为 **434兆瓦**。",
+   "single_ok": true,
+   "dual_ok": false
+  },
+  {
+   "query_id": "test-Q00306",
+   "gold_slot_id": "TEST-0090",
+   "second_slot_id": "TEST-0086",
+   "answer_single": "485兆瓦",
+   "answer_dual": "434兆瓦",
+   "single_ok": true,
+   "dual_ok": false
+  },
+  {
+   "query_id": "test-Q00308",
+   "gold_slot_id": "TEST-0091",
+   "second_slot_id": "TEST-0093",
+   "answer_single": "181公顷",
+   "answer_dual": "181公顷",
+   "single_ok": true,
+   "dual_ok": true
+  },
+  {
+   "query_id": "test-Q00309",
+   "gold_slot_id": "TEST-0091",
+   "second_slot_id": "TEST-0093",
+   "answer_single": "岳矶生态林的规划面积为 **181公顷**。",
+   "answer_dual": "岳矶生态林的规划面积为 **35公顷**。",
+   "single_ok": true,
+   "dual_ok": false
+  },
+  {
+   "query_id": "test-Q00311",
+   "gold_slot_id": "TEST-0092",
+   "second_slot_id": "TEST-0094",
+   "answer_single": "1709米",
+   "answer_dual": "1751米",
+   "single_ok": true,
+   "dual_ok": false
+  },
+  {
+   "query_id": "test-Q00312",
+   "gold_slot_id": "TEST-0092",
+   "second_slot_id": "TEST-0094",
+   "answer_single": "请您提供您所指的“岳矶生态林记录”，我才能帮您核对林地海拔数值。\n\n您没有提供任何具体的记录",
+   "answer_dual": "请您提供您希望我核对的“岳矶生态林记录”的具体信息或数据。\n\n我目前没有您提到的任何具体的记录或数据",
+   "single_ok": false,
+   "dual_ok": false
+  },
+  {
+   "query_id": "test-Q00314",
+   "gold_slot_id": "TEST-0093",
+   "second_slot_id": "TEST-0091",
+   "answer_single": "35公顷",
+   "answer_dual": "181公顷",
+   "single_ok": true,
+   "dual_ok": false
+  },
+  {
+   "query_id": "test-Q00315",
+   "gold_slot_id": "TEST-0093",
+   "second_slot_id": "TEST-0091",
+   "answer_single": "请您提供您所指的“岳矶生态林新站记录”，我才能为您核对规划面积的数值。\n\n目前我只看到了您",
+   "answer_dual": "请您提供您希望我核对的“岳矶生态林新站”的记录信息。\n\n我目前没有您提供的任何具体记录或上下文",
+   "single_ok": false,
+   "dual_ok": false
+  },
+  {
+   "query_id": "test-Q00316",
+   "gold_slot_id": "TEST-0093",
+   "second_slot_id": "TEST-0091",
+   "answer_single": "35公顷",
+   "answer_dual": "35公顷",
+   "single_ok": true,
+   "dual_ok": true
+  },
+  {
+   "query_id": "test-Q00318",
+   "gold_slot_id": "TEST-0094",
+   "second_slot_id": "TEST-0092",
+   "answer_single": "1751米",
+   "answer_dual": "1751米",
+   "single_ok": true,
+   "dual_ok": true
+  },
+  {
+   "query_id": "test-Q00319",
+   "gold_slot_id": "TEST-0094",
+   "second_slot_id": "TEST-0092",
+   "answer_single": "岳矶生态林新站的林地海拔是 **1751米**。",
+   "answer_dual": "岳矶生态林的林地海拔为 **1751米**。",
+   "single_ok": true,
+   "dual_ok": true
+  },
+  {
+   "query_id": "test-Q00320",
+   "gold_slot_id": "TEST-0094",
+   "second_slot_id": "TEST-0092",
+   "answer_single": "1751米",
+   "answer_dual": "1751米",
+   "single_ok": true,
+   "dual_ok": true
+  },
+  {
+   "query_id": "test-Q00322",
+   "gold_slot_id": "TEST-0095",
+   "second_slot_id": "TEST-0091",
+   "answer_single": "84公顷",
+   "answer_dual": "84公顷",
+   "single_ok": true,
+   "dual_ok": true
+  },
+  {
+   "query_id": "test-Q00323",
+   "gold_slot_id": "TEST-0095",
+   "second_slot_id": "TEST-0091",
+   "answer_single": "岳矶生态林扩建的规划面积为 **84公顷**。",
+   "answer_dual": "岳矶生态林的规划面积为 **181公顷**。",
+   "single_ok": true,
+   "dual_ok": false
+  },
+  {
+   "query_id": "test-Q00324",
+   "gold_slot_id": "TEST-0095",
+   "second_slot_id": "TEST-0091",
+   "answer_single": "84公顷",
+   "answer_dual": "84公顷",
+   "single_ok": true,
+   "dual_ok": true
+  },
+  {
+   "query_id": "test-Q00325",
+   "gold_slot_id": "TEST-0096",
+   "second_slot_id": "TEST-0092",
+   "answer_single": "1251米",
+   "answer_dual": "1251米",
+   "single_ok": true,
+   "dual_ok": true
+  },
+  {
+   "query_id": "test-Q00326",
+   "gold_slot_id": "TEST-0096",
+   "second_slot_id": "TEST-0092",
+   "answer_single": "请您提供您希望我核对的“岳矶生态林扩建记录”。\n\n我目前没有您提到的任何具体记录，因此我无法核",
+   "answer_dual": "请您提供您希望我核对的“岳矶生态林扩建记录”。\n\n我需要您提供具体的记录内容，我才能帮您核",
+   "single_ok": false,
+   "dual_ok": false
+  },
+  {
+   "query_id": "test-Q00327",
+   "gold_slot_id": "TEST-0096",
+   "second_slot_id": "TEST-0092",
+   "answer_single": "1251米",
+   "answer_dual": "1251米",
+   "single_ok": true,
+   "dual_ok": true
+  },
+  {
+   "query_id": "test-Q00329",
+   "gold_slot_id": "TEST-0097",
+   "second_slot_id": "TEST-0099",
+   "answer_single": "136兆瓦",
+   "answer_dual": "136兆瓦",
+   "single_ok": true,
+   "dual_ok": true
+  },
+  {
+   "query_id": "test-Q00330",
+   "gold_slot_id": "TEST-0097",
+   "second_slot_id": "TEST-0099",
+   "answer_single": "峥峰光伏园的装机容量是 **136兆瓦**。",
+   "answer_dual": "峥峰光伏园的新站装机容量是 **136兆瓦**。",
+   "single_ok": true,
+   "dual_ok": true
+  },
+  {
+   "query_id": "test-Q00332",
+   "gold_slot_id": "TEST-0098",
+   "second_slot_id": "TEST-0100",
+   "answer_single": "64公顷",
+   "answer_dual": "64公顷",
+   "single_ok": true,
+   "dual_ok": true
+  },
+  {
+   "query_id": "test-Q00333",
+   "gold_slot_id": "TEST-0098",
+   "second_slot_id": "TEST-0100",
+   "answer_single": "峥峰光伏园的规划面积是 **64公顷**。",
+   "answer_dual": "峥峰光伏园的规划面积是 **64公顷**。",
+   "single_ok": true,
+   "dual_ok": true
+  },
+  {
+   "query_id": "test-Q00335",
+   "gold_slot_id": "TEST-0099",
+   "second_slot_id": "TEST-0097",
+   "answer_single": "738兆瓦",
+   "answer_dual": "136兆瓦",
+   "single_ok": true,
+   "dual_ok": false
+  },
+  {
+   "query_id": "test-Q00336",
+   "gold_slot_id": "TEST-0099",
+   "second_slot_id": "TEST-0097",
+   "answer_single": "请您提供您希望我核对的“峥峰光伏园新站记录”的具体信息或数据。\n\n我目前只看到了您提供的一",
+   "answer_dual": "请您提供您希望我核对的“峥峰光伏园新站”的记录信息。\n\n我目前只看到了您提供的信息是：“",
+   "single_ok": false,
+   "dual_ok": false
+  },
+  {
+   "query_id": "test-Q00337",
+   "gold_slot_id": "TEST-0099",
+   "second_slot_id": "TEST-0097",
+   "answer_single": "738兆瓦",
+   "answer_dual": "738兆瓦",
+   "single_ok": true,
+   "dual_ok": true
+  },
+  {
+   "query_id": "test-Q00339",
+   "gold_slot_id": "TEST-0100",
+   "second_slot_id": "TEST-0098",
+   "answer_single": "89公顷",
+   "answer_dual": "64公顷",
+   "single_ok": true,
+   "dual_ok": false
+  },
+  {
+   "query_id": "test-Q00340",
+   "gold_slot_id": "TEST-0100",
+   "second_slot_id": "TEST-0098",
+   "answer_single": "峥峰光伏园新站的规划面积是 **89公顷**。",
+   "answer_dual": "峥峰光伏园新站的规划面积为 **64公顷**。",
+   "single_ok": true,
+   "dual_ok": false
+  },
+  {
+   "query_id": "test-Q00341",
+   "gold_slot_id": "TEST-0100",
+   "second_slot_id": "TEST-0098",
+   "answer_single": "89公顷",
+   "answer_dual": "89公顷",
+   "single_ok": true,
+   "dual_ok": true
+  },
+  {
+   "query_id": "test-Q00343",
+   "gold_slot_id": "TEST-0101",
+   "second_slot_id": "TEST-0097",
+   "answer_single": "94兆瓦",
+   "answer_dual": "94兆瓦",
+   "single_ok": true,
+   "dual_ok": true
+  },
+  {
+   "query_id": "test-Q00344",
+   "gold_slot_id": "TEST-0101",
+   "second_slot_id": "TEST-0097",
+   "answer_single": "峥峰光伏园扩建的装机容量是 **94兆瓦**。",
+   "answer_dual": "峥峰光伏园扩建的装机容量为 **94兆瓦**。",
+   "single_ok": true,
+   "dual_ok": true
+  },
+  {
+   "query_id": "test-Q00345",
+   "gold_slot_id": "TEST-0101",
+   "second_slot_id": "TEST-0097",
+   "answer_single": "94兆瓦",
+   "answer_dual": "94兆瓦",
+   "single_ok": true,
+   "dual_ok": true
+  },
+  {
+   "query_id": "test-Q00347",
+   "gold_slot_id": "TEST-0102",
+   "second_slot_id": "TEST-0098",
+   "answer_single": "35公顷",
+   "answer_dual": "35公顷",
+   "single_ok": true,
+   "dual_ok": true
+  },
+  {
+   "query_id": "test-Q00348",
+   "gold_slot_id": "TEST-0102",
+   "second_slot_id": "TEST-0098",
+   "answer_single": "峥峰光伏园扩建的规划面积是 **35公顷**。",
+   "answer_dual": "峥峰光伏园扩建的规划面积为 **35公顷**。",
+   "single_ok": true,
+   "dual_ok": true
+  },
+  {
+   "query_id": "test-Q00349",
+   "gold_slot_id": "TEST-0102",
+   "second_slot_id": "TEST-0098",
+   "answer_single": "35公顷",
+   "answer_dual": "35公顷",
+   "single_ok": true,
+   "dual_ok": true
+  },
+  {
+   "query_id": "test-Q00350",
+   "gold_slot_id": "TEST-0103",
+   "second_slot_id": "TEST-0105",
+   "answer_single": "681米",
+   "answer_dual": "1021米",
+   "single_ok": true,
+   "dual_ok": false
+  },
+  {
+   "query_id": "test-Q00351",
+   "gold_slot_id": "TEST-0103",
+   "second_slot_id": "TEST-0105",
+   "answer_single": "澜峰跨江桥的主跨长度是 **681米**。",
+   "answer_dual": "澜峰跨江桥的主跨长度是 **1021米**。",
+   "single_ok": true,
+   "dual_ok": false
+  },
+  {
+   "query_id": "test-Q00353",
+   "gold_slot_id": "TEST-0104",
+   "second_slot_id": "TEST-0106",
+   "answer_single": "34米",
+   "answer_dual": "18米",
+   "single_ok": true,
+   "dual_ok": false
+  },
+  {
+   "query_id": "test-Q00354",
+   "gold_slot_id": "TEST-0104",
+   "second_slot_id": "TEST-0106",
+   "answer_single": "根据您提供的信息，**澜峰跨江桥的桥面宽度是 34 米。**",
+   "answer_dual": "根据您提供的信息：\n\n**澜峰跨江桥这一项的桥面宽度是 18 米。**",
+   "single_ok": true,
+   "dual_ok": false
+  },
+  {
+   "query_id": "test-Q00356",
+   "gold_slot_id": "TEST-0105",
+   "second_slot_id": "TEST-0103",
+   "answer_single": "1021米",
+   "answer_dual": "1021米",
+   "single_ok": true,
+   "dual_ok": true
+  },
+  {
+   "query_id": "test-Q00357",
+   "gold_slot_id": "TEST-0105",
+   "second_slot_id": "TEST-0103",
+   "answer_single": "澜峰跨江桥新站的主跨长度是 **1021米**。",
+   "answer_dual": "澜峰跨江桥新站的主跨长度为 **1021米**。",
+   "single_ok": true,
+   "dual_ok": true
+  },
+  {
+   "query_id": "test-Q00358",
+   "gold_slot_id": "TEST-0105",
+   "second_slot_id": "TEST-0103",
+   "answer_single": "1021米",
+   "answer_dual": "1021米",
+   "single_ok": true,
+   "dual_ok": true
+  },
+  {
+   "query_id": "test-Q00360",
+   "gold_slot_id": "TEST-0106",
+   "second_slot_id": "TEST-0104",
+   "answer_single": "18米",
+   "answer_dual": "18米",
+   "single_ok": true,
+   "dual_ok": true
+  },
+  {
+   "query_id": "test-Q00361",
+   "gold_slot_id": "TEST-0106",
+   "second_slot_id": "TEST-0104",
+   "answer_single": "您好，根据您提供的信息，**澜峰跨江桥新站的桥面宽度是18米**。\n\n请注意，我目前",
+   "answer_dual": "请您提供您希望我核对的“澜峰跨江桥新站”的记录信息。\n\n我目前没有访问外部数据库或实时记录",
+   "single_ok": true,
+   "dual_ok": false
+  },
+  {
+   "query_id": "test-Q00362",
+   "gold_slot_id": "TEST-0106",
+   "second_slot_id": "TEST-0104",
+   "answer_single": "18米",
+   "answer_dual": "18米",
+   "single_ok": true,
+   "dual_ok": true
+  },
+  {
+   "query_id": "test-Q00364",
+   "gold_slot_id": "TEST-0107",
+   "second_slot_id": "TEST-0103",
+   "answer_single": "579米",
+   "answer_dual": "579米",
+   "single_ok": true,
+   "dual_ok": true
+  },
+  {
+   "query_id": "test-Q00365",
+   "gold_slot_id": "TEST-0107",
+   "second_slot_id": "TEST-0103",
+   "answer_single": "澜峰跨江桥扩建的主跨长度为 **579米**。",
+   "answer_dual": "澜峰跨江桥扩建的主跨长度为 **681米**。",
+   "single_ok": true,
+   "dual_ok": false
+  },
+  {
+   "query_id": "test-Q00366",
+   "gold_slot_id": "TEST-0107",
+   "second_slot_id": "TEST-0103",
+   "answer_single": "579米",
+   "answer_dual": "579米",
+   "single_ok": true,
+   "dual_ok": true
+  },
+  {
+   "query_id": "test-Q00367",
+   "gold_slot_id": "TEST-0108",
+   "second_slot_id": "TEST-0104",
+   "answer_single": "14米",
+   "answer_dual": "14米",
+   "single_ok": true,
+   "dual_ok": true
+  },
+  {
+   "query_id": "test-Q00368",
+   "gold_slot_id": "TEST-0108",
+   "second_slot_id": "TEST-0104",
+   "answer_single": "澜峰跨江桥扩建的桥面宽度是 **14米**。",
+   "answer_dual": "澜峰跨江桥扩建的桥面宽度为 **14米**。",
+   "single_ok": true,
+   "dual_ok": true
+  },
+  {
+   "query_id": "test-Q00369",
+   "gold_slot_id": "TEST-0108",
+   "second_slot_id": "TEST-0104",
+   "answer_single": "14米",
+   "answer_dual": "14米",
+   "single_ok": true,
+   "dual_ok": true
+  },
+  {
+   "query_id": "test-Q00370",
+   "gold_slot_id": "TEST-0109",
+   "second_slot_id": "TEST-0111",
+   "answer_single": "38兆瓦",
+   "answer_dual": "134兆瓦",
+   "single_ok": true,
+   "dual_ok": false
+  },
+  {
+   "query_id": "test-Q00371",
+   "gold_slot_id": "TEST-0109",
+   "second_slot_id": "TEST-0111",
+   "answer_single": "您提供的文本中提到：“霓汀数据港的设计功率为**38兆瓦**。”\n\n我核对后，该记录中设计功率的",
+   "answer_dual": "请您提供您希望我核对的“霓汀数据港记录”。\n\n我目前没有看到任何相关的记录信息。请您提供具体的文本、",
+   "single_ok": true,
+   "dual_ok": false
+  },
+  {
+   "query_id": "test-Q00373",
+   "gold_slot_id": "TEST-0110",
+   "second_slot_id": "TEST-0112",
+   "answer_single": "44台",
+   "answer_dual": "129台",
+   "single_ok": true,
+   "dual_ok": false
+  },
+  {
+   "query_id": "test-Q00374",
+   "gold_slot_id": "TEST-0110",
+   "second_slot_id": "TEST-0112",
+   "answer_single": "霓汀数据港的机房数量是 **44台**。",
+   "answer_dual": "霓汀数据港的机房数量是 **129台**。",
+   "single_ok": true,
+   "dual_ok": false
+  },
+  {
+   "query_id": "test-Q00376",
+   "gold_slot_id": "TEST-0111",
+   "second_slot_id": "TEST-0109",
+   "answer_single": "134兆瓦",
+   "answer_dual": "134兆瓦",
+   "single_ok": true,
+   "dual_ok": true
+  },
+  {
+   "query_id": "test-Q00377",
+   "gold_slot_id": "TEST-0111",
+   "second_slot_id": "TEST-0109",
+   "answer_single": "根据您提供的信息：\n\n**霓汀数据港新站的设计功率为134兆瓦。**",
+   "answer_dual": "根据您提供的信息，**霓汀数据港新站的设计功率是 134 兆瓦 (MW)**。",
+   "single_ok": true,
+   "dual_ok": true
+  },
+  {
+   "query_id": "test-Q00378",
+   "gold_slot_id": "TEST-0111",
+   "second_slot_id": "TEST-0109",
+   "answer_single": "134兆瓦",
+   "answer_dual": "134兆瓦",
+   "single_ok": true,
+   "dual_ok": true
+  },
+  {
+   "query_id": "test-Q00380",
+   "gold_slot_id": "TEST-0112",
+   "second_slot_id": "TEST-0110",
+   "answer_single": "129台",
+   "answer_dual": "129台",
+   "single_ok": true,
+   "dual_ok": true
+  },
+  {
+   "query_id": "test-Q00381",
+   "gold_slot_id": "TEST-0112",
+   "second_slot_id": "TEST-0110",
+   "answer_single": "霓汀数据港新站的机房数量是 **129台**。",
+   "answer_dual": "霓汀数据港新站的机房数量是 **129台**。",
+   "single_ok": true,
+   "dual_ok": true
+  },
+  {
+   "query_id": "test-Q00382",
+   "gold_slot_id": "TEST-0112",
+   "second_slot_id": "TEST-0110",
+   "answer_single": "129台",
+   "answer_dual": "129台",
+   "single_ok": true,
+   "dual_ok": true
+  },
+  {
+   "query_id": "test-Q00384",
+   "gold_slot_id": "TEST-0113",
+   "second_slot_id": "TEST-0109",
+   "answer_single": "138兆瓦",
+   "answer_dual": "138兆瓦",
+   "single_ok": true,
+   "dual_ok": true
+  },
+  {
+   "query_id": "test-Q00385",
+   "gold_slot_id": "TEST-0113",
+   "second_slot_id": "TEST-0109",
+   "answer_single": "您提供的文本中提到：“霓汀数据港扩建的设计功率为**138兆瓦**。”\n\n如果您需要核对这个数值的准确",
+   "answer_dual": "请您提供您希望我核对的“霓汀数据港扩建记录”。\n\n我需要您提供相关的文本、文档或上下文信息，我",
+   "single_ok": true,
+   "dual_ok": false
+  },
+  {
+   "query_id": "test-Q00386",
+   "gold_slot_id": "TEST-0113",
+   "second_slot_id": "TEST-0109",
+   "answer_single": "138兆瓦",
+   "answer_dual": "138兆瓦",
+   "single_ok": true,
+   "dual_ok": true
+  },
+  {
+   "query_id": "test-Q00387",
+   "gold_slot_id": "TEST-0114",
+   "second_slot_id": "TEST-0110",
+   "answer_single": "139台",
+   "answer_dual": "139台",
+   "single_ok": true,
+   "dual_ok": true
+  },
+  {
+   "query_id": "test-Q00388",
+   "gold_slot_id": "TEST-0114",
+   "second_slot_id": "TEST-0110",
+   "answer_single": "您提供的文本中提到：“霓汀数据港扩建的机房数量为**139台**。”\n\n如果您希望我核对这个数值",
+   "answer_dual": "请您提供您希望我核对的“霓汀数据港扩建记录”。\n\n我目前没有看到任何相关的记录信息。请您提供具体的",
+   "single_ok": true,
+   "dual_ok": false
+  },
+  {
+   "query_id": "test-Q00389",
+   "gold_slot_id": "TEST-0114",
+   "second_slot_id": "TEST-0110",
+   "answer_single": "139台",
+   "answer_dual": "139台",
+   "single_ok": true,
+   "dual_ok": true
+  },
+  {
+   "query_id": "test-Q00391",
+   "gold_slot_id": "TEST-0115",
+   "second_slot_id": "TEST-0117",
+   "answer_single": "1634万立方米",
+   "answer_dual": "2838万立方米",
+   "single_ok": true,
+   "dual_ok": false
+  },
+  {
+   "query_id": "test-Q00392",
+   "gold_slot_id": "TEST-0115",
+   "second_slot_id": "TEST-0117",
+   "answer_single": "您提供的文本中提到：“霓汐水库的设计库容为1634万立方米。”\n\n**核对结果：** 根据您提供的",
+   "answer_dual": "请您提供您希望我核对的**具体信息来源**或**原始数据**。\n\n您提供的文本中只提到了“霓汐水",
+   "single_ok": true,
+   "dual_ok": false
+  },
+  {
+   "query_id": "test-Q00394",
+   "gold_slot_id": "TEST-0116",
+   "second_slot_id": "TEST-0118",
+   "answer_single": "725公顷",
+   "answer_dual": "215公顷",
+   "single_ok": true,
+   "dual_ok": false
+  },
+  {
+   "query_id": "test-Q00395",
+   "gold_slot_id": "TEST-0116",
+   "second_slot_id": "TEST-0118",
+   "answer_single": "您提供的文本中提到：“霓汐水库的水面面积为**725公顷**。”\n\n如果您希望我“核对”这个数值",
+   "answer_dual": "请您提供您希望我核对的**原始记录**或**您认为的正确数值**。\n\n我目前只看到了您提供的信息是：“",
+   "single_ok": true,
+   "dual_ok": false
+  },
+  {
+   "query_id": "test-Q00397",
+   "gold_slot_id": "TEST-0117",
+   "second_slot_id": "TEST-0115",
+   "answer_single": "2838万立方米",
+   "answer_dual": "2838万立方米",
+   "single_ok": true,
+   "dual_ok": true
+  },
+  {
+   "query_id": "test-Q00398",
+   "gold_slot_id": "TEST-0117",
+   "second_slot_id": "TEST-0115",
+   "answer_single": "霓汐水库新站的设计库容为 **2838万立方米**。",
+   "answer_dual": "霓汐水库新站的设计库容为 **2838万立方米**。",
+   "single_ok": true,
+   "dual_ok": true
+  },
+  {
+   "query_id": "test-Q00399",
+   "gold_slot_id": "TEST-0117",
+   "second_slot_id": "TEST-0115",
+   "answer_single": "2838万立方米",
+   "answer_dual": "2838万立方米",
+   "single_ok": true,
+   "dual_ok": true
+  },
+  {
+   "query_id": "test-Q00400",
+   "gold_slot_id": "TEST-0118",
+   "second_slot_id": "TEST-0116",
+   "answer_single": "215公顷",
+   "answer_dual": "215公顷",
+   "single_ok": true,
+   "dual_ok": true
+  },
+  {
+   "query_id": "test-Q00401",
+   "gold_slot_id": "TEST-0118",
+   "second_slot_id": "TEST-0116",
+   "answer_single": "霓汐水库新站的水面面积是 **215 公顷**。",
+   "answer_dual": "霓汐水库新站的水面面积是 **215公顷**。",
+   "single_ok": true,
+   "dual_ok": true
+  },
+  {
+   "query_id": "test-Q00402",
+   "gold_slot_id": "TEST-0118",
+   "second_slot_id": "TEST-0116",
+   "answer_single": "215公顷",
+   "answer_dual": "215公顷",
+   "single_ok": true,
+   "dual_ok": true
+  },
+  {
+   "query_id": "test-Q00404",
+   "gold_slot_id": "TEST-0119",
+   "second_slot_id": "TEST-0115",
+   "answer_single": "3136万立方米",
+   "answer_dual": "3136万立方米",
+   "single_ok": true,
+   "dual_ok": true
+  },
+  {
+   "query_id": "test-Q00405",
+   "gold_slot_id": "TEST-0119",
+   "second_slot_id": "TEST-0115",
+   "answer_single": "您提供的文本中提到：\n\n**“霓汐水库扩建的设计库容为3136万立方米。”**\n\n根据您提供的",
+   "answer_dual": "请您提供您希望我核对的**具体设计记录或文件**。\n\n我目前没有您提到的“霓汐水库扩建记录”",
+   "single_ok": true,
+   "dual_ok": false
+  },
+  {
+   "query_id": "test-Q00406",
+   "gold_slot_id": "TEST-0119",
+   "second_slot_id": "TEST-0115",
+   "answer_single": "3136万立方米",
+   "answer_dual": "3136万立方米",
+   "single_ok": true,
+   "dual_ok": true
+  },
+  {
+   "query_id": "test-Q00408",
+   "gold_slot_id": "TEST-0120",
+   "second_slot_id": "TEST-0116",
+   "answer_single": "309公顷",
+   "answer_dual": "309公顷",
+   "single_ok": true,
+   "dual_ok": true
+  },
+  {
+   "query_id": "test-Q00409",
+   "gold_slot_id": "TEST-0120",
+   "second_slot_id": "TEST-0116",
+   "answer_single": "霓汐水库扩建的水面面积是 **309 公顷**。",
+   "answer_dual": "霓汐水库扩建的水面面积为 **309公顷**。",
+   "single_ok": true,
+   "dual_ok": true
+  },
+  {
+   "query_id": "test-Q00410",
+   "gold_slot_id": "TEST-0120",
+   "second_slot_id": "TEST-0116",
+   "answer_single": "309公顷",
+   "answer_dual": "309公顷",
+   "single_ok": true,
+   "dual_ok": true
+  }
+ ]
+}

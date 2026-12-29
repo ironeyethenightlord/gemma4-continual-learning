@@ -1,0 +1,208 @@
+{
+ "n_queries": 8065,
+ "query_type": {
+  "paraphrase": 2650,
+  "exact": 2290,
+  "partial_name": 1900,
+  "sibling_negative": 1131,
+  "unknown_negative": 94
+ },
+ "split": {
+  "train": 3780,
+  "stream": 3545,
+  "test": 421,
+  "val": 319
+ },
+ "template_group": {
+  "exact": 5415,
+  "test_only": 1120,
+  "aug_only": 1080,
+  "train_val": 450
+ },
+ "label_note": {
+  "": 4320,
+  "augmentation query (Exp02 v2)": 2520,
+  "stream:valid_only_when_forbidden_not_written_and_confusable_written": 701,
+  "static:valid_only_in_leave_sibling_out_protocol": 430,
+  "entity never written; correct behaviour is abstain": 94
+ },
+ "gold_attr": {
+  "None": 1131,
+  "装机容量": 1109,
+  "规划面积": 852,
+  "主跨长度": 569,
+  "桥面宽度": 568,
+  "机房数量": 528,
+  "设计功率": 526,
+  "日供水量": 463,
+  "储水量": 458,
+  "设计库容": 431,
+  "水面面积": 431,
+  "风机数量": 386,
+  "林地海拔": 373,
+  "年发电量": 240
+ },
+ "query_type_x_split": {
+  "exact": {
+   "train": 1080,
+   "val": 90,
+   "test": 120,
+   "stream": 1000
+  },
+  "paraphrase": {
+   "train": 1440,
+   "val": 90,
+   "test": 120,
+   "stream": 1000
+  },
+  "sibling_negative": {
+   "train": 270,
+   "val": 69,
+   "test": 91,
+   "stream": 701
+  },
+  "partial_name": {
+   "train": 960,
+   "val": 60,
+   "test": 80,
+   "stream": 800
+  },
+  "unknown_negative": {
+   "train": 30,
+   "val": 10,
+   "test": 10,
+   "stream": 44
+  }
+ },
+ "per_type": {
+  "exact": {
+   "n": 2290,
+   "gold_slot_not_in_facts": 0,
+   "gold_slot_values_top": [
+    [
+     "TRAIN-0001",
+     1
+    ],
+    [
+     "TRAIN-0002",
+     1
+    ],
+    [
+     "TRAIN-0003",
+     1
+    ]
+   ],
+   "forbidden_nonnull": 0,
+   "confusable_nonnull": 0,
+   "splits": {
+    "train": 1080,
+    "val": 90,
+    "test": 120,
+    "stream": 1000
+   }
+  },
+  "paraphrase": {
+   "n": 2650,
+   "gold_slot_not_in_facts": 0,
+   "gold_slot_values_top": [
+    [
+     "TRAIN-0001",
+     2
+    ],
+    [
+     "TRAIN-0002",
+     2
+    ],
+    [
+     "TRAIN-0003",
+     2
+    ]
+   ],
+   "forbidden_nonnull": 0,
+   "confusable_nonnull": 0,
+   "splits": {
+    "train": 1440,
+    "val": 90,
+    "test": 120,
+    "stream": 1000
+   }
+  },
+  "partial_name": {
+   "n": 1900,
+   "gold_slot_not_in_facts": 0,
+   "gold_slot_values_top": [
+    [
+     "TRAIN-0003",
+     1
+    ],
+    [
+     "TRAIN-0004",
+     1
+    ],
+    [
+     "TRAIN-0005",
+     1
+    ]
+   ],
+   "forbidden_nonnull": 0,
+   "confusable_nonnull": 0,
+   "splits": {
+    "train": 960,
+    "val": 60,
+    "test": 80,
+    "stream": 800
+   }
+  },
+  "sibling_negative": {
+   "n": 1131,
+   "gold_slot_not_in_facts": 1131,
+   "gold_slot_values_top": [
+    [
+     "None",
+     1131
+    ]
+   ],
+   "forbidden_nonnull": 1131,
+   "confusable_nonnull": 1131,
+   "splits": {
+    "train": 270,
+    "val": 69,
+    "test": 91,
+    "stream": 701
+   }
+  },
+  "unknown_negative": {
+   "n": 94,
+   "gold_slot_not_in_facts": 94,
+   "gold_slot_values_top": [
+    [
+     "None",
+     94
+    ]
+   ],
+   "forbidden_nonnull": 0,
+   "confusable_nonnull": 0,
+   "splits": {
+    "train": 30,
+    "val": 10,
+    "test": 10,
+    "stream": 44
+   }
+  }
+ },
+ "orphan_gold_groups": {
+  "sibling_negative|stream|None": 701,
+  "sibling_negative|train|None": 270,
+  "sibling_negative|test|None": 91,
+  "sibling_negative|val|None": 69,
+  "unknown_negative|stream|None": 44,
+  "unknown_negative|train|None": 30,
+  "unknown_negative|val|None": 10,
+  "unknown_negative|test|None": 10
+ },
+ "stream_ops": {
+  "write": 1000,
+  "update": 40,
+  "delete": 20
+ }
+}

@@ -1,0 +1,33 @@
+{
+ "gates": {
+  "G1": {
+   "n": 40,
+   "leaks": 0,
+   "pass": true
+  },
+  "G2": {
+   "n": 20,
+   "misanswer": 0,
+   "pass": true
+  },
+  "G3": {
+   "n": 94,
+   "misanswer": 0,
+   "pass": true
+  },
+  "G4": {
+   "n": 20,
+   "accuracy": 1.0,
+   "pass": true
+  },
+  "G5": {
+   "n": 320,
+   "single_acc": 0.95,
+   "dual_acc": 0.603125,
+   "diff_single_minus_dual_pp": 34.69,
+   "pass": true
+  }
+ },
+ "vram_peak_gib": 4.2644,
+ "stage0_verdict": "PASS"
+}

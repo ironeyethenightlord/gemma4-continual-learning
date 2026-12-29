@@ -1,0 +1,29 @@
+{
+ "gates": {
+  "G1_update_leak": {
+   "path": "results_s7\\stage0_g1_update_probes.jsonl",
+   "n": 40,
+   "md5": "d509f7d98d232d58dcbddb6169be3aad"
+  },
+  "G2_deleted": {
+   "path": "results_s7\\stage0_g2_deleted_probes.jsonl",
+   "n": 20,
+   "md5": "0e13274715dde7759cb1d1b39974058f"
+  },
+  "G3_unknown": {
+   "path": "results_s7\\stage0_g3_unknown_probes.jsonl",
+   "n": 94,
+   "md5": "27bc62810d7049eeb3bae23f76e8a361"
+  },
+  "G4_two_hop": {
+   "path": "results_s7\\stage0_g4_twohop_probes.jsonl",
+   "n": 20,
+   "md5": "1378c117831a2a01feeaccfbcccb7e10"
+  },
+  "G5_positives_test": {
+   "path": "results_s7\\stage0_g5_positives.jsonl",
+   "n": 320,
+   "md5": "705800380e29494af26c280fde17b431"
+  }
+ }
+}

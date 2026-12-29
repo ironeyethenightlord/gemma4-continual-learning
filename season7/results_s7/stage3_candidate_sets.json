@@ -1,0 +1,90 @@
+{
+ "facts": "season4/data/s4_facts_aug.jsonl",
+ "n_facts": 2290,
+ "queries": "season4/data/s4_queries_aug.jsonl",
+ "n_queries": 8065,
+ "stream": "season4/data/s4_stream_v2.jsonl",
+ "n_stream_events": 1060,
+ "checkpoint_step": 600,
+ "sets": {
+  "sibling_static_430": {
+   "path": "results_s7\\stage3_sibling_static.jsonl",
+   "n": 430,
+   "md5": "7ad2a616dc69191bc58192ad7db6d8b3"
+  },
+  "sibling_stream_at_600_specific": {
+   "path": "results_s7\\stage3_sibling_stream.jsonl",
+   "n": 167,
+   "md5": "5f57f94c3879650a23287f88c94d6ce9"
+  },
+  "unknown_all": {
+   "path": "results_s7\\stage3_unknown_all.jsonl",
+   "n": 94,
+   "md5": "10ad7a210acc71272402ec581ed634c0"
+  },
+  "deleted_exact": {
+   "path": "results_s7\\stage3_deleted_exact.jsonl",
+   "n": 20,
+   "md5": "7cbdbc636482529290fb9837347c1ae5"
+  },
+  "positives_test": {
+   "path": "results_s7\\stage3_positives_test.jsonl",
+   "n": 320,
+   "md5": "17f933299afdd6667a93088ba983b191"
+  }
+ },
+ "stream_sibling_validity_curve": {
+  "100": {
+   "specific_confusable": 61,
+   "any_family_confusable": 208
+  },
+  "200": {
+   "specific_confusable": 118,
+   "any_family_confusable": 321
+  },
+  "300": {
+   "specific_confusable": 155,
+   "any_family_confusable": 360
+  },
+  "400": {
+   "specific_confusable": 174,
+   "any_family_confusable": 356
+  },
+  "500": {
+   "specific_confusable": 180,
+   "any_family_confusable": 322
+  },
+  "600": {
+   "specific_confusable": 167,
+   "any_family_confusable": 268
+  },
+  "700": {
+   "specific_confusable": 143,
+   "any_family_confusable": 199
+  },
+  "800": {
+   "specific_confusable": 111,
+   "any_family_confusable": 131
+  },
+  "900": {
+   "specific_confusable": 63,
+   "any_family_confusable": 70
+  },
+  "1000": {
+   "specific_confusable": 0,
+   "any_family_confusable": 0
+  }
+ },
+ "unknown_by_split": {
+  "train": 30,
+  "val": 10,
+  "test": 10,
+  "stream": 44
+ },
+ "n_deleted_slots": 20,
+ "p1_test_positives_composition": {
+  "exact": 120,
+  "paraphrase": 120,
+  "partial_name": 80
+ }
+}
