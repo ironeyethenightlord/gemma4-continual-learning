@@ -1,0 +1,144 @@
+D2 trained T0 seed0
+D2 trained T0 seed1
+D2 trained T0 seed2
+D2 trained T0 seed3
+D2 trained T0 seed4
+D2 trained T1 seed0
+D2 trained T1 seed1
+D2 trained T1 seed2
+D2 trained T1 seed3
+D2 trained T1 seed4
+D2 trained T2 seed0
+D2 trained T2 seed1
+D2 trained T2 seed2
+D2 trained T2 seed3
+D2 trained T2 seed4
+D2 T0Q0 done
+D2 T0Q1 done
+D2 T0Q2 done
+D2 T1Q0 done
+D2 T1Q1 done
+D2 T1Q2 done
+D2 T2Q0 done
+D2 T2Q1 done
+D2 T2Q2 done
+D2 T3Q0 done
+D2 T3Q1 done
+D2 T3Q2 done
+{
+ "D1": {
+  "T0": {
+   "fb_rate": null,
+   "a_per_fact": null
+  },
+  "T1": {
+   "fb_rate": 1.0,
+   "a_per_fact": 22.13877551020408
+  },
+  "T2": {
+   "fb_rate": 1.0,
+   "a_per_fact": 17.21734693877551
+  },
+  "T3": {
+   "fb_rate": 1.0,
+   "a_per_fact": 17.21734693877551
+  }
+ },
+ "D2_mean_acc": {
+  "T0Q0": 0.9199999999999999,
+  "T0Q1": 0.76,
+  "T0Q2": 0.9199999999999999,
+  "T1Q0": 1.0,
+  "T1Q1": 0.8,
+  "T1Q2": 0.6,
+  "T2Q0": 1.0,
+  "T2Q1": 0.6,
+  "T2Q2": 0.6,
+  "T3Q0": 1.0,
+  "T3Q1": 0.6,
+  "T3Q2": 1.0
+ },
+ "Q1_decomp": {
+  "T0/Q1-a请问是多少": {
+   "correct": 60,
+   "n": 60,
+   "acc": 1.0
+  },
+  "T0/Q1-b_m麻烦查一下": {
+   "correct": 0,
+   "n": 57,
+   "acc": 0.0
+  },
+  "T0/Q1-c记录数值": {
+   "correct": 51,
+   "n": 51,
+   "acc": 1.0
+  },
+  "T0/ana_turn": {
+   "correct": 32,
+   "n": 32,
+   "acc": 1.0
+  },
+  "T1/Q1-a请问是多少": {
+   "correct": 44,
+   "n": 44,
+   "acc": 1.0
+  },
+  "T1/Q1-b_m麻烦查一下": {
+   "correct": 0,
+   "n": 59,
+   "acc": 0.0
+  },
+  "T1/Q1-c记录数值": {
+   "correct": 65,
+   "n": 65,
+   "acc": 1.0
+  },
+  "T1/ana_turn": {
+   "correct": 32,
+   "n": 32,
+   "acc": 1.0
+  },
+  "T2/Q1-a请问是多少": {
+   "correct": 59,
+   "n": 59,
+   "acc": 1.0
+  },
+  "T2/Q1-b_m麻烦查一下": {
+   "correct": 0,
+   "n": 47,
+   "acc": 0.0
+  },
+  "T2/Q1-c记录数值": {
+   "correct": 62,
+   "n": 62,
+   "acc": 1.0
+  },
+  "T2/ana_turn": {
+   "correct": 32,
+   "n": 32,
+   "acc": 1.0
+  },
+  "T3/Q1-a请问是多少": {
+   "correct": 4,
+   "n": 64,
+   "acc": 0.0625
+  },
+  "T3/Q1-b_m麻烦查一下": {
+   "correct": 0,
+   "n": 39,
+   "acc": 0.0
+  },
+  "T3/Q1-c记录数值": {
+   "correct": 4,
+   "n": 65,
+   "acc": 0.06153846153846154
+  },
+  "T3/ana_turn": {
+   "correct": 32,
+   "n": 32,
+   "acc": 1.0
+  }
+ }
+}
+verdict: DIAG_DONE

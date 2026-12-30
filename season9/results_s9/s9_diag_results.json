@@ -1,0 +1,300 @@
+{
+ "prereg": "S9_PREREG.md section 7 + Amendment 0 A0.1/A0.6",
+ "note": "diagnostics only; season verdict unchanged (OOD_BOUNDARY_FAIL from exp02)",
+ "seed": 20261228,
+ "tau": 0.7,
+ "delta": 0.2,
+ "exp06_md5": "445dc13d6acebdc70c989d990a840417",
+ "tier_facts_md5": "aa11e137bc0b90322801657f9305ef57",
+ "cells_md5": "4b2b095fb5225c078004ea5edd30d73c",
+ "stage_detail_md5": "d1929163170e1a5f1eb71459847b9d58",
+ "smoke_limit": null,
+ "D1_frozen_t0_tables": {
+  "T1": {
+   "fallback_entities": 500,
+   "fallback_entity_rate": 1.0,
+   "fallback_slots": 980,
+   "a_bytes": 21696,
+   "a_per_fact": 22.13877551020408,
+   "roundtrip_equal": true,
+   "pass_g3_like": false
+  },
+  "T2": {
+   "fallback_entities": 500,
+   "fallback_entity_rate": 1.0,
+   "fallback_slots": 980,
+   "a_bytes": 16873,
+   "a_per_fact": 17.21734693877551,
+   "roundtrip_equal": true,
+   "pass_g3_like": false
+  },
+  "T3": {
+   "fallback_entities": 500,
+   "fallback_entity_rate": 1.0,
+   "fallback_slots": 980,
+   "a_bytes": 16873,
+   "a_per_fact": 17.21734693877551,
+   "roundtrip_equal": true,
+   "pass_g3_like": false
+  },
+  "T0": {
+   "note": "reference (frozen tables are T0's own)",
+   "fallback_entities": 0,
+   "a_bytes": 8903
+  }
+ },
+ "D3_decode_roundtrip_main_tables": {
+  "T0": {
+   "fallback_entities": 0,
+   "roundtrip_equal": true,
+   "a_bytes": 8903,
+   "format_overflow": null
+  },
+  "T1": {
+   "fallback_entities": 0,
+   "roundtrip_equal": null,
+   "a_bytes": null,
+   "format_overflow": "error: ubyte format requires 0 <= number <= 255"
+  },
+  "T2": {
+   "fallback_entities": 500,
+   "roundtrip_equal": true,
+   "a_bytes": 16064,
+   "format_overflow": null
+  },
+  "T3": {
+   "fallback_entities": 500,
+   "roundtrip_equal": true,
+   "a_bytes": 16064,
+   "format_overflow": null
+  }
+ },
+ "D2_retrained_L3": {
+  "T0Q0": {
+   "trained_on": "T0",
+   "per_seed_acc": [
+    0.695,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "mean_acc": 0.9390000000000001,
+   "sd_acc": 0.13640014662748717
+  },
+  "T0Q1": {
+   "trained_on": "T0",
+   "per_seed_acc": [
+    0.5,
+    0.715,
+    0.715,
+    0.715,
+    0.715
+   ],
+   "mean_acc": 0.6719999999999999,
+   "sd_acc": 0.09615092303249094
+  },
+  "T0Q2": {
+   "trained_on": "T0",
+   "per_seed_acc": [
+    0.705,
+    0.945,
+    0.945,
+    0.945,
+    0.945
+   ],
+   "mean_acc": 0.8969999999999999,
+   "sd_acc": 0.10733126291998989
+  },
+  "T1Q0": {
+   "trained_on": "T1",
+   "per_seed_acc": [
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "mean_acc": 1.0,
+   "sd_acc": 0.0
+  },
+  "T1Q1": {
+   "trained_on": "T1",
+   "per_seed_acc": [
+    0.705,
+    0.705,
+    0.705,
+    0.705,
+    0.705
+   ],
+   "mean_acc": 0.705,
+   "sd_acc": 0.0
+  },
+  "T1Q2": {
+   "trained_on": "T1",
+   "per_seed_acc": [
+    0.83,
+    0.83,
+    0.83,
+    0.83,
+    0.83
+   ],
+   "mean_acc": 0.8299999999999998,
+   "sd_acc": 1.2412670766236366e-16
+  },
+  "T2Q0": {
+   "trained_on": "T2",
+   "per_seed_acc": [
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "mean_acc": 1.0,
+   "sd_acc": 0.0
+  },
+  "T2Q1": {
+   "trained_on": "T2",
+   "per_seed_acc": [
+    0.765,
+    0.765,
+    0.765,
+    0.765,
+    0.765
+   ],
+   "mean_acc": 0.765,
+   "sd_acc": 0.0
+  },
+  "T2Q2": {
+   "trained_on": "T2",
+   "per_seed_acc": [
+    0.755,
+    0.755,
+    0.755,
+    0.755,
+    0.755
+   ],
+   "mean_acc": 0.755,
+   "sd_acc": 0.0
+  },
+  "T3Q0": {
+   "trained_on": "T2",
+   "per_seed_acc": [
+    0.79,
+    0.79,
+    0.79,
+    0.79,
+    0.79
+   ],
+   "mean_acc": 0.79,
+   "sd_acc": 0.0
+  },
+  "T3Q1": {
+   "trained_on": "T2",
+   "per_seed_acc": [
+    0.66,
+    0.66,
+    0.66,
+    0.66,
+    0.66
+   ],
+   "mean_acc": 0.66,
+   "sd_acc": 0.0
+  },
+  "T3Q2": {
+   "trained_on": "T2",
+   "per_seed_acc": [
+    0.795,
+    0.795,
+    0.795,
+    0.795,
+    0.795
+   ],
+   "mean_acc": 0.795,
+   "sd_acc": 0.0
+  }
+ },
+ "Q1_template_decomposition": {
+  "T0/Q1-a请问是多少": {
+   "correct": 60,
+   "n": 60,
+   "acc": 1.0
+  },
+  "T0/Q1-b_m麻烦查一下": {
+   "correct": 0,
+   "n": 57,
+   "acc": 0.0
+  },
+  "T0/Q1-c记录数值": {
+   "correct": 51,
+   "n": 51,
+   "acc": 1.0
+  },
+  "T0/ana_turn": {
+   "correct": 32,
+   "n": 32,
+   "acc": 1.0
+  },
+  "T1/Q1-a请问是多少": {
+   "correct": 44,
+   "n": 44,
+   "acc": 1.0
+  },
+  "T1/Q1-b_m麻烦查一下": {
+   "correct": 0,
+   "n": 59,
+   "acc": 0.0
+  },
+  "T1/Q1-c记录数值": {
+   "correct": 65,
+   "n": 65,
+   "acc": 1.0
+  },
+  "T1/ana_turn": {
+   "correct": 32,
+   "n": 32,
+   "acc": 1.0
+  },
+  "T2/Q1-a请问是多少": {
+   "correct": 59,
+   "n": 59,
+   "acc": 1.0
+  },
+  "T2/Q1-b_m麻烦查一下": {
+   "correct": 0,
+   "n": 47,
+   "acc": 0.0
+  },
+  "T2/Q1-c记录数值": {
+   "correct": 62,
+   "n": 62,
+   "acc": 1.0
+  },
+  "T2/ana_turn": {
+   "correct": 32,
+   "n": 32,
+   "acc": 1.0
+  },
+  "T3/Q1-a请问是多少": {
+   "correct": 4,
+   "n": 64,
+   "acc": 0.0625
+  },
+  "T3/Q1-b_m麻烦查一下": {
+   "correct": 0,
+   "n": 39,
+   "acc": 0.0
+  },
+  "T3/Q1-c记录数值": {
+   "correct": 4,
+   "n": 65,
+   "acc": 0.06153846153846154
+  },
+  "T3/ana_turn": {
+   "correct": 32,
+   "n": 32,
+   "acc": 1.0
+  }
+ }
+}

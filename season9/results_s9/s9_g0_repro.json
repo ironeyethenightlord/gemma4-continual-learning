@@ -1,0 +1,107 @@
+{
+ "prereg": "S9_PREREG.md (Amendment 0, A0.2)",
+ "exp06_path": "G:\\gemma4_lab\\s7_exp06_stage1_parser.py",
+ "exp06_md5": "445dc13d6acebdc70c989d990a840417",
+ "facts_md5": "03807e7a7f19f7c022c0595fd41fcf5a",
+ "queries_md5": "63ab6fc0f23f4b8995e2b1d175482ccc",
+ "anaphora_file_md5": "2012d8a6864bb1c5f3449559de5f862d",
+ "raw_results_md5": "e49f9aeb46e8d74ab3b3f5f5d9eeec1b",
+ "expected": {
+  "tau": 0.7,
+  "delta": 0.2,
+  "calibration": {
+   "n": 240,
+   "acc": 1.0,
+   "false_merge": 0.0
+  },
+  "test_accuracy": 1.0,
+  "test_n": 380,
+  "negatives": {
+   "N1_sibling": [
+    0.0,
+    240
+   ],
+   "N2_same_suffix": [
+    0.0,
+    200
+   ],
+   "N3_wrong_attr": [
+    0.0,
+    120
+   ],
+   "N4_nonexistent": [
+    0.0,
+    200
+   ]
+  },
+  "verdict": "PASS_STAGE1"
+ },
+ "got_subset": {
+  "tau": 0.7,
+  "delta": 0.2,
+  "calibration": {
+   "n": 240,
+   "acc": 1.0,
+   "false_merge": 0.0
+  },
+  "test_accuracy": 1.0,
+  "test_n": 380,
+  "negatives": {
+   "N1_sibling": [
+    0.0,
+    240
+   ],
+   "N2_same_suffix": [
+    0.0,
+    200
+   ],
+   "N3_wrong_attr": [
+    0.0,
+    120
+   ],
+   "N4_nonexistent": [
+    0.0,
+    200
+   ]
+  },
+  "gates": {
+   "accuracy_ge_93": true,
+   "gap_le_5pp_vs_oracle100": true,
+   "N1_le_2pct": true,
+   "N2_le_2pct": true,
+   "N3_le_1pct": true,
+   "N4_le_5pct": true
+  },
+  "verdict": "PASS_STAGE1"
+ },
+ "per_type": {
+  "exact": {
+   "n": 120,
+   "correct": 120
+  },
+  "paraphrase": {
+   "n": 120,
+   "correct": 120
+  },
+  "partial_name": {
+   "n": 80,
+   "correct": 80
+  },
+  "anaphora": {
+   "n": 60,
+   "correct": 60
+  }
+ },
+ "checks": {
+  "pipeline_rc0": true,
+  "tau_delta": true,
+  "calibration": true,
+  "test_accuracy_380": true,
+  "per_type_counts": true,
+  "negatives_all_zero": true,
+  "gates_all_true": true,
+  "verdict_pass_stage1": true
+ },
+ "python": "3.11.9",
+ "g0_verdict": "G0_PASS"
+}

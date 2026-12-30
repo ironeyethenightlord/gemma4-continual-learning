@@ -1,0 +1,38 @@
+{
+ "tau": 0.7,
+ "delta": 0.2,
+ "calibration": {
+  "n": 240,
+  "acc": 1.0,
+  "false_merge": 0.0
+ },
+ "test_accuracy": 1.0,
+ "test_n": 380,
+ "negatives": {
+  "N1_sibling": [
+   0.0,
+   240
+  ],
+  "N2_same_suffix": [
+   0.0,
+   200
+  ],
+  "N3_wrong_attr": [
+   0.0,
+   120
+  ],
+  "N4_nonexistent": [
+   0.0,
+   200
+  ]
+ },
+ "gates": {
+  "accuracy_ge_93": true,
+  "gap_le_5pp_vs_oracle100": true,
+  "N1_le_2pct": true,
+  "N2_le_2pct": true,
+  "N3_le_1pct": true,
+  "N4_le_5pct": true
+ },
+ "verdict": "PASS_STAGE1"
+}

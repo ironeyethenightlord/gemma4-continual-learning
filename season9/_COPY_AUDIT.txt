@@ -1,0 +1,32 @@
+S9 PACK AUDIT  2026-12-31 06:09:20
+SRC = G:\gemma4_lab
+DEST = G:\season9
+ToLF = False   IncludeLogs = True   Zip = True   Strict = False
+
+OK	s9_exp00_repro.py	G:\gemma4_lab\s9_exp00_repro.py	7860	3e3a4779cebd4801e945f0c8dd313b34	
+OK	s9_exp01_build_ood.py	G:\gemma4_lab\s9_exp01_build_ood.py	35015	13103dd90ff2b4660b4cd3439df0c261	
+OK	s9_exp02_probe.py	G:\gemma4_lab\s9_exp02_probe.py	19306	bcf979c974f601f66d13b2ea803c0cea	
+OK	s9_exp03_diagnose.py	G:\gemma4_lab\s9_exp03_diagnose.py	14660	263c51d612e1cf3406fdd0f48bce5ab7	
+OK	results_s9\s9_g0_probe_check.json	G:\gemma4_lab\results_s9\s9_g0_probe_check.json	733	dcf94658c1296bc0fb407deee16222e6	
+OK	results_s9\s9_g0_repro.json	G:\gemma4_lab\results_s9\s9_g0_repro.json	1936	648553bd8a4bfef574c7914721bc14d4	
+OK	results_s9\s9_g0_raw_results.json	G:\gemma4_lab\results_s9\s9_g0_raw_results.json	548	e49f9aeb46e8d74ab3b3f5f5d9eeec1b	
+OK	results_s9\s9_g0_detail.jsonl	G:\gemma4_lab\results_s9\s9_g0_detail.jsonl	125790	80c95842ee1e1e7bedf767f5eb7b21dc	
+OK	results_s9\s9_build_summary.json	G:\gemma4_lab\results_s9\s9_build_summary.json	3057	81ff42f73c9058887537be30a6d0ad80	
+OK	results_s9\s9_tier_facts.jsonl	G:\gemma4_lab\results_s9\s9_tier_facts.jsonl	1312812	aa11e137bc0b90322801657f9305ef57	
+OK	results_s9\s9_cells.jsonl	G:\gemma4_lab\results_s9\s9_cells.jsonl	1909836	4b2b095fb5225c078004ea5edd30d73c	
+OK	results_s9\s9_stage_results.json	G:\gemma4_lab\results_s9\s9_stage_results.json	17982	b75d20a9a6c18fde10a04d159f879e2a	
+OK	results_s9\s9_stage_detail.jsonl	G:\gemma4_lab\results_s9\s9_stage_detail.jsonl	1178825	d1929163170e1a5f1eb71459847b9d58	
+OK	results_s9\s9_diag_probe_check.json	G:\gemma4_lab\results_s9\s9_diag_probe_check.json	198	c6f67e7cd6e53b65bba398ca79c3b9ef	
+OK	results_s9\s9_diag_results.json	G:\gemma4_lab\results_s9\s9_diag_results.json	5345	ac28eee21a6ab62c7b9e925566e03aaa	
+OK	results_s9\s9_diag_detail.jsonl	G:\gemma4_lab\results_s9\s9_diag_detail.jsonl	2045260	2b336a8e0387a5c23d802bd30e144e13	
+OK	s9_g0_probe_log.txt	G:\gemma4_lab\s9_g0_probe_log.txt	756	d1e79a6552cb31c6adce1b56b8f9afa9	
+OK	s9_exp02_probe_log.txt	G:\gemma4_lab\s9_exp02_probe_log.txt	333	1e029c5438c596d68c212becc35763c6	
+OK	s9_exp02_smoke_log.txt	G:\gemma4_lab\s9_exp02_smoke_log.txt	543	77e03453ea38f77b5db5f2d5e674e967	
+OK	s9_exp02_full_log.txt	G:\gemma4_lab\s9_exp02_full_log.txt	658	fde8d2e3e2986d5785031d5dff9910d8	
+OK	s9_diag_probe_log.txt	G:\gemma4_lab\s9_diag_probe_log.txt	221	d632241a334102b1a9685cacdfe8cca9	
+OK	s9_diag_smoke_log.txt	G:\gemma4_lab\s9_diag_smoke_log.txt	2378	59fa6cd6b4380b3d1ff6843da18bb2c5	
+OK	s9_diag_full_log.txt	G:\gemma4_lab\s9_diag_full_log.txt	2417	9910881cc8ee31548d5938a647f462ad	
+
+COPIED = 23   SKIPPED_OPTIONAL = 1   MISSING_REQUIRED = 3   MD5_DIFF = 0
+MISSING: S9_PREREG.md, S9_RESULT.md, S9_START_HERE.md
+ZIP = G:\season9.zip

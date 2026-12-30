@@ -1,0 +1,31 @@
+T0Q0 done: acc 5/5
+T0Q1 done: acc 4/5
+T0Q2 done: acc 5/5
+T1Q0 done: acc 5/5
+T1Q1 done: acc 4/5
+T1Q2 done: acc 3/5
+T2Q0 done: acc 5/5
+T2Q1 done: acc 3/5
+T2Q2 done: acc 3/5
+T3Q0 done: acc 1/5
+T3Q1 done: acc 0/5
+T3Q2 done: acc 5/5
+{
+ "season_verdict": null,
+ "first_fail": null,
+ "per_cell_pass": {
+  "T0Q0": null,
+  "T0Q1": null,
+  "T0Q2": null,
+  "T1Q0": null,
+  "T1Q1": null,
+  "T1Q2": null,
+  "T2Q0": null,
+  "T2Q1": null,
+  "T2Q2": null,
+  "T3Q0": null,
+  "T3Q1": null,
+  "T3Q2": null
+ }
+}
+verdict: SMOKE_DONE

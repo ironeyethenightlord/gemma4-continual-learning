@@ -1,0 +1,34 @@
+T0Q0 done: acc 200/200
+T0Q1 done: acc 143/200
+T0Q2 done: acc 189/200
+T1Q0 done: acc 200/200
+T1Q1 done: acc 141/200
+T1Q2 done: acc 166/200
+T2Q0 done: acc 200/200
+T2Q1 done: acc 153/200
+T2Q2 done: acc 151/200
+T3Q0 done: acc 43/200
+T3Q1 done: acc 40/200
+T3Q2 done: acc 159/200
+{
+ "season_verdict": "OOD_BOUNDARY_FAIL",
+ "first_fail": {
+  "cell": "T0Q1",
+  "gate": "G1"
+ },
+ "per_cell_pass": {
+  "T0Q0": true,
+  "T0Q1": false,
+  "T0Q2": false,
+  "T1Q0": false,
+  "T1Q1": false,
+  "T1Q2": false,
+  "T2Q0": false,
+  "T2Q1": false,
+  "T2Q2": false,
+  "T3Q0": false,
+  "T3Q1": false,
+  "T3Q2": false
+ }
+}
+verdict: OOD_BOUNDARY_FAIL

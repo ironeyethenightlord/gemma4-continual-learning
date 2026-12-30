@@ -1,0 +1,28 @@
+{
+ "checks": {
+  "exp06_found": true,
+  "exp06_md5_match": true,
+  "facts_found": true,
+  "queries_found": true,
+  "anaphora_file_present": true
+ },
+ "exp06_path": "G:\\gemma4_lab\\s7_exp06_stage1_parser.py",
+ "exp06_md5": "445dc13d6acebdc70c989d990a840417",
+ "facts_md5": "03807e7a7f19f7c022c0595fd41fcf5a",
+ "queries_md5": "63ab6fc0f23f4b8995e2b1d175482ccc",
+ "anaphora_md5": "2012d8a6864bb1c5f3449559de5f862d",
+ "s1_seed": 20261229,
+ "s1_suffixes": [
+  "二期",
+  "三期",
+  "二号",
+  "三号",
+  "新站",
+  "扩建",
+  "新区",
+  "改建",
+  "东扩"
+ ],
+ "note": "anaphora file absent is harmless: exp06 regenerates the same 60 items in-memory via gen_anaphora",
+ "probe_verdict": "PROBE_PASS"
+}

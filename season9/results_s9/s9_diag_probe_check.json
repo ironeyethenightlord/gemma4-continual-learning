@@ -1,0 +1,10 @@
+{
+ "checks": {
+  "exp06_md5_match": true,
+  "tier_facts_present": true,
+  "cells_present": true,
+  "stage_detail_present": true,
+  "facts_present": true
+ },
+ "probe_verdict": "PROBE_PASS"
+}

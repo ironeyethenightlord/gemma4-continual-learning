@@ -1,0 +1,13 @@
+{
+ "checks": {
+  "exp06_md5_match": true,
+  "tier_facts_3920": true,
+  "cells_4680": true,
+  "per_cell_kind_counts": true,
+  "pairing_answerable_items": true
+ },
+ "cells_md5": "4b2b095fb5225c078004ea5edd30d73c",
+ "tier_facts_md5": "aa11e137bc0b90322801657f9305ef57",
+ "probe_verdict": "PROBE_PASS"
+}
+verdict: PROBE_PASS
