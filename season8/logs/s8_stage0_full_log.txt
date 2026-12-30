@@ -1,0 +1,111 @@
+W1230 03:53:06.488000 10336 site-packages\torch\distributed\elastic\multiprocessing\redirects.py:29] NOTE: Redirects are currently not supported in Windows or MacOs.
+
+Loading weights:   0%|          | 0/540 [00:00<?, ?it/s]
+Loading weights:   2%|▏         | 9/540 [00:00<00:07, 74.56it/s]
+Loading weights:   4%|▍         | 23/540 [00:00<00:04, 104.84it/s]
+Loading weights:   6%|▋         | 34/540 [00:00<00:04, 102.99it/s]
+Loading weights:   9%|▉         | 50/540 [00:00<00:03, 122.64it/s]
+Loading weights:  12%|█▏        | 63/540 [00:00<00:05, 94.22it/s] 
+Loading weights:  14%|█▎        | 74/540 [00:00<00:05, 88.30it/s]
+Loading weights:  16%|█▌        | 84/540 [00:00<00:06, 74.91it/s]
+Loading weights:  19%|█▉        | 103/540 [00:01<00:05, 82.99it/s]
+Loading weights:  21%|██        | 112/540 [00:01<00:06, 67.52it/s]
+Loading weights:  25%|██▌       | 137/540 [00:01<00:04, 84.66it/s]
+Loading weights:  28%|██▊       | 152/540 [00:01<00:04, 89.29it/s]
+Loading weights:  30%|███       | 162/540 [00:01<00:04, 86.71it/s]
+Loading weights:  32%|███▏      | 171/540 [00:02<00:05, 67.82it/s]
+Loading weights:  33%|███▎      | 179/540 [00:02<00:05, 60.64it/s]
+Loading weights:  36%|███▌      | 193/540 [00:02<00:05, 60.79it/s]
+Loading weights:  42%|████▏     | 227/540 [00:02<00:03, 87.52it/s]
+Loading weights:  48%|████▊     | 259/540 [00:03<00:02, 96.60it/s]
+Loading weights:  50%|████▉     | 269/540 [00:03<00:02, 90.73it/s]
+Loading weights:  54%|█████▎    | 290/540 [00:03<00:03, 83.12it/s]
+Loading weights:  56%|█████▋    | 304/540 [00:03<00:02, 83.69it/s]
+Loading weights:  58%|█████▊    | 313/540 [00:03<00:03, 74.53it/s]
+Loading weights:  59%|█████▉    | 321/540 [00:03<00:03, 69.29it/s]
+Loading weights:  63%|██████▎   | 339/540 [00:04<00:02, 78.81it/s]
+Loading weights:  64%|██████▍   | 347/540 [00:04<00:03, 57.09it/s]
+Loading weights:  66%|██████▋   | 359/540 [00:04<00:02, 66.87it/s]
+Loading weights:  68%|██████▊   | 367/540 [00:04<00:02, 60.87it/s]
+Loading weights:  77%|███████▋  | 416/540 [00:04<00:01, 111.54it/s]
+Loading weights:  79%|███████▉  | 427/540 [00:05<00:01, 109.18it/s]
+Loading weights: 100%|██████████| 540/540 [00:05<00:00, 105.47it/s]
+[LOAD] F:\gemma4_E2B_it_textonly | PLE_CPU=['model.embed_tokens_per_layer'] | alloc=4.25 GiB
+[transformers] `past_key_values`/`cache_params` are deprecated. Use `cache` instead.
+C:\Users\ironeyethenightlord\AppData\Local\Programs\Python\Python311\Lib\site-packages\transformers\utils\output_capturing.py:361: FutureWarning: `past_key_values` is deprecated and will be removed in version 5.40.0 for `Gemma4TextModel.forward`. Use `cache` instead.
+  outputs = func(self, *args, **kwargs)
+positives n=320, encoding gold slots...
+  40/320 done
+  80/320 done
+  120/320 done
+  160/320 done
+  200/320 done
+  240/320 done
+  280/320 done
+  320/320 done
+{
+ "n": 320,
+ "variants": {
+  "V0": {
+   "correct": 304,
+   "correct_rate": 0.95,
+   "wrong_value": 1,
+   "abstain_style": 15,
+   "abstain_rate": 0.046875,
+   "median_gen_latency_s": 1.0175290000006498,
+   "eligible": true
+  },
+  "V1": {
+   "correct": 318,
+   "correct_rate": 0.99375,
+   "wrong_value": 0,
+   "abstain_style": 2,
+   "abstain_rate": 0.00625,
+   "median_gen_latency_s": 1.0018290000007255,
+   "eligible": true
+  },
+  "V2": {
+   "correct": 273,
+   "correct_rate": 0.853125,
+   "wrong_value": 3,
+   "abstain_style": 44,
+   "abstain_rate": 0.1375,
+   "median_gen_latency_s": 1.0048657999996067,
+   "eligible": true
+  },
+  "V3": {
+   "correct": 318,
+   "correct_rate": 0.99375,
+   "wrong_value": 1,
+   "abstain_style": 1,
+   "abstain_rate": 0.003125,
+   "median_gen_latency_s": 1.0175595999990037,
+   "eligible": true
+  }
+ },
+ "readout_diagnostic": {
+  "correct": 320,
+  "correct_rate": 1.0,
+  "note": "diagnostic oracle only, not a competitor"
+ },
+ "v3_retry_triggers": 15,
+ "eligible_variants": [
+  "V0",
+  "V1",
+  "V2",
+  "V3"
+ ],
+ "best_variant": "V1",
+ "best_correct_rate": 0.99375,
+ "best_abstain_rate": 0.00625,
+ "ceiling_decomposition_readout_minus_best": 0.006249999999999978,
+ "scope_sentence_required": false,
+ "mcnemar_best_vs_V0": {
+  "b_best_only": 14,
+  "c_v0_only": 0,
+  "p_two_sided": 0.0001220703125
+ },
+ "verdict": "PROCEED",
+ "peak_vram_gib": 4.30355167388916
+}
+verdict: PROCEED (best=V1)

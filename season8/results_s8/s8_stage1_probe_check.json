@@ -1,0 +1,50 @@
+{
+ "checks": {
+  "slots_980": true,
+  "coded_roundtrip_slots_equal": true,
+  "coded_A_equals_blob_len": true,
+  "coded_A_equals_components_sum": true,
+  "fallback_zero_in_1k": true,
+  "all_table_items_u8_len_ok": true,
+  "positives_320": true,
+  "refusal_184": true,
+  "v1_prompt_exact": true
+ },
+ "slots_1k": 980,
+ "entities": 500,
+ "prefixes": 100,
+ "nouns": 8,
+ "markers": 5,
+ "attrs": 13,
+ "fallback_count": 0,
+ "A_literal_bytes": 25465,
+ "A_literal_per_fact": 25.98469387755102,
+ "A_coded_bytes": 8903,
+ "A_coded_per_fact": 9.08469387755102,
+ "A_coded_components": {
+  "header_bytes": 24,
+  "prefix_table_bytes": 700,
+  "noun_table_bytes": 80,
+  "marker_table_bytes": 29,
+  "attr_table_bytes": 166,
+  "literal_pool_bytes": 4,
+  "entity_rows_bytes": 3000,
+  "slot_rows_bytes": 4900
+ },
+ "A_coded_fixed_bytes": 1003,
+ "A_coded_marginal_per_fact": 8.061224489795919,
+ "A_gate_threshold_per_fact": 14.54938775510204,
+ "A_coded_pass_reference": true,
+ "positives_by_type": {
+  "exact": 120,
+  "paraphrase": 120,
+  "partial_name": 80
+ },
+ "refusal_by_set": {
+  "sibling": 120,
+  "unknown": 44,
+  "deleted": 20
+ },
+ "erratum_note": "literal-pool count u32 at section-3 head (+4B vs prereg header text)",
+ "probe_verdict": "PROBE_PASS"
+}

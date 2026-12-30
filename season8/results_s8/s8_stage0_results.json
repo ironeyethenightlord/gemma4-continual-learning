@@ -1,0 +1,65 @@
+{
+ "n": 320,
+ "variants": {
+  "V0": {
+   "correct": 304,
+   "correct_rate": 0.95,
+   "wrong_value": 1,
+   "abstain_style": 15,
+   "abstain_rate": 0.046875,
+   "median_gen_latency_s": 1.0175290000006498,
+   "eligible": true
+  },
+  "V1": {
+   "correct": 318,
+   "correct_rate": 0.99375,
+   "wrong_value": 0,
+   "abstain_style": 2,
+   "abstain_rate": 0.00625,
+   "median_gen_latency_s": 1.0018290000007255,
+   "eligible": true
+  },
+  "V2": {
+   "correct": 273,
+   "correct_rate": 0.853125,
+   "wrong_value": 3,
+   "abstain_style": 44,
+   "abstain_rate": 0.1375,
+   "median_gen_latency_s": 1.0048657999996067,
+   "eligible": true
+  },
+  "V3": {
+   "correct": 318,
+   "correct_rate": 0.99375,
+   "wrong_value": 1,
+   "abstain_style": 1,
+   "abstain_rate": 0.003125,
+   "median_gen_latency_s": 1.0175595999990037,
+   "eligible": true
+  }
+ },
+ "readout_diagnostic": {
+  "correct": 320,
+  "correct_rate": 1.0,
+  "note": "diagnostic oracle only, not a competitor"
+ },
+ "v3_retry_triggers": 15,
+ "eligible_variants": [
+  "V0",
+  "V1",
+  "V2",
+  "V3"
+ ],
+ "best_variant": "V1",
+ "best_correct_rate": 0.99375,
+ "best_abstain_rate": 0.00625,
+ "ceiling_decomposition_readout_minus_best": 0.006249999999999978,
+ "scope_sentence_required": false,
+ "mcnemar_best_vs_V0": {
+  "b_best_only": 14,
+  "c_v0_only": 0,
+  "p_two_sided": 0.0001220703125
+ },
+ "verdict": "PROCEED",
+ "peak_vram_gib": 4.30355167388916
+}

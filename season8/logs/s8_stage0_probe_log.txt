@@ -1,0 +1,33 @@
+{
+ "checks": {
+  "n_is_320": true,
+  "by_type_120_120_80": true,
+  "all_gold_slots_in_facts": true,
+  "all_gold_facts_have_sentence_value_unit": true,
+  "v0_prompt_is_raw": true,
+  "v1_prompt_template_exact": true,
+  "v2_prompt_suffix_exact": true,
+  "classify_correct": true,
+  "classify_wrong": true,
+  "classify_abstain": true,
+  "retry_trigger_on_enum_refusal": true,
+  "retry_trigger_on_real_guess": true,
+  "no_retry_when_claim_present": true,
+  "readout_construction": true
+ },
+ "n": 320,
+ "by_type": {
+  "exact": 120,
+  "paraphrase": 120,
+  "partial_name": 80
+ },
+ "distinct_gold_slots": 120,
+ "variants": [
+  "V0",
+  "V1",
+  "V2",
+  "V3"
+ ],
+ "probe_verdict": "PROBE_PASS"
+}
+verdict: PROBE_PASS

@@ -1,0 +1,206 @@
+W1230 04:38:51.863000 1116 site-packages\torch\distributed\elastic\multiprocessing\redirects.py:29] NOTE: Redirects are currently not supported in Windows or MacOs.
+
+Loading weights:   0%|          | 0/540 [00:00<?, ?it/s]
+Loading weights:   0%|          | 1/540 [00:00<01:03,  8.45it/s]
+Loading weights:   1%|          | 6/540 [00:00<00:22, 23.23it/s]
+Loading weights:   4%|▎         | 19/540 [00:00<00:09, 57.38it/s]
+Loading weights:   9%|▉         | 49/540 [00:00<00:03, 132.44it/s]
+Loading weights:  12%|█▏        | 64/540 [00:00<00:04, 109.90it/s]
+Loading weights:  14%|█▍        | 77/540 [00:00<00:04, 109.44it/s]
+Loading weights:  18%|█▊        | 98/540 [00:00<00:03, 127.99it/s]
+Loading weights:  22%|██▏       | 118/540 [00:01<00:03, 139.47it/s]
+Loading weights:  26%|██▌       | 140/540 [00:01<00:02, 143.60it/s]
+Loading weights:  29%|██▊       | 155/540 [00:01<00:04, 82.60it/s] 
+Loading weights:  31%|███       | 167/540 [00:01<00:05, 67.76it/s]
+Loading weights:  33%|███▎      | 177/540 [00:02<00:05, 67.13it/s]
+Loading weights:  34%|███▍      | 186/540 [00:02<00:06, 53.62it/s]
+Loading weights:  39%|███▊      | 208/540 [00:02<00:04, 66.73it/s]
+Loading weights:  47%|████▋     | 256/540 [00:02<00:02, 118.79it/s]
+Loading weights:  50%|█████     | 270/540 [00:03<00:03, 86.28it/s] 
+Loading weights:  52%|█████▏    | 283/540 [00:03<00:03, 79.50it/s]
+Loading weights:  55%|█████▌    | 299/540 [00:03<00:02, 91.48it/s]
+Loading weights:  58%|█████▊    | 311/540 [00:03<00:02, 86.05it/s]
+Loading weights:  60%|█████▉    | 322/540 [00:03<00:03, 64.63it/s]
+Loading weights:  61%|██████▏   | 331/540 [00:04<00:03, 55.15it/s]
+Loading weights:  63%|██████▎   | 338/540 [00:04<00:04, 47.31it/s]
+Loading weights:  64%|██████▎   | 344/540 [00:04<00:04, 44.89it/s]
+Loading weights:  65%|██████▍   | 350/540 [00:04<00:05, 33.25it/s]
+Loading weights:  66%|██████▌   | 355/540 [00:05<00:06, 28.64it/s]
+Loading weights:  67%|██████▋   | 362/540 [00:05<00:05, 33.82it/s]
+Loading weights:  68%|██████▊   | 367/540 [00:05<00:05, 31.94it/s]
+Loading weights:  70%|███████   | 379/540 [00:05<00:03, 42.27it/s]
+Loading weights:  71%|███████   | 384/540 [00:05<00:03, 41.51it/s]
+Loading weights:  72%|███████▏  | 389/540 [00:05<00:04, 34.44it/s]
+Loading weights:  74%|███████▍  | 402/540 [00:06<00:03, 45.50it/s]
+Loading weights:  76%|███████▋  | 413/540 [00:06<00:02, 56.68it/s]
+Loading weights:  99%|█████████▉| 536/540 [00:06<00:00, 300.08it/s]
+Loading weights: 100%|██████████| 540/540 [00:06<00:00, 84.73it/s] 
+[LOAD] F:\gemma4_E2B_it_textonly | PLE_CPU=['model.embed_tokens_per_layer'] | alloc=4.25 GiB
+[transformers] `past_key_values`/`cache_params` are deprecated. Use `cache` instead.
+C:\Users\ironeyethenightlord\AppData\Local\Programs\Python\Python311\Lib\site-packages\transformers\utils\output_capturing.py:361: FutureWarning: `past_key_values` is deprecated and will be removed in version 5.40.0 for `Gemma4TextModel.forward`. Use `cache` instead.
+  outputs = func(self, *args, **kwargs)
+prematerializing payload P for 980 slots...
+  40/320 done
+  80/320 done
+  120/320 done
+  160/320 done
+  200/320 done
+  240/320 done
+  280/320 done
+  320/320 done
+{
+ "scale": "1k",
+ "n_pos": 320,
+ "tau": 0.7,
+ "delta": 0.2,
+ "generation_interface": "V1 (S8 Stage 0 winner)",
+ "acc": {
+  "LP": 1.0,
+  "LO": 1.0,
+  "DP": 1.0,
+  "DO": 1.0
+ },
+ "slot_hit": {
+  "LP": 1.0,
+  "LO": 1.0,
+  "DP": 1.0,
+  "DO": 1.0
+ },
+ "contrasts": {
+  "DP_minus_LP": {
+   "diff": 0.0,
+   "ci95": [
+    0.0,
+    0.0
+   ],
+   "mcnemar_b": 0,
+   "mcnemar_c": 0,
+   "mcnemar_p": 1.0,
+   "noninferior_minus2pp": true
+  },
+  "DO_minus_LO": {
+   "diff": 0.0,
+   "ci95": [
+    0.0,
+    0.0
+   ],
+   "mcnemar_b": 0,
+   "mcnemar_c": 0,
+   "mcnemar_p": 1.0,
+   "noninferior_minus2pp": true
+  },
+  "LO_minus_LP": {
+   "diff": 0.0,
+   "ci95": [
+    0.0,
+    0.0
+   ],
+   "mcnemar_b": 0,
+   "mcnemar_c": 0,
+   "mcnemar_p": 1.0,
+   "noninferior_minus2pp": true
+  },
+  "DO_minus_DP": {
+   "diff": 0.0,
+   "ci95": [
+    0.0,
+    0.0
+   ],
+   "mcnemar_b": 0,
+   "mcnemar_c": 0,
+   "mcnemar_p": 1.0,
+   "noninferior_minus2pp": true
+  }
+ },
+ "registry_noninferior": true,
+ "payload_noninferior": true,
+ "ttft_p50_ms": {
+  "LP": 151.3905000010709,
+  "LO": 309.6270000005461,
+  "DP": 150.07620000142197,
+  "DO": 307.5552999998763
+ },
+ "ttft_p95_ms": {
+  "LP": 179.40660000022035,
+  "LO": 347.45850000035716,
+  "DP": 172.6639000007708,
+  "DO": 343.87929999866174
+ },
+ "ttft_main_pass_vs_premat": false,
+ "ttft_diag_vs_s7_text_ref_143ms": {
+  "LP": 8.390500001070905,
+  "LO": 166.6270000005461,
+  "DP": 7.076200001421967,
+  "DO": 164.5552999998763
+ },
+ "retrieval_p50_ms": {
+  "LP": 3.596000000470667,
+  "LO": 3.6053000003448687,
+  "DP": 3.578699999707169,
+  "DO": 3.571600000213948
+ },
+ "po_consistency_violations_refusal": 0,
+ "refusal_secondary": {
+  "sibling": {
+   "n": 120,
+   "correct_refusal_by_cell": {
+    "LP": 120,
+    "LO": 120,
+    "DP": 120,
+    "DO": 120
+   }
+  },
+  "unknown": {
+   "n": 44,
+   "correct_refusal_by_cell": {
+    "LP": 44,
+    "LO": 44,
+    "DP": 44,
+    "DO": 44
+   }
+  },
+  "deleted": {
+   "n": 20,
+   "correct_refusal_by_cell": {
+    "LP": 20,
+    "LO": 20,
+    "DP": 20,
+    "DO": 20
+   }
+  }
+ },
+ "bytes": {
+  "n_slots": 980,
+  "A_literal": 25465,
+  "A_literal_per_fact": 25.98469387755102,
+  "A_coded": 8903,
+  "A_coded_per_fact": 9.08469387755102,
+  "A_coded_fixed_bytes": 1003,
+  "A_coded_marginal_per_fact": 8.061224489795919,
+  "A_coded_components": {
+   "header_bytes": 24,
+   "prefix_table_bytes": 700,
+   "noun_table_bytes": 80,
+   "marker_table_bytes": 29,
+   "attr_table_bytes": 166,
+   "literal_pool_bytes": 4,
+   "entity_rows_bytes": 3000,
+   "slot_rows_bytes": 4900
+  },
+  "fallback_count": 0,
+  "A_gate_threshold_per_fact": 14.54938775510204,
+  "A_pass": true,
+  "B_premat_bytes_measured": 91523520,
+  "B_ondemand_text_bytes": 47926,
+  "payload_mult_premat_vs_text": 1909.6840963151526,
+  "C_LP": 91548985,
+  "C_LO": 73391,
+  "C_DP": 91532423,
+  "C_DO": 56829
+ },
+ "o_encode_count": 640,
+ "hit_drop_fail": false,
+ "peak_vram_gib": 4.266377925872803,
+ "verdict": "STORAGE_WIN_TRADEOFF"
+}
+verdict: STORAGE_WIN_TRADEOFF

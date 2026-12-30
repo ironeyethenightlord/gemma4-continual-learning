@@ -1,0 +1,34 @@
+{
+ "checks": {
+  "slots_10000": true,
+  "coded_roundtrip_10k": true,
+  "fallback_zero_10k": true,
+  "ops_160_20_20": true,
+  "logical_after_ops_10140": true,
+  "positives_320": true,
+  "refusal_320": true,
+  "stream_no_rebuild": true,
+  "stream_semantic_equal": true,
+  "stream_update_write_active": true,
+  "stream_delete_inactive": true,
+  "stream_active_count_10140": true,
+  "stream_sibling_constructible_20": true
+ },
+ "source": "loaded_probe_files",
+ "slots_10k": 10000,
+ "entities": 5000,
+ "prefixes": 902,
+ "markers": 11,
+ "A_literal_per_fact": 25.3923,
+ "A_coded_bytes": 86659,
+ "A_coded_per_fact": 8.6659,
+ "A_gate_threshold_per_fact": 14.123240000000001,
+ "A_coded_pass_reference": true,
+ "stream_ops": {
+  "write": 160,
+  "update": 20,
+  "delete": 20
+ },
+ "probe_verdict": "PROBE_PASS"
+}
+verdict: PROBE_PASS
