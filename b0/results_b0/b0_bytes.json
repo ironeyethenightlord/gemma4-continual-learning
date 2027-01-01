@@ -1,0 +1,104 @@
+{
+ "tiers": {
+  "T0": {
+   "table_counts": {
+    "prefixes": 100,
+    "nouns": 8,
+    "markers": 5,
+    "fallback_entities": 0
+   },
+   "fallback_entities": 0,
+   "fallback_entity_rate": 0.0,
+   "a_bytes": 8903,
+   "a_per_fact": 9.08469387755102,
+   "format_overflow": null,
+   "components": {
+    "header_bytes": 24,
+    "prefix_table_bytes": 700,
+    "noun_table_bytes": 80,
+    "marker_table_bytes": 29,
+    "attr_table_bytes": 166,
+    "literal_pool_bytes": 4,
+    "entity_rows_bytes": 3000,
+    "slot_rows_bytes": 4900
+   },
+   "pass": true,
+   "reason": null
+  },
+  "T1": {
+   "table_counts": {
+    "prefixes": 383,
+    "nouns": 8,
+    "markers": 384,
+    "fallback_entities": 0
+   },
+   "fallback_entities": 0,
+   "fallback_entity_rate": 0.0,
+   "a_bytes": null,
+   "a_per_fact": null,
+   "format_overflow": "error: ubyte format requires 0 <= number <= 255",
+   "components": null,
+   "pass": false,
+   "reason": "format_overflow (frozen-format bound exceeded)"
+  },
+  "T2": {
+   "table_counts": {
+    "prefixes": 0,
+    "nouns": 0,
+    "markers": 0,
+    "fallback_entities": 500
+   },
+   "fallback_entities": 500,
+   "fallback_entity_rate": 1.0,
+   "a_bytes": 16064,
+   "a_per_fact": 16.39183673469388,
+   "format_overflow": null,
+   "components": {
+    "header_bytes": 24,
+    "prefix_table_bytes": 0,
+    "noun_table_bytes": 0,
+    "marker_table_bytes": 0,
+    "attr_table_bytes": 166,
+    "literal_pool_bytes": 7974,
+    "entity_rows_bytes": 3000,
+    "slot_rows_bytes": 4900
+   },
+   "pass": false,
+   "reason": "fallback_entity_rate 1.0000 > 0.05"
+  },
+  "T3": {
+   "table_counts": {
+    "prefixes": 0,
+    "nouns": 0,
+    "markers": 0,
+    "fallback_entities": 500
+   },
+   "fallback_entities": 500,
+   "fallback_entity_rate": 1.0,
+   "a_bytes": 16064,
+   "a_per_fact": 16.39183673469388,
+   "format_overflow": null,
+   "components": {
+    "header_bytes": 24,
+    "prefix_table_bytes": 0,
+    "noun_table_bytes": 0,
+    "marker_table_bytes": 0,
+    "attr_table_bytes": 166,
+    "literal_pool_bytes": 7974,
+    "entity_rows_bytes": 3000,
+    "slot_rows_bytes": 4900
+   },
+   "pass": false,
+   "reason": "fallback_entity_rate 1.0000 > 0.05"
+  }
+ },
+ "G3_all_tiers_pass": false,
+ "G3_T0_pass": true,
+ "A2_side_reference_not_remeasured": {
+  "mean_B": 2.3816,
+  "source": "S11 parse_layer (sandbox-verified results_s11_split.json MD5 70892fa7180abdc77ab126e23e21ec8a)",
+  "total_meta_bytes_at_1e4_slots": 23816,
+  "G_A2_prime_le_64KiB": true,
+  "note": "Invariant I-1 / G-A2' carried from S11 closeout; ② does not re-measure the parse_layer beta ledger."
+ }
+}

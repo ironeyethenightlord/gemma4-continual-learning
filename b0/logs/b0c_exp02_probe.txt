@@ -1,0 +1,23 @@
+{
+ "checks": {
+  "end_id_is_106": true,
+  "end_id_not_unk": true,
+  "end_id_not_pad": true,
+  "turn_start_single_105": true,
+  "turn_end_single_106": true,
+  "eos_single_1": true,
+  "prompt_test_pinned": true,
+  "prompt_matches_template_test": true,
+  "prompt_matches_template_zh_newline": true,
+  "n_items_gt_0": true,
+  "all_targets_roundtrip": true,
+  "sources_present": true
+ },
+ "n_items": 7002,
+ "target_roundtrip_bad": 0,
+ "max_seq_len": 50,
+ "end_id": 106,
+ "prompt_example": "<bos><|turn>user\n请问竹溪跨江桥新区的主跨长度具体是多少？请直接回答数值和单位。<turn|>\n<|turn>model\n",
+ "target_example": "mention=竹溪跨江桥新区\tattr=主跨长度",
+ "probe_verdict": "PROBE_PASS"
+}

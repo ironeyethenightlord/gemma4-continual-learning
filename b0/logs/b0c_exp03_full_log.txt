@@ -1,0 +1,112 @@
+W0101 15:46:42.327000 12816 site-packages\torch\distributed\elastic\multiprocessing\redirects.py:29] NOTE: Redirects are currently not supported in Windows or MacOs.
+
+Loading weights:   0%|          | 0/540 [00:00<?, ?it/s]
+Loading weights:   3%|▎         | 16/540 [00:00<00:04, 116.28it/s]
+Loading weights:   7%|▋         | 38/540 [00:00<00:03, 131.10it/s]
+Loading weights:  10%|▉         | 52/540 [00:00<00:03, 129.62it/s]
+Loading weights:  12%|█▏        | 65/540 [00:00<00:03, 119.40it/s]
+Loading weights:  18%|█▊        | 96/540 [00:00<00:02, 172.32it/s]
+Loading weights:  23%|██▎       | 122/540 [00:00<00:02, 192.78it/s]
+Loading weights:  28%|██▊       | 150/540 [00:00<00:01, 212.13it/s]
+Loading weights:  32%|███▏      | 172/540 [00:00<00:01, 208.64it/s]
+Loading weights:  36%|███▌      | 194/540 [00:01<00:01, 201.25it/s]
+Loading weights:  41%|████      | 221/540 [00:01<00:01, 162.18it/s]
+Loading weights:  45%|████▍     | 241/540 [00:01<00:02, 142.37it/s]
+Loading weights:  48%|████▊     | 257/540 [00:01<00:02, 113.45it/s]
+Loading weights:  51%|█████     | 275/540 [00:01<00:02, 120.19it/s]
+Loading weights:  54%|█████▎    | 289/540 [00:02<00:03, 78.79it/s] 
+Loading weights:  56%|█████▌    | 300/540 [00:02<00:02, 80.42it/s]
+Loading weights:  57%|█████▋    | 310/540 [00:02<00:03, 69.14it/s]
+Loading weights:  59%|█████▉    | 319/540 [00:02<00:03, 60.66it/s]
+Loading weights:  62%|██████▏   | 333/540 [00:03<00:03, 62.96it/s]
+Loading weights:  64%|██████▍   | 348/540 [00:03<00:02, 72.97it/s]
+Loading weights:  68%|██████▊   | 369/540 [00:03<00:01, 96.93it/s]
+Loading weights:  73%|███████▎  | 396/540 [00:03<00:01, 121.60it/s]
+Loading weights:  76%|███████▌  | 410/540 [00:03<00:01, 87.44it/s] 
+Loading weights:  78%|███████▊  | 421/540 [00:04<00:01, 64.11it/s]
+Loading weights:  80%|███████▉  | 430/540 [00:04<00:01, 63.87it/s]
+Loading weights:  81%|████████  | 438/540 [00:04<00:01, 54.10it/s]
+Loading weights:  85%|████████▌ | 460/540 [00:04<00:01, 70.76it/s]
+Loading weights:  87%|████████▋ | 469/540 [00:04<00:01, 51.17it/s]
+Loading weights:  89%|████████▊ | 478/540 [00:05<00:01, 46.48it/s]
+Loading weights:  91%|█████████ | 490/540 [00:05<00:01, 48.51it/s]
+Loading weights:  95%|█████████▍| 511/540 [00:05<00:00, 63.90it/s]
+Loading weights:  96%|█████████▌| 519/540 [00:05<00:00, 59.47it/s]
+Loading weights: 100%|██████████| 540/540 [00:05<00:00, 92.41it/s]
+[LOAD] F:\gemma4_E2B_it_textonly | PLE_CPU=['model.embed_tokens_per_layer'] | alloc=4.25 GiB
+=== arm A (frozen anchor) ===
+  arm A done (3600 items)
+A anchor ok=True
+C:\Users\ironeyethenightlord\AppData\Local\Programs\Python\Python311\Lib\site-packages\transformers\utils\output_capturing.py:361: FutureWarning: `past_key_values` is deprecated and will be removed in version 5.40.0 for `Gemma4TextModel.forward`. Use `cache` instead.
+  outputs = func(self, *args, **kwargs)
+[transformers] `past_key_values`/`cache_params` are deprecated. Use `cache` instead.
+gen guard: batched (guard_equal_on_8)
+=== arm B (LoRA extractor) ===
+  arm B: 1148 extractions via batched (5.2 min)
+  arm B done (3600 items)
+=== arm C (LoRA extractor) ===
+  arm C: 2759 extractions via batched (12.4 min)
+  arm C done (3600 items)
+=== diagnostic + TTFT (2400 answerable x 3 arms) ===
+prematerializing KV per slot...
+  diag 40/2400
+  diag 80/2400
+  diag 120/2400
+  diag 160/2400
+  diag 200/2400
+  diag 240/2400
+  diag 280/2400
+  diag 320/2400
+  diag 360/2400
+  diag 400/2400
+  diag 440/2400
+  diag 480/2400
+  diag 520/2400
+  diag 560/2400
+  diag 600/2400
+  diag 640/2400
+  diag 680/2400
+  diag 720/2400
+  diag 760/2400
+  diag 800/2400
+  diag 840/2400
+  diag 880/2400
+  diag 920/2400
+  diag 960/2400
+  diag 1000/2400
+  diag 1040/2400
+  diag 1080/2400
+  diag 1120/2400
+  diag 1160/2400
+  diag 1200/2400
+  diag 1240/2400
+  diag 1280/2400
+  diag 1320/2400
+  diag 1360/2400
+  diag 1400/2400
+  diag 1440/2400
+  diag 1480/2400
+  diag 1520/2400
+  diag 1560/2400
+  diag 1600/2400
+  diag 1640/2400
+  diag 1680/2400
+  diag 1720/2400
+  diag 1760/2400
+  diag 1800/2400
+  diag 1840/2400
+  diag 1880/2400
+  diag 1920/2400
+  diag 1960/2400
+  diag 2000/2400
+  diag 2040/2400
+  diag 2080/2400
+  diag 2120/2400
+  diag 2160/2400
+  diag 2200/2400
+  diag 2240/2400
+  diag 2280/2400
+  diag 2320/2400
+  diag 2360/2400
+  diag 2400/2400
+[done] results_b0\b0_runlog.json | 321.1 min | candidate_label=NO_LABEL_THREE_GATES_NOT_ALL_PASS (delta still reported)

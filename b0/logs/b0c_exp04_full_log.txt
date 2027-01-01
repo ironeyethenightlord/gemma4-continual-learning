@@ -1,0 +1,52 @@
+train items=7002 forget items=600 (digest ok)
+A baseline on 600: 447/600 = 0.7450
+W0101 23:30:00.606000 11324 site-packages\torch\distributed\elastic\multiprocessing\redirects.py:29] NOTE: Redirects are currently not supported in Windows or MacOs.
+
+Loading weights:   0%|          | 0/540 [00:00<?, ?it/s]
+Loading weights:   0%|          | 1/540 [00:00<01:00,  8.97it/s]
+Loading weights:   4%|▎         | 19/540 [00:00<00:05, 101.60it/s]
+Loading weights:   8%|▊         | 41/540 [00:00<00:03, 144.55it/s]
+Loading weights:  10%|█         | 56/540 [00:00<00:03, 141.87it/s]
+Loading weights:  18%|█▊        | 99/540 [00:00<00:01, 224.21it/s]
+Loading weights:  22%|██▏       | 121/540 [00:00<00:01, 209.79it/s]
+Loading weights:  26%|██▋       | 142/540 [00:00<00:01, 206.03it/s]
+Loading weights:  33%|███▎      | 178/540 [00:00<00:01, 245.66it/s]
+Loading weights:  43%|████▎     | 232/540 [00:01<00:00, 311.90it/s]
+Loading weights:  49%|████▊     | 263/540 [00:01<00:01, 159.62it/s]
+Loading weights:  53%|█████▎    | 287/540 [00:01<00:02, 111.57it/s]
+Loading weights:  57%|█████▋    | 306/540 [00:02<00:02, 102.94it/s]
+Loading weights:  59%|█████▉    | 321/540 [00:02<00:02, 107.32it/s]
+Loading weights:  62%|██████▏   | 336/540 [00:02<00:01, 103.83it/s]
+Loading weights:  65%|██████▍   | 349/540 [00:02<00:02, 85.04it/s] 
+Loading weights:  67%|██████▋   | 360/540 [00:03<00:02, 61.67it/s]
+Loading weights:  69%|██████▉   | 373/540 [00:03<00:02, 67.35it/s]
+Loading weights:  71%|███████   | 382/540 [00:03<00:02, 69.28it/s]
+Loading weights:  73%|███████▎  | 394/540 [00:03<00:02, 65.50it/s]
+Loading weights:  74%|███████▍  | 402/540 [00:03<00:02, 55.14it/s]
+Loading weights:  76%|███████▌  | 409/540 [00:03<00:02, 46.82it/s]
+Loading weights:  77%|███████▋  | 415/540 [00:04<00:03, 41.10it/s]
+Loading weights:  80%|████████  | 432/540 [00:04<00:01, 56.39it/s]
+Loading weights:  82%|████████▏ | 445/540 [00:04<00:01, 66.91it/s]
+Loading weights:  84%|████████▍ | 453/540 [00:04<00:02, 39.45it/s]
+Loading weights:  87%|████████▋ | 472/540 [00:05<00:01, 50.18it/s]
+Loading weights:  93%|█████████▎| 501/540 [00:05<00:00, 75.92it/s]
+Loading weights:  95%|█████████▌| 513/540 [00:05<00:00, 76.26it/s]
+Loading weights:  97%|█████████▋| 522/540 [00:05<00:00, 64.40it/s]
+Loading weights: 100%|██████████| 540/540 [00:05<00:00, 93.88it/s]
+[LOAD] F:\gemma4_E2B_it_textonly | PLE_CPU=['model.embed_tokens_per_layer'] | alloc=4.25 GiB
+C:\Users\ironeyethenightlord\AppData\Local\Programs\Python\Python311\Lib\site-packages\transformers\modeling_utils.py:3204: FutureWarning: `gradient_checkpointing_enable` is deprecated and will be removed in v6. Use `activation_checkpointing_enable` instead.
+  warnings.warn(
+C:\Users\ironeyethenightlord\AppData\Local\Programs\Python\Python311\Lib\site-packages\transformers\utils\output_capturing.py:361: FutureWarning: `past_key_values` is deprecated and will be removed in version 5.40.0 for `Gemma4TextModel.forward`. Use `cache` instead.
+  outputs = func(self, *args, **kwargs)
+[transformers] `past_key_values`/`cache_params` are deprecated. Use `cache` instead.
+[slice 1/10] loss=2.0986 600-acc=0.7017 (421/600) elapsed=12.3min
+[slice 2/10] loss=0.0050 600-acc=0.7067 (424/600) elapsed=27.5min
+[slice 3/10] loss=0.0019 600-acc=0.7050 (423/600) elapsed=42.5min
+[slice 4/10] loss=0.0000 600-acc=0.6967 (418/600) elapsed=57.6min
+[slice 5/10] loss=0.0002 600-acc=0.6983 (419/600) elapsed=72.4min
+[slice 6/10] loss=0.0011 600-acc=0.7067 (424/600) elapsed=87.2min
+[slice 7/10] loss=0.0009 600-acc=0.6967 (418/600) elapsed=102.6min
+[slice 8/10] loss=0.0013 600-acc=0.7033 (422/600) elapsed=117.3min
+[slice 9/10] loss=0.0000 600-acc=0.7033 (422/600) elapsed=126.7min
+[slice 10/10] loss=0.0001 600-acc=0.7167 (430/600) elapsed=138.9min
+[done] results_b0\b0_forgetting.json retention=0.9619686800894854 wall=138.9min

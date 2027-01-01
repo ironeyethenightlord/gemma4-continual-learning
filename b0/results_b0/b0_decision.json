@@ -1,0 +1,164 @@
+{
+ "smoke": false,
+ "delta_pp_pooled_main5": 11.7,
+ "delta_ci95": [
+  9.600000000000001,
+  13.8
+ ],
+ "delta_per_cell": {
+  "T0Q1": {
+   "G1_B": 99.0,
+   "G1_C": 80.0,
+   "delta_pp": 18.999999999999993,
+   "n": 200,
+   "ci95": [
+    13.5,
+    24.5
+   ]
+  },
+  "T1Q1": {
+   "G1_B": 93.5,
+   "G1_C": 77.5,
+   "delta_pp": 16.000000000000004,
+   "n": 200,
+   "ci95": [
+    9.500000000000009,
+    22.499999999999996
+   ]
+  },
+  "T2Q1": {
+   "G1_B": 98.0,
+   "G1_C": 77.5,
+   "delta_pp": 20.499999999999996,
+   "n": 200,
+   "ci95": [
+    15.000000000000002,
+    26.5
+   ]
+  },
+  "T3Q1": {
+   "G1_B": 21.5,
+   "G1_C": 19.5,
+   "delta_pp": 1.9999999999999991,
+   "n": 200,
+   "ci95": [
+    0.49999999999999767,
+    4.000000000000001
+   ]
+  },
+  "T3Q0": {
+   "G1_B": 21.5,
+   "G1_C": 20.5,
+   "delta_pp": 1.0000000000000009,
+   "n": 200,
+   "ci95": [
+    0.0,
+    2.500000000000002
+   ]
+  }
+ },
+ "mcnemar_per_cell": {
+  "T0Q1": {
+   "b_only": 38,
+   "c_only": 0,
+   "mcnemar_p": 7.275957614183426e-12
+  },
+  "T1Q1": {
+   "b_only": 41,
+   "c_only": 9,
+   "mcnemar_p": 5.614100093254137e-06
+  },
+  "T2Q1": {
+   "b_only": 41,
+   "c_only": 0,
+   "mcnemar_p": 9.094947017729282e-13
+  },
+  "T3Q1": {
+   "b_only": 4,
+   "c_only": 0,
+   "mcnemar_p": 0.125
+  },
+  "T3Q0": {
+   "b_only": 2,
+   "c_only": 0,
+   "mcnemar_p": 0.5
+  }
+ },
+ "gates_by_arm": {
+  "A": {
+   "main5": {
+    "T0Q1": false,
+    "T1Q1": false,
+    "T2Q1": false,
+    "T3Q1": false,
+    "T3Q0": false
+   },
+   "main5_all": false,
+   "secondary7": {
+    "T0Q0": true,
+    "T0Q2": true,
+    "T1Q0": true,
+    "T1Q2": true,
+    "T2Q0": true,
+    "T2Q2": true,
+    "T3Q2": true
+   },
+   "secondary7_all": true,
+   "g2_all_cells": true
+  },
+  "B": {
+   "main5": {
+    "T0Q1": true,
+    "T1Q1": true,
+    "T2Q1": true,
+    "T3Q1": false,
+    "T3Q0": false
+   },
+   "main5_all": false,
+   "secondary7": {
+    "T0Q0": true,
+    "T0Q2": true,
+    "T1Q0": true,
+    "T1Q2": true,
+    "T2Q0": true,
+    "T2Q2": true,
+    "T3Q2": true
+   },
+   "secondary7_all": true,
+   "g2_all_cells": true
+  },
+  "C": {
+   "main5": {
+    "T0Q1": false,
+    "T1Q1": false,
+    "T2Q1": false,
+    "T3Q1": false,
+    "T3Q0": false
+   },
+   "main5_all": false,
+   "secondary7": {
+    "T0Q0": false,
+    "T0Q2": false,
+    "T1Q0": false,
+    "T1Q2": false,
+    "T2Q0": false,
+    "T2Q2": true,
+    "T3Q2": true
+   },
+   "secondary7_all": false,
+   "g2_all_cells": true
+  }
+ },
+ "G3_all_tiers_pass": false,
+ "G3_T0_pass": true,
+ "TTFT_pass_p50": true,
+ "gen_mode": "batched",
+ "note": "Candidate computation under adjudication-sheet priority with C-arm gates; G3 scope (all tiers vs T0) recorded both ways. Final label by dual independent adjudication from detail.",
+ "candidate_label": "NO_LABEL_THREE_GATES_NOT_ALL_PASS (delta still reported)",
+ "bootstrap": {
+  "method": "stratified paired resample within cell, mean-of-cells pooled",
+  "B": 10000,
+  "seed": 20261231,
+  "alpha": 0.05
+ }
+}

@@ -1,0 +1,194 @@
+{
+ "builder": "b0_exp01_build_data.py",
+ "root": ".",
+ "strict_lab": true,
+ "md5_gate": [
+  {
+   "item": "dialogue_decision.py",
+   "path": ".\\b0\\dialogue_decision.py",
+   "expect_lab": "a4956984f11e3ee1591373cb70f0ee34",
+   "expect_sb": "a4956984f11e3ee1591373cb70f0ee34",
+   "md5_raw": "a4956984f11e3ee1591373cb70f0ee34",
+   "md5_lf_norm": "a4956984f11e3ee1591373cb70f0ee34",
+   "md5_crlf_norm": "ed50408c06f70d2b3eec4c5bdc976880",
+   "status": "PASS_LAB"
+  },
+  {
+   "item": "run_a27_v1.py",
+   "path": ".\\b0\\run_a27_v1.py",
+   "expect_lab": "9397b64fdb22f026d632d1c1c823cbdf",
+   "expect_sb": "9397b64fdb22f026d632d1c1c823cbdf",
+   "md5_raw": "9397b64fdb22f026d632d1c1c823cbdf",
+   "md5_lf_norm": "9397b64fdb22f026d632d1c1c823cbdf",
+   "md5_crlf_norm": "b25dd0619a91dcb3c7df7ae94d418647",
+   "status": "PASS_LAB"
+  },
+  {
+   "item": "AMENDMENT_A2.7.md",
+   "path": ".\\AMENDMENT_A2.7.md",
+   "expect_lab": "e1eeb529722aed01b5943f68a448f83a",
+   "expect_sb": "e1eeb529722aed01b5943f68a448f83a",
+   "md5_raw": "e1eeb529722aed01b5943f68a448f83a",
+   "md5_lf_norm": "e1eeb529722aed01b5943f68a448f83a",
+   "md5_crlf_norm": "860b5e4ec5f7b6aeac27eb82ad99a429",
+   "status": "PASS_LAB"
+  },
+  {
+   "item": "AMENDMENT_A2.7_ERRATUM1.md",
+   "path": ".\\AMENDMENT_A2.7_ERRATUM1.md",
+   "expect_lab": "d86f11254aa0d94b89eae5f31217da57",
+   "expect_sb": "d86f11254aa0d94b89eae5f31217da57",
+   "md5_raw": "d86f11254aa0d94b89eae5f31217da57",
+   "md5_lf_norm": "d86f11254aa0d94b89eae5f31217da57",
+   "md5_crlf_norm": "8bdf0b16ac0d717635d05bae48a17625",
+   "status": "PASS_LAB"
+  },
+  {
+   "item": "s7_exp06_stage1_parser.py",
+   "path": ".\\s7_exp06_stage1_parser.py",
+   "expect_lab": "445dc13d6acebdc70c989d990a840417",
+   "expect_sb": "445dc13d6acebdc70c989d990a840417",
+   "md5_raw": "445dc13d6acebdc70c989d990a840417",
+   "md5_lf_norm": "445dc13d6acebdc70c989d990a840417",
+   "md5_crlf_norm": "af369ce6af530671334758926bfae414",
+   "status": "PASS_LAB"
+  },
+  {
+   "item": "s9_exp00_repro.py",
+   "path": ".\\s9_exp00_repro.py",
+   "expect_lab": "3e3a4779cebd4801e945f0c8dd313b34",
+   "expect_sb": "3e3a4779cebd4801e945f0c8dd313b34",
+   "md5_raw": "3e3a4779cebd4801e945f0c8dd313b34",
+   "md5_lf_norm": "3e3a4779cebd4801e945f0c8dd313b34",
+   "md5_crlf_norm": "af96991341ad9f093a6e30dba3d83a79",
+   "status": "PASS_LAB"
+  },
+  {
+   "item": "results_s9/s9_g0_raw_results.json",
+   "path": ".\\results_s9/s9_g0_raw_results.json",
+   "expect_lab": "e49f9aeb46e8d74ab3b3f5f5d9eeec1b",
+   "expect_sb": "40cf0bc7e5266fdae58ca532f6178542",
+   "md5_raw": "e49f9aeb46e8d74ab3b3f5f5d9eeec1b",
+   "md5_lf_norm": "40cf0bc7e5266fdae58ca532f6178542",
+   "md5_crlf_norm": "e49f9aeb46e8d74ab3b3f5f5d9eeec1b",
+   "status": "PASS_LAB"
+  },
+  {
+   "item": "results_s7/stage1_results.json",
+   "path": ".\\results_s7/stage1_results.json",
+   "expect_lab": "e49f9aeb46e8d74ab3b3f5f5d9eeec1b",
+   "expect_sb": "40cf0bc7e5266fdae58ca532f6178542",
+   "md5_raw": "e49f9aeb46e8d74ab3b3f5f5d9eeec1b",
+   "md5_lf_norm": "40cf0bc7e5266fdae58ca532f6178542",
+   "md5_crlf_norm": "e49f9aeb46e8d74ab3b3f5f5d9eeec1b",
+   "status": "PASS_LAB"
+  },
+  {
+   "item": "results_s9/s9_stage_results.json",
+   "path": ".\\results_s9/s9_stage_results.json",
+   "expect_lab": "b75d20a9a6c18fde10a04d159f879e2a",
+   "expect_sb": "05ec220867aac2e10432e925093f427d",
+   "md5_raw": "b75d20a9a6c18fde10a04d159f879e2a",
+   "md5_lf_norm": "62971b90e2702ee58c03ad6757ded882",
+   "md5_crlf_norm": "b75d20a9a6c18fde10a04d159f879e2a",
+   "status": "PASS_LAB"
+  },
+  {
+   "item": "results_s9/s9_cells.jsonl",
+   "path": ".\\results_s9/s9_cells.jsonl",
+   "expect_lab": "4b2b095fb5225c078004ea5edd30d73c",
+   "expect_sb": "b6dad0b14d9360c2fe2d262118ffdd77",
+   "md5_raw": "4b2b095fb5225c078004ea5edd30d73c",
+   "md5_lf_norm": "b6dad0b14d9360c2fe2d262118ffdd77",
+   "md5_crlf_norm": "4b2b095fb5225c078004ea5edd30d73c",
+   "status": "PASS_LAB"
+  },
+  {
+   "item": "results_s9/s9_tier_facts.jsonl",
+   "path": ".\\results_s9/s9_tier_facts.jsonl",
+   "expect_lab": "aa11e137bc0b90322801657f9305ef57",
+   "expect_sb": "ca544c513bc6037d9497108f03743a3d",
+   "md5_raw": "aa11e137bc0b90322801657f9305ef57",
+   "md5_lf_norm": "ca544c513bc6037d9497108f03743a3d",
+   "md5_crlf_norm": "aa11e137bc0b90322801657f9305ef57",
+   "status": "PASS_LAB"
+  },
+  {
+   "item": "results_s9/s9_build_summary.json",
+   "path": ".\\results_s9/s9_build_summary.json",
+   "expect_lab": "81ff42f73c9058887537be30a6d0ad80",
+   "expect_sb": "9fb72d9ddd0a702457345b979df4db95",
+   "md5_raw": "81ff42f73c9058887537be30a6d0ad80",
+   "md5_lf_norm": "9fb72d9ddd0a702457345b979df4db95",
+   "md5_crlf_norm": "81ff42f73c9058887537be30a6d0ad80",
+   "status": "PASS_LAB"
+  },
+  {
+   "item": "season4/data/s4_facts_aug.jsonl",
+   "path": ".\\season4/data/s4_facts_aug.jsonl",
+   "expect_lab": "03807e7a7f19f7c022c0595fd41fcf5a",
+   "expect_sb": "65be9810742e079f9db943f00a884ecb",
+   "md5_raw": "03807e7a7f19f7c022c0595fd41fcf5a",
+   "md5_lf_norm": "65be9810742e079f9db943f00a884ecb",
+   "md5_crlf_norm": "03807e7a7f19f7c022c0595fd41fcf5a",
+   "status": "PASS_LAB"
+  },
+  {
+   "item": "season4/data/s4_queries_aug.jsonl",
+   "path": ".\\season4/data/s4_queries_aug.jsonl",
+   "expect_lab": "63ab6fc0f23f4b8995e2b1d175482ccc",
+   "expect_sb": "5a732088926abed0eb7aaea821bf1a58",
+   "md5_raw": "63ab6fc0f23f4b8995e2b1d175482ccc",
+   "md5_lf_norm": "5a732088926abed0eb7aaea821bf1a58",
+   "md5_crlf_norm": "63ab6fc0f23f4b8995e2b1d175482ccc",
+   "status": "PASS_LAB"
+  }
+ ],
+ "md5_gate_summary": {
+  "PASS_LAB": 14
+ },
+ "inputs": {
+  "n_train_facts": 1080,
+  "n_cells": 4680
+ },
+ "para_overlap_with_s9cells": {
+  "n_overlap": 0,
+  "examples": [],
+  "pass": true
+ },
+ "t0_provenance": {
+  "n_train_exact_queries": 1080,
+  "generated_equals_train_exact": true,
+  "n_only_generated": 0,
+  "n_only_train_queries": 0
+ },
+ "negatives": {
+  "quotas_target": {
+   "N1": 2873,
+   "N2": 724,
+   "N3": 761,
+   "N4": 484
+  },
+  "realized": {
+   "N1": 2873,
+   "N2": 724,
+   "N3": 761,
+   "N4": 484
+  },
+  "n_total_target": 4842,
+  "n_total_realized": 4842,
+  "n_negative_texts_also_in_positives": 0,
+  "note": "PIN-CANDIDATE: N4=484 carve-out, PARA-form negative texts; EXACT-form negatives tested in sandbox and rejected (duplicate T0 positives)."
+ },
+ "all_train_overlap_with_s9cells": {
+  "n_overlap": 0,
+  "examples": [],
+  "pass": true
+ },
+ "forgetting600": {
+  "n": 600,
+  "digest": "c46c6196b7c1e038ec4f17468ba47b40",
+  "digest_expected": "c46c6196b7c1e038ec4f17468ba47b40",
+  "digest_pass": true
+ }
+}

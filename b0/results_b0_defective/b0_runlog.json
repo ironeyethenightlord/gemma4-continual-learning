@@ -1,0 +1,269 @@
+{
+ "script": "b0_exp03_arms.py",
+ "script_md5": "a12e12ad9237586cfcf7aa3a30cffdec",
+ "args": {
+  "root": ".",
+  "facts": "season4/data/s4_facts_aug.jsonl",
+  "cells": "results_s9/s9_cells.jsonl",
+  "tier_facts": "results_s9/s9_tier_facts.jsonl",
+  "build_report": "results_b0/b0_build_report.json",
+  "adapter_prefix": "results_b0/lora_adapter",
+  "model_dir": "F:\\gemma4_E2B_it_textonly",
+  "smoke_limit_per_cell": 0,
+  "skip_diagnostic": false,
+  "force": false,
+  "out_suffix": ""
+ },
+ "smoke": false,
+ "out_suffix": "",
+ "exp01_gate_summary": {
+  "PASS_LAB": 14
+ },
+ "exp01_gate_all_pass_lab": true,
+ "adapter_config": {
+  "script": "b0_exp02_train_lora.py",
+  "script_md5": "68060cc92174e5f23f4e78eb29129482",
+  "s3_helper_md5": "5a7552889fafb16cba81d9ae3505fc38",
+  "train_items": "results_b0\\b0_train_items.jsonl",
+  "train_items_md5": "db9b3f8900eda1e67c3f5dce77bbd62f",
+  "model_dir": "F:\\gemma4_E2B_it_textonly",
+  "seed": 20261229,
+  "epochs": 3,
+  "lr": 0.0001,
+  "accum_batch": 8,
+  "weight_decay": 0.0,
+  "grad_clip": 1.0,
+  "ckpt_mode": "api_use_reentrant_false",
+  "lora": {
+   "r": 4,
+   "alpha": 8.0,
+   "layers": [
+    15,
+    34
+   ],
+   "modules": [
+    "q_proj",
+    "k_proj",
+    "v_proj",
+    "o_proj"
+   ],
+   "module_names": [
+    "model.layers.15.self_attn.q_proj",
+    "model.layers.15.self_attn.o_proj",
+    "model.layers.16.self_attn.q_proj",
+    "model.layers.16.self_attn.o_proj",
+    "model.layers.17.self_attn.q_proj",
+    "model.layers.17.self_attn.o_proj",
+    "model.layers.18.self_attn.q_proj",
+    "model.layers.18.self_attn.o_proj",
+    "model.layers.19.self_attn.q_proj",
+    "model.layers.19.self_attn.o_proj",
+    "model.layers.20.self_attn.q_proj",
+    "model.layers.20.self_attn.o_proj",
+    "model.layers.21.self_attn.q_proj",
+    "model.layers.21.self_attn.o_proj",
+    "model.layers.22.self_attn.q_proj",
+    "model.layers.22.self_attn.o_proj",
+    "model.layers.23.self_attn.q_proj",
+    "model.layers.23.self_attn.o_proj",
+    "model.layers.24.self_attn.q_proj",
+    "model.layers.24.self_attn.o_proj",
+    "model.layers.25.self_attn.q_proj",
+    "model.layers.25.self_attn.o_proj",
+    "model.layers.26.self_attn.q_proj",
+    "model.layers.26.self_attn.o_proj",
+    "model.layers.27.self_attn.q_proj",
+    "model.layers.27.self_attn.o_proj",
+    "model.layers.28.self_attn.q_proj",
+    "model.layers.28.self_attn.o_proj",
+    "model.layers.29.self_attn.q_proj",
+    "model.layers.29.self_attn.o_proj",
+    "model.layers.30.self_attn.q_proj",
+    "model.layers.30.self_attn.o_proj",
+    "model.layers.31.self_attn.q_proj",
+    "model.layers.31.self_attn.o_proj",
+    "model.layers.32.self_attn.q_proj",
+    "model.layers.32.self_attn.o_proj",
+    "model.layers.33.self_attn.q_proj",
+    "model.layers.33.self_attn.o_proj",
+    "model.layers.34.self_attn.q_proj",
+    "model.layers.34.self_attn.o_proj"
+   ],
+   "n_params": 638976,
+   "implementation": "manual (s2_exp11 precedent)"
+  },
+  "n_items": 7002,
+  "smoke": false,
+  "loss_history_avg": [
+   0.3469,
+   0.0005,
+   0.0001
+  ],
+  "deltaw_rel_norm": 0.013141779909304539,
+  "deltaw_stop": false,
+  "adapter_path": "results_b0\\lora_adapter_adapter.pt",
+  "minutes": 340.14,
+  "peak_vram_gib": 4.377734184265137,
+  "torch": "2.11.0+cu128",
+  "transformers": "5.24.1"
+ },
+ "s3_helper_md5": "5a7552889fafb16cba81d9ae3505fc38",
+ "torch": "2.11.0+cu128",
+ "A_anchor": {
+  "T0Q0": {
+   "correct": 200,
+   "n": 200,
+   "baseline": 200,
+   "match": true
+  },
+  "T0Q1": {
+   "correct": 143,
+   "n": 200,
+   "baseline": 143,
+   "match": true
+  },
+  "T0Q2": {
+   "correct": 189,
+   "n": 200,
+   "baseline": 189,
+   "match": true
+  },
+  "T1Q0": {
+   "correct": 200,
+   "n": 200,
+   "baseline": 200,
+   "match": true
+  },
+  "T1Q1": {
+   "correct": 141,
+   "n": 200,
+   "baseline": 141,
+   "match": true
+  },
+  "T1Q2": {
+   "correct": 166,
+   "n": 200,
+   "baseline": 166,
+   "match": true
+  },
+  "T2Q0": {
+   "correct": 200,
+   "n": 200,
+   "baseline": 200,
+   "match": true
+  },
+  "T2Q1": {
+   "correct": 153,
+   "n": 200,
+   "baseline": 153,
+   "match": true
+  },
+  "T2Q2": {
+   "correct": 151,
+   "n": 200,
+   "baseline": 151,
+   "match": true
+  },
+  "T3Q0": {
+   "correct": 43,
+   "n": 200,
+   "baseline": 43,
+   "match": true
+  },
+  "T3Q1": {
+   "correct": 40,
+   "n": 200,
+   "baseline": 40,
+   "match": true
+  },
+  "T3Q2": {
+   "correct": 159,
+   "n": 200,
+   "baseline": 159,
+   "match": true
+  }
+ },
+ "A_anchor_ok": true,
+ "gen_guard": {
+  "mode": "single",
+  "reason": "guard_mismatch",
+  "single": [
+   [
+    "桑梨风电场二号",
+    "风机数量 Tropic\tattr=\tattr=\tattr=\tattr=\tattr=\tattr=\tattr=\tattr=\tattr=\tattr="
+   ],
+   [
+    "柏杏数据港",
+    "设计功率 بكل\tattr=数值 بكل بكل\tattr=説明\tattr=各種\tattr=各種\tattr=説明 بكل\tattr=各種\tattr=説明"
+   ],
+   [
+    "冬桃数据港扩建",
+    "机房数量 بكل\tattr=数值 بكل\tattr=再回答数值和单位\tattr=制回答数值和单位"
+   ],
+   [
+    "秋橘水库",
+    "水面面积ariesthek\tattr=回答数值ariesthekariesthekariesthek\tattr=秋橘水库\tmention=attrariesthek\tattr=回答数值"
+   ],
+   [
+    "桑梨风电场新站",
+    "装机容量ariest\tattr=单位ariestariest\tattr=数值関連項目\tattr=mention\tmention=桑梨风电场新站ariest\tattr"
+   ],
+   [
+    "梅梓水库新站",
+    "设计库容agor\tattr=数值agor\tattr=直接回答agor\tattr=单位agor\tattr=直接回答済agor\tattr="
+   ],
+   [
+    "冬桃数据港",
+    "机房数量 بكل\tattr=直接回答数值和单位 بكل\tattr=数值和单位 بكل\tattr=制回答数值和单位 بكل\tattr="
+   ],
+   [
+    "春梓数据港扩建",
+    "设计功率 Tropic\tattr=设计参数\tattr=数值\tattr= مشتمل\tattr=数值\tattr= مشتمل\tattr"
+   ]
+  ],
+  "batched": [
+   [
+    "桑梨风电场二号",
+    "风机数量\tattr=설치장소\tattr=桑梨风电场二号딤\tattr="
+   ],
+   [
+    "柏杏数据港",
+    "设计功率 بكل\tattr=数值 بكل بكل\tattr=各種\tattr=各種\tattr=各種\tattr=各種\tattr=各種\tattr=各種\tattr"
+   ],
+   [
+    "冬桃数据港扩建",
+    "机房数量 بكل\tattr=数值 بكل\tattr=再回答数值\tattr=单位 بكل\tattr= مشتمل بكل\tattr=数值"
+   ],
+   [
+    "秋橘水库",
+    "水面面积ariesthek\tattr=回答数值ariesthekariesthekariesthek\tattr=秋橘水库\tmention=秋橘水库ariesthek\tattr"
+   ],
+   [
+    "桑梨风电场新站",
+    "装机容量ariest\tattr=单位ariestariest\tattr=数值関連項目\tattr=mention\tmention=桑梨风电场新站ariest\tattr"
+   ],
+   [
+    "梅梓水库新站",
+    "设计库容agor\tattr=数值agor\tattr=直接回答agor\tattr=单位\tmention=梅梓水库新站\tattr=设计库"
+   ],
+   [
+    "冬桃数据港",
+    "机房数量 بكل\tattr=直接回答数值和单位 بكل\tattr=数值和单位 بكل\tattr=制回答数值和单位 بكل\tattr="
+   ],
+   [
+    "春梓数据港扩建",
+    "设计功率 Tropic\tattr=设计功率\tattr=设计港扩建\tattr=设计港扩建\tattr=\tattr="
+   ]
+  ]
+ },
+ "outputs": {
+  "arms": "results_b0\\b0_arms.json",
+  "bytes": "results_b0\\b0_bytes.json",
+  "decision": "results_b0\\b0_decision.json",
+  "ttft": "results_b0\\b0_ttft.json",
+  "forgetting": "results_b0\\b0_forgetting.json",
+  "detail": "results_b0\\b0_detail.jsonl"
+ },
+ "wall_minutes": 772.58,
+ "peak_vram_gib": 4.308584690093994
+}
